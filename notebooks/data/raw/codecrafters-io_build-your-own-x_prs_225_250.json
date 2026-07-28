@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM6yZDFP",
+    "number": 1609,
+    "title": "Adding MCP server tutorial with python",
+    "body": "In today's rapidly evolving world of AI, the ability to use and build AI models effectively has become essential. This update includes MCP Server Creation in the Build Your Own X collection, helping developers better understand and implement their own AI-powered infrastructure.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1609",
+    "createdAt": "2025-11-09T17:50:04Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "akshay-011"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRkODcwMWU2OWM5N2YzZTY0OWE4NTNjODQyMzE4NTdlMzE2ZmY0NmY",
+            "message": "adds mcp server tutotial",
+            "committedDate": "2025-11-09T17:45:31Z",
+            "author": {
+              "name": "akshay-011",
+              "user": {
+                "login": "akshay-011"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6yMlmN",
+    "number": 1608,
+    "title": "Update ISSUE_TEMPLATE.md",
+    "body": "Add helpful guidelines to improve issue quality by requesting clear titles, reproducible steps, and expected behavior descriptions.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1608",
+    "createdAt": "2025-11-07T18:16:41Z",
+    "closedAt": "2026-02-21T09:22:25Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 7,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "pramod5403"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRlYWFmYzkzYjliYjkxZDZhY2YzZDNlZWFlNzFhOGE1ZmZjNGYwMDU",
+            "message": "Update ISSUE_TEMPLATE.md\n\nAdd helpful guidelines to improve issue quality by requesting clear titles, reproducible steps, and expected behavior descriptions.",
+            "committedDate": "2025-11-07T18:12:31Z",
+            "author": {
+              "name": "pramod5403",
+              "user": {
+                "login": "pramod5403"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6x8SYX",
+    "number": 1607,
+    "title": "Added link to a Python raytracer",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1607",
+    "createdAt": "2025-11-06T16:35:16Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "arocks"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM2YjFhN2Y5ZjQwNzc4OWU3YTkwYjlmNzU1ZDEzYjA2ZGVkYTI1NWM",
+            "message": "Update README.md\n\nAdded a Python raytracer",
+            "committedDate": "2025-11-06T16:29:18Z",
+            "author": {
+              "name": "Arun Ravindran",
+              "user": {
+                "login": "arocks"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVmNDJiNjVhZWFkNWEyNzdhODJjNzE0YTgxOTA4Y2IxMTQwZDJkYmQ",
+            "message": "Update README.md\n\nMentioned it is video",
+            "committedDate": "2025-11-06T16:32:55Z",
+            "author": {
+              "name": "Arun Ravindran",
+              "user": {
+                "login": "arocks"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDkyZTNlOTY5ZjA3Y2U4NjZiMmY2NTE2OTBjODdlMzc0YmEyYTkwMTU",
+            "message": "Merge pull request #1 from arocks/arocks-patch-1\n\nUpdate README.md",
+            "committedDate": "2025-11-06T16:34:11Z",
+            "author": {
+              "name": "Arun Ravindran",
+              "user": {
+                "login": "arocks"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6x8EQN",
+    "number": 1606,
+    "title": "Add Table of Contents heading + Back to Top link",
+    "body": "The README is very large and includes many categories (AI, Blockchain, Database, etc.).  Added a clear \"Table of Contents\" heading near the top so readers immediately understand that the list is navigational.\r\n\r\nAlso added a \"Back to Top\" link at the end of the README to make scrolling easier.\r\n\r\nThis improves usability for users browsing the long README and addresses issue #1599.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1606",
+    "createdAt": "2025-11-06T16:19:29Z",
+    "closedAt": "2026-02-21T09:22:19Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 6,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "vipul264og"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZhNzNjNWU3OWE3NTM0YTkxOTE4NTgwYTgxMjFlOGQ3M2UwNDRiODE",
+            "message": "Add Table of Contents heading + Back to Top link\n\nThe README is very large and includes many categories (AI, Blockchain, Database, etc.). \r\nAdded a clear \"Table of Contents\" heading near the top so readers immediately understand that the list is navigational.\r\n\r\nAlso added a \"Back to Top\" link at the end of the README to make scrolling easier.\r\n\r\nThis improves usability for users browsing the long README and addresses issue #1599.",
+            "committedDate": "2025-11-06T16:19:04Z",
+            "author": {
+              "name": "vipul264og",
+              "user": {
+                "login": "vipul264og"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6x6JnE",
+    "number": 1605,
+    "title": "Updated README File",
+    "body": "Enhanced the README's table of contents with a modern box layout, facilitating easier content navigation for new and existing users.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1605",
+    "createdAt": "2025-11-06T14:07:18Z",
+    "closedAt": "2026-02-21T09:22:16Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 41,
+    "deletions": 27,
+    "changedFiles": 1,
+    "author": {
+      "login": "deveshshukla"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY5YjliOTE1YWQ4ODZjNTIyYTBlYzk1NDQ1OWIwNTMzODk0NTBkMTc",
+            "message": "update the table of content layout",
+            "committedDate": "2025-11-06T13:39:13Z",
+            "author": {
+              "name": "Devesh Shukla",
+              "user": {
+                "login": "deveshshukla"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6xFTmV",
+    "number": 1602,
+    "title": "Java 3D Dev Link Not Available / \"Unauthorized\"",
+    "body": "https://lwjglgamedev.gitbooks.io/3d-game-development-with-lwjgl/content/\r\nfor me it says \"Unauthorized\", and the website cant be searched like normal blog/websites so this should probably be removed.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1602",
+    "createdAt": "2025-11-02T22:08:58Z",
+    "closedAt": "2025-11-03T15:25:46Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "thetoasta"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFjMDYyMTNhMWI0NjE3ZDkyNjc0OGRkMzBmMWRhZDZhZDA4MWY4MDM",
+            "message": "Java 3D Dev Link Patch\n\nttps://lwjglgamedev.gitbooks.io/ cant be searched and also the linked link isn't available.",
+            "committedDate": "2025-11-02T22:07:10Z",
+            "author": {
+              "name": "thetoasta",
+              "user": {
+                "login": "thetoasta"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM3OTgxZjJkM2UzYzFmODYzODg5OTQ0MjI3OGYxOGQyZjcwNjhhMmE",
+            "message": "Merge pull request #1 from thetoasta/patching-java-link\n\nJava 3D Dev Link Patch",
+            "committedDate": "2025-11-02T22:08:24Z",
+            "author": {
+              "name": "thetoasta",
+              "user": {
+                "login": "thetoasta"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6w_jPc",
+    "number": 1601,
+    "title": "update broken link",
+    "body": "Replace broken link \r\nhttps://pythonforengineers.com/build-a-reddit-bot-part-1/  with WORKING link\r\n https://pythonforengineers.com/blog/build-a-reddit-bot-part-1/",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1601",
+    "createdAt": "2025-11-01T15:13:54Z",
+    "closedAt": "2026-02-21T09:35:10Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Omarf2000"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDczMjAzNjY3Y2E3ZTk5MWEwYTMwNWI1ZGMyOTE0NmM1MWM5ZjUxZDM",
+            "message": "update broken link \n\nReplace broken link \r\nhttps://pythonforengineers.com/build-a-reddit-bot-part-1/ \r\nwith WORKING link\r\n https://pythonforengineers.com/blog/build-a-reddit-bot-part-1/",
+            "committedDate": "2025-11-01T15:13:17Z",
+            "author": {
+              "name": "Omar Emara",
+              "user": {
+                "login": "Omarf2000"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6w7XeD",
+    "number": 1600,
+    "title": "Add Conic section to README",
+    "body": "1000000",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1600",
+    "createdAt": "2025-10-31T22:56:04Z",
+    "closedAt": "2026-02-21T09:22:07Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "roobiinaa665-a11y"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhmY2VkMmU4YTc3YWI5ZDI3NThmNjdjYjU5MmI4YmRiY2E3OTU0Y2Q",
+            "message": "Add Conic section to README\n\n1000000",
+            "committedDate": "2025-10-31T22:55:42Z",
+            "author": {
+              "name": "roobiinaa665-a11y",
+              "user": {
+                "login": "roobiinaa665-a11y"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6vgiLz",
+    "number": 1584,
+    "title": "A HTTP server written on TypeScript HTTP/1",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1584",
+    "createdAt": "2025-10-24T12:42:53Z",
+    "closedAt": "2026-02-21T09:22:27Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 676,
+    "deletions": 0,
+    "changedFiles": 6,
+    "author": {
+      "login": "minhaj-my"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGUzNTlkNzNhN2Y0NTE4YTkwNDY3YjEwMTY5NDg2Y2NiNjhjMDZkZTY",
+            "message": "Add files via upload",
+            "committedDate": "2025-10-24T12:41:10Z",
+            "author": {
+              "name": "elisha",
+              "user": {
+                "login": "minhaj-my"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdkMzI4ODk1YzQzMzgyMmNiMjRiNjBhZGU5MmJlOWJiZGQwNWVkMWQ",
+            "message": "Add files via upload",
+            "committedDate": "2025-10-25T16:29:37Z",
+            "author": {
+              "name": "elisha",
+              "user": {
+                "login": "minhaj-my"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMyMTg5Zjg2YTJlOWYxNjY1NTU3MjhhZmU1NDU3ZjQ4NDkyMDIwMjM",
+            "message": "virtual dom",
+            "committedDate": "2025-10-28T16:48:02Z",
+            "author": {
+              "name": "Elisha",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQ2NWU3N2RlNGNlMDZiZGQ0OTcxYTdhNDliMDBmMWRiNDEzMWQ0OTI",
+            "message": "dom manupulatioin",
+            "committedDate": "2025-10-28T16:48:02Z",
+            "author": {
+              "name": "Elisha",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6udodN",
+    "number": 1579,
+    "title": "Add Go traceroute blog with explanation and full code",
+    "body": "This PR adds a detailed blog post explaining how to implement Traceroute in Go. \r\nIt includes:\r\n- Step-by-step explanation of TTL, IPv4 and ICMP\r\n- Packet flow diagrams\r\n- Full Go implementation",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1579",
+    "createdAt": "2025-10-18T18:35:43Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "20vikash"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVkOGVkMzJmNDMwY2FkNzRjM2QyODE3YmU0OGJlZTQxMjZjNWIwYjE",
+            "message": "Add Go traceroute blog with explanation and full code",
+            "committedDate": "2025-10-18T18:30:49Z",
+            "author": {
+              "name": "20vikash",
+              "user": {
+                "login": "20vikash"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7JV-Kz",
+          "state": "COMMENTED",
+          "body": "No conflicts!",
+          "createdAt": "2025-10-24T17:20:58Z",
+          "author": {
+            "login": "ashutoshdebug"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6s9Tur",
+    "number": 1573,
+    "title": "chore: small doc/data update by @ex1234",
+    "body": "Automated small contribution. Thank you!",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1573",
+    "createdAt": "2025-10-09T19:09:24Z",
+    "closedAt": "2025-10-10T18:44:35Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "ex1234"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZmOTJiZWYxOTFiOTg5MDkzMzgxYjU3NGFhNmZiYjJkNzRjOWM2NTQ",
+            "message": "chore: small doc/data update by @ex1234",
+            "committedDate": "2024-12-30T08:42:57Z",
+            "author": {
+              "name": "ex1234",
+              "user": {
+                "login": "ex1234"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6sZe5Q",
+    "number": 1572,
+    "title": "H",
+    "body": "This pull request introduces a fully interactive web application for exploring the \"Build Your Own X\" tutorial collection. It adds several documentation and feature files describing the new app, updates the tutorial database to include a new \"E-commerce / Marketplace\" category, and revises project documentation to reflect these enhancements. The changes focus on improving user experience, accessibility, and discoverability of tutorials through a modern, searchable, and visually appealing interface.\r\n\r\n**New Interactive Web App & Documentation:**\r\n\r\n* Added comprehensive documentation files: `FEATURES.md`, `START_HERE.md`, `WEB_APP_README.md`, and `SUMMARY.txt`, detailing the app's features, quick start instructions, technical highlights, keyboard shortcuts, and educational value. [[1]](diffhunk://#diff-0e40b74646edbfb06db3f21907c1b733d679d2cd52859d2e5885cb823a73fcaaR1-R171) [[2]](diffhunk://#diff-27f4c1eeb6dd4713bbe53af2753811b30a4586dc9709d48b4264a342591b6241R1-R170) [[3]](diffhunk://#diff-ef48a904611594419944a8c4122e95999382a43cc76609d7c785a5c327759547R1-R130) [[4]](diffhunk://#diff-8dee4623ac94b7407f2d244a2de252a0d3c926e5b9cbb565c6a1066831fd2547R1-R127)\r\n\r\n**Tutorial Database Updates:**\r\n\r\n* Introduced a new \"E-commerce / Marketplace\" category to the tutorial list in `README.md`, complete with multiple tutorials in various languages and frameworks. [[1]](diffhunk://#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R19) [[2]](diffhunk://#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R154-R170)\r\n* Updated the issue template in `ISSUE_TEMPLATE.md` to include the \"E-commerce / Marketplace\" category for new tutorial submissions.\r\n\r\n**Project Structure & User Experience:**\r\n\r\n* Provided a clear overview of the new project structure, including all relevant files for the web app (HTML, CSS, JS, JSON data, Python server, and documentation). [[1]](diffhunk://#diff-0e40b74646edbfb06db3f21907c1b733d679d2cd52859d2e5885cb823a73fcaaR1-R171) [[2]](diffhunk://#diff-27f4c1eeb6dd4713bbe53af2753811b30a4586dc9709d48b4264a342591b6241R1-R170) [[3]](diffhunk://#diff-8dee4623ac94b7407f2d244a2de252a0d3c926e5b9cbb565c6a1066831fd2547R1-R127)\r\n* Outlined user instructions for running and exploring the app, emphasizing features such as search, filtering, surprise recommendations, and keyboard navigation. [[1]](diffhunk://#diff-27f4c1eeb6dd4713bbe53af2753811b30a4586dc9709d48b4264a342591b6241R1-R170) [[2]](diffhunk://#diff-ef48a904611594419944a8c4122e95999382a43cc76609d7c785a5c327759547R1-R130) [[3]](diffhunk://#diff-8dee4623ac94b7407f2d244a2de252a0d3c926e5b9cbb565c6a1066831fd2547R1-R127)\r\n\r\n**Educational & Technical Highlights:**\r\n\r\n* Highlighted the app\u2019s educational value and technical implementation, including pure vanilla HTML/CSS/JS, Python data extraction, responsive design, and accessibility features. [[1]](diffhunk://#diff-0e40b74646edbfb06db3f21907c1b733d679d2cd52859d2e5885cb823a73fcaaR1-R171) [[2]](diffhunk://#diff-ef48a904611594419944a8c4122e95999382a43cc76609d7c785a5c327759547R1-R130) [[3]](diffhunk://#diff-8dee4623ac94b7407f2d244a2de252a0d3c926e5b9cbb565c6a1066831fd2547R1-R127)\r\n\r\n**Visual & Accessibility Improvements:**\r\n\r\n* Detailed the app\u2019s modern UI design, color palette, animations, and responsive layout, making tutorial exploration visually engaging and accessible across devices. [[1]](diffhunk://#diff-0e40b74646edbfb06db3f21907c1b733d679d2cd52859d2e5885cb823a73fcaaR1-R171) [[2]](diffhunk://#diff-ef48a904611594419944a8c4122e95999382a43cc76609d7c785a5c327759547R1-R130) [[3]](diffhunk://#diff-8dee4623ac94b7407f2d244a2de252a0d3c926e5b9cbb565c6a1066831fd2547R1-R127)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1572",
+    "createdAt": "2025-10-07T01:39:58Z",
+    "closedAt": "2025-10-07T01:40:23Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3843,
+    "deletions": 0,
+    "changedFiles": 11,
+    "author": {
+      "login": "sahiixx"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGViYzZlYzM0MzNiNjY5MjI1OGU3OGI1NTI4OGE4MjBmMWEzM2ZlZmM",
+            "message": "Initial plan",
+            "committedDate": "2025-10-02T07:18:43Z",
+            "author": {
+              "name": "copilot-swe-agent[bot]",
+              "user": {
+                "login": "Copilot"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGUwYjA2ZDY5NzBhZmE4ZmViZTQzZDNjNTZhYzVmYjcyOGI4ZTNhMTU",
+            "message": "Add E-commerce / Marketplace category with monetizable application tutorials\n\nCo-authored-by: sahiixx <221578902+sahiixx@users.noreply.github.com>",
+            "committedDate": "2025-10-02T07:23:28Z",
+            "author": {
+              "name": "copilot-swe-agent[bot]",
+              "user": {
+                "login": "Copilot"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdhMDVhNmNiNWYzNzI2ZTA5NTQ3NzQ4OWU0ZDBhMzM5NTUzODM0NWM",
+            "message": "Merge pull request #1 from sahiixx/copilot/fix-bd9534cb-152d-4cc9-9527-6871a6ad0d92\n\nAdd E-commerce / Marketplace category for building monetizable applications",
+            "committedDate": "2025-10-02T07:39:14Z",
+            "author": {
+              "name": "Sahiix@1",
+              "user": {
+                "login": "sahiixx"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk3NTIxOTVmY2Q5M2EwMjZjZTk2N2Q5YTg5ZGRhZTU5OGMxMTIxNWI",
+            "message": "Checkpoint before follow-up message\n\nCo-authored-by: sahiixofficial <sahiixofficial@gmail.com>",
+            "committedDate": "2025-10-02T16:05:02Z",
+            "author": {
+              "name": "Cursor Agent",
+              "user": {
+                "login": "cursoragent"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRiZWM0NjhlYjEzMGY4NDlhNTQ5MDY2ZDBhOTRkOTU4N2NhOWEyMjM",
+            "message": "feat: Add interactive web app for tutorials\n\nThis commit introduces a fully interactive web application for exploring the \"Build Your Own X\" tutorials. It includes features like search, filtering, random selection, and a modern UI.\n\nCo-authored-by: sahiixofficial <sahiixofficial@gmail.com>",
+            "committedDate": "2025-10-02T16:25:09Z",
+            "author": {
+              "name": "Cursor Agent",
+              "user": {
+                "login": "cursoragent"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM4Y2Q3YWJkZWE0MWU3YWRlNzkxMGUwODA2NjQxZWQzM2Y0YjEyYjY",
+            "message": "Merge pull request #2 from sahiixx/cursor/build-and-surprise-from-repo-5159\n\nBuild and surprise from repo",
+            "committedDate": "2025-10-07T01:38:13Z",
+            "author": {
+              "name": "Sahiix@1",
+              "user": {
+                "login": "sahiixx"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7FLDTU",
+          "state": "COMMENTED",
+          "body": "## Pull Request Overview\n\nThis pull request introduces a fully interactive web application for exploring the \"Build Your Own X\" tutorial collection. It enhances the repository by adding comprehensive documentation and feature files describing the new web app, updating the tutorial database to include a new \"E-commerce / Marketplace\" category, and providing detailed user instructions for the enhanced experience.\n\n- Adds an interactive web application with search, filtering, and discovery features\n- Introduces an \"E-commerce / Marketplace\" category with 14 new tutorials\n- Provides comprehensive documentation for setup and usage\n\n### Reviewed Changes\n\nCopilot reviewed 11 out of 11 changed files in this pull request and generated no comments.\n\n<details>\n<summary>Show a summary per file</summary>\n\n| File | Description |\r\n| ---- | ----------- |\r\n| tutorials_data.json | Complete tutorial database containing all 359 tutorials in JSON format |\r\n| style.css | Modern CSS styling with gradients, animations, and responsive design |\r\n| server.py | Simple HTTP server implementation for serving the web application |\r\n| index.html | Main HTML structure for the interactive web interface |\r\n| app.js | JavaScript application logic for search, filtering, and interactivity |\r\n| WEB_APP_README.md | Complete documentation for the web application features and usage |\r\n| SUMMARY.txt | Comprehensive summary of the project and its features |\r\n| START_HERE.md | Quick start guide for users to begin using the application |\r\n| README.md | Updated main README with new \"E-commerce / Marketplace\" category |\r\n| ISSUE_TEMPLATE.md | Updated issue template to include the new category |\r\n| FEATURES.md | Detailed breakdown of all application features and technical highlights |\n</details>\n\n\n\n\n\n\n---\n\n<sub>**Tip:** Customize your code reviews with copilot-instructions.md. <a href=\"/codecrafters-io/build-your-own-x/new/master/.github?filename=copilot-instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Create the file</a> or <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">learn how to get started</a>.</sub>",
+          "createdAt": "2025-10-07T01:40:15Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6sHoI5",
+    "number": 1569,
+    "title": "Added arcade library option to Games/Python category to README.md",
+    "body": "Adds \"Developing games with Arcade Library\" to Game/Python. \r\nFixes #1568",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1569",
+    "createdAt": "2025-10-05T01:57:02Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "whysixthreeseven"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMwMWYyNTNjZjBkZmZkMmRmOGNjZjc4ODNlMDE5YzFhNmExMWRlOTc",
+            "message": "Update README.md\n\nAdds \"Developing games with Arcade Library\" to Game/Python.\nFixes #1568",
+            "committedDate": "2025-10-05T01:54:58Z",
+            "author": {
+              "name": "Andrey Vostokov",
+              "user": {
+                "login": "whysixthreeseven"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6r2xFL",
+    "number": 1567,
+    "title": "docs: update Python Reddit bot tutorial link",
+    "body": "Updates the broken Python Reddit bot tutorial link\r\n\r\nFixes #1082, #1524, #1612\r\nRelated PRs: #1601, #1635",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1567",
+    "createdAt": "2025-10-02T22:35:23Z",
+    "closedAt": "2026-02-21T09:34:42Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:42Z",
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "jiminjungg"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMwYjIyNDJiMTAyMmJiZjU2MTA3MDY1YjkyNTdmMTA2MTg2ODZmNjM",
+            "message": "docs: update Python Reddit bot tutorial link",
+            "committedDate": "2025-10-02T22:24:03Z",
+            "author": {
+              "name": "Jimin Jung",
+              "user": {
+                "login": "jiminjungg"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6rODGi",
+    "number": 1564,
+    "title": "Rename README.md to S.v saver vard",
+    "body": "<!doctype html>\r\n<html lang=\"hi\">\r\n<head>\r\n  <meta charset=\"utf-8\" />\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n  <title>Satbeer \u2014 S.V Sarver Vard</title>\r\n  <style>\r\n    :root{\r\n      --bg:#0f1724;\r\n      --card:#0b1220;\r\n      --accent:#7dd3fc;\r\n      --muted:#94a3b8;\r\n    }\r\n    *{box-sizing:border-box}\r\n    body{\r\n      margin:0;\r\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Noto Sans\", \"Helvetica Neue\", Arial;\r\n      background: linear-gradient(180deg, #071021 0%, #0f1a2a 100%);\r\n      color: #e6f0ff;\r\n      min-height:100vh;\r\n      display:flex;\r\n      align-items:center;\r\n      justify-content:center;\r\n      padding:24px;\r\n    }\r\n    .card{\r\n      width:100%;\r\n      max-width:720px;\r\n      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));\r\n      border-radius:16px;\r\n      padding:28px;\r\n      box-shadow: 0 10px 30px rgba(2,6,23,0.6);\r\n      border: 1px solid rgba(255,255,255,0.04);\r\n    }\r\n    header{\r\n      display:flex;\r\n      gap:16px;\r\n      align-items:center;\r\n    }\r\n    .avatar{\r\n      width:84px;height:84px;border-radius:12px;\r\n      background: linear-gradient(135deg, #065f46, #0891b2);\r\n      display:flex;align-items:center;justify-content:center;\r\n      font-weight:700;font-size:32px;color:white;\r\n      flex-shrink:0;\r\n      box-shadow: 0 6px 18px rgba(3,7,18,0.6);\r\n    }\r\n    h1{\r\n      margin:0;font-size:32px;letter-spacing:0.6px;\r\n    }\r\n    p.subtitle{\r\n      margin:4px 0 0 0;color:var(--muted);\r\n      font-size:14px;\r\n    }\r\n    .controls{\r\n      margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;\r\n    }\r\n    button{\r\n      background:transparent;border:1px solid rgba(255,255,255,0.08);\r\n      padding:10px 14px;border-radius:10px;color:inherit;\r\n      cursor:pointer;font-weight:600;\r\n      transition:all .18s ease;\r\n      backdrop-filter: blur(6px);\r\n    }\r\n    button.primary{\r\n      background:linear-gradient(90deg,#0891b2,#06b6d4);\r\n      color:#041322;border:0;\r\n      box-shadow: 0 8px 20px rgba(3,7,18,0.5);\r\n    }\r\n    button:hover{transform:translateY(-3px)}\r\n    .meta{\r\n      margin-top:18px;color:var(--muted);font-size:13px;\r\n    }\r\n\r\n    /* responsive adjustments */\r\n    @media (max-width:420px){\r\n      header{gap:12px}\r\n      .avatar{width:64px;height:64px;font-size:26px}\r\n      h1{font-size:24px}\r\n    }\r\n  </style>\r\n</head>\r\n<body>\r\n  <div class=\"card\" role=\"main\">\r\n    <header>\r\n      <div class=\"avatar\" id=\"avatar\">S</div>\r\n      <div>\r\n        <h1 id=\"mainName\">Satbeer</h1>\r\n        <p class=\"subtitle\" id=\"subName\">S.V Sarver Vard</p>\r\n      </div>\r\n    </header>\r\n\r\n    <div class=\"controls\">\r\n      <button class=\"primary\" id=\"editBtn\">\u0928\u093e\u092e \u092c\u0926\u0932\u094b / Edit Name</button>\r\n      <button id=\"copyBtn\">Copy Name</button>\r\n      <button id=\"downloadBtn\">Download as TXT</button>\r\n    </div>\r\n\r\n    <p class=\"meta\">\r\n      \u092f\u0939 \u091b\u094b\u091f\u093e \u092a\u0947\u091c \u092e\u094b\u092c\u093e\u0907\u0932-\u092b\u093c\u094d\u0930\u0947\u0902\u0921\u0932\u0940 \u0939\u0948 \u2014 \"Edit Name\" \u0938\u0947 \u0928\u093e\u092e \u092c\u0926\u0932 \u0938\u0915\u0924\u0947 \u0939\u094b, \"Copy Name\" \u0938\u0947 clipboard \u092e\u0947\u0902 \u091a\u0932\u0947 \u091c\u093e\u090f\u0917\u093e, \u0914\u0930 \"Download as TXT\" \u0938\u0947 \u0928\u093e\u092e \u0915\u0940 \u092b\u093c\u093e\u0907\u0932 \u092c\u0928\u093e\u0915\u0930 \u0921\u093e\u0909\u0928\u0932\u094b\u0921 \u0915\u0930 \u0932\u094b\u0964\r\n    </p>\r\n  </div>\r\n\r\n  <script>\r\n    const mainName = document.getElementById('mainName');\r\n    const subName = document.getElementById('subName');\r\n    const avatar = document.getElementById('avatar');\r\n    const editBtn = document.getElementById('editBtn');\r\n    const copyBtn = document.getElementById('copyBtn');\r\n    const downloadBtn = document.getElementById('downloadBtn');\r\n\r\n    function updateAvatarLetter(){\r\n      const txt = mainName.textContent.trim();\r\n      avatar.textContent = txt ? txt[0].toUpperCase() : 'S';\r\n    }\r\n    updateAvatarLetter();\r\n\r\n    editBtn.addEventListener('click', () => {\r\n      const newMain = prompt('\u092e\u0941\u0916\u094d\u092f \u0928\u093e\u092e \u0921\u093e\u0932\u094b (example: Satbeer):', mainName.textContent) || mainName.textContent;\r\n      const newSub  = prompt('\u091b\u094b\u091f\u093e \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u0921\u093e\u0932\u094b (example: S.V Sarver Vard):', subName.textContent) || subName.textContent;\r\n      mainName.textContent = newMain.trim();\r\n      subName.textContent = newSub.trim();\r\n      updateAvatarLetter();\r\n    });\r\n\r\n    copyBtn.addEventListener('click', async () => {\r\n      const text = mainName.textContent + ' \u2014 ' + subName.textContent;\r\n      try{\r\n        await navigator.clipboard.writeText(text);\r\n        alert('\u0928\u093e\u092e clipboard \u092e\u0947\u0902 copy \u0939\u0941\u0906:\\n' + text);\r\n      }catch(e){\r\n        // fallback\r\n        const ta = document.createElement('textarea');\r\n        ta.value = text; document.body.appendChild(ta);\r\n        ta.select(); document.execCommand('copy'); ta.remove();\r\n        alert('Copied (fallback): ' + text);\r\n      }\r\n    });\r\n\r\n    downloadBtn.addEventListener('click', () => {\r\n      const text = mainName.textContent + ' - ' + subName.textContent;\r\n      const blob = new Blob([text], {type:'text/plain;charset=utf-8'});\r\n      const url = URL.createObjectURL(blob);\r\n      const a = document.createElement('a');\r\n      a.href = url; a.download = (mainName.textContent || 'name') + '.txt';\r\n      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);\r\n    });\r\n  </script>\r\n</body>\r\n</html>\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> No file changes in this PR; the diff is empty.\n> \n> <sup>Written by [Cursor Bugbot](https://cursor.com/dashboard?tab=bugbot) for commit 38bfe2e29f0e293a96c649d7ec00ab59bc0fe044. This will update automatically on new commits. Configure [here](https://cursor.com/dashboard?tab=bugbot).</sup>\n<!-- /CURSOR_SUMMARY -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1564",
+    "createdAt": "2025-09-30T01:39:54Z",
+    "closedAt": "2026-02-21T09:22:05Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "shivamprajapatishivam702-hash"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM4YmZlMmUyOWYwZTI5M2E5NmM2NDlkN2VjMDBhYjU5YmMwZmUwNDQ",
+            "message": "Rename README.md to S.v saver vard \n\n<!doctype html>\r\n<html lang=\"hi\">\r\n<head>\r\n  <meta charset=\"utf-8\" />\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n  <title>Satbeer \u2014 S.V Sarver Vard</title>\r\n  <style>\r\n    :root{\r\n      --bg:#0f1724;\r\n      --card:#0b1220;\r\n      --accent:#7dd3fc;\r\n      --muted:#94a3b8;\r\n    }\r\n    *{box-sizing:border-box}\r\n    body{\r\n      margin:0;\r\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Noto Sans\", \"Helvetica Neue\", Arial;\r\n      background: linear-gradient(180deg, #071021 0%, #0f1a2a 100%);\r\n      color: #e6f0ff;\r\n      min-height:100vh;\r\n      display:flex;\r\n      align-items:center;\r\n      justify-content:center;\r\n      padding:24px;\r\n    }\r\n    .card{\r\n      width:100%;\r\n      max-width:720px;\r\n      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));\r\n      border-radius:16px;\r\n      padding:28px;\r\n      box-shadow: 0 10px 30px rgba(2,6,23,0.6);\r\n      border: 1px solid rgba(255,255,255,0.04);\r\n    }\r\n    header{\r\n      display:flex;\r\n      gap:16px;\r\n      align-items:center;\r\n    }\r\n    .avatar{\r\n      width:84px;height:84px;border-radius:12px;\r\n      background: linear-gradient(135deg, #065f46, #0891b2);\r\n      display:flex;align-items:center;justify-content:center;\r\n      font-weight:700;font-size:32px;color:white;\r\n      flex-shrink:0;\r\n      box-shadow: 0 6px 18px rgba(3,7,18,0.6);\r\n    }\r\n    h1{\r\n      margin:0;font-size:32px;letter-spacing:0.6px;\r\n    }\r\n    p.subtitle{\r\n      margin:4px 0 0 0;color:var(--muted);\r\n      font-size:14px;\r\n    }\r\n    .controls{\r\n      margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;\r\n    }\r\n    button{\r\n      background:transparent;border:1px solid rgba(255,255,255,0.08);\r\n      padding:10px 14px;border-radius:10px;color:inherit;\r\n      cursor:pointer;font-weight:600;\r\n      transition:all .18s ease;\r\n      backdrop-filter: blur(6px);\r\n    }\r\n    button.primary{\r\n      background:linear-gradient(90deg,#0891b2,#06b6d4);\r\n      color:#041322;border:0;\r\n      box-shadow: 0 8px 20px rgba(3,7,18,0.5);\r\n    }\r\n    button:hover{transform:translateY(-3px)}\r\n    .meta{\r\n      margin-top:18px;color:var(--muted);font-size:13px;\r\n    }\r\n\r\n    /* responsive adjustments */\r\n    @media (max-width:420px){\r\n      header{gap:12px}\r\n      .avatar{width:64px;height:64px;font-size:26px}\r\n      h1{font-size:24px}\r\n    }\r\n  </style>\r\n</head>\r\n<body>\r\n  <div class=\"card\" role=\"main\">\r\n    <header>\r\n      <div class=\"avatar\" id=\"avatar\">S</div>\r\n      <div>\r\n        <h1 id=\"mainName\">Satbeer</h1>\r\n        <p class=\"subtitle\" id=\"subName\">S.V Sarver Vard</p>\r\n      </div>\r\n    </header>\r\n\r\n    <div class=\"controls\">\r\n      <button class=\"primary\" id=\"editBtn\">\u0928\u093e\u092e \u092c\u0926\u0932\u094b / Edit Name</button>\r\n      <button id=\"copyBtn\">Copy Name</button>\r\n      <button id=\"downloadBtn\">Download as TXT</button>\r\n    </div>\r\n\r\n    <p class=\"meta\">\r\n      \u092f\u0939 \u091b\u094b\u091f\u093e \u092a\u0947\u091c \u092e\u094b\u092c\u093e\u0907\u0932-\u092b\u093c\u094d\u0930\u0947\u0902\u0921\u0932\u0940 \u0939\u0948 \u2014 \"Edit Name\" \u0938\u0947 \u0928\u093e\u092e \u092c\u0926\u0932 \u0938\u0915\u0924\u0947 \u0939\u094b, \"Copy Name\" \u0938\u0947 clipboard \u092e\u0947\u0902 \u091a\u0932\u0947 \u091c\u093e\u090f\u0917\u093e, \u0914\u0930 \"Download as TXT\" \u0938\u0947 \u0928\u093e\u092e \u0915\u0940 \u092b\u093c\u093e\u0907\u0932 \u092c\u0928\u093e\u0915\u0930 \u0921\u093e\u0909\u0928\u0932\u094b\u0921 \u0915\u0930 \u0932\u094b\u0964\r\n    </p>\r\n  </div>\r\n\r\n  <script>\r\n    const mainName = document.getElementById('mainName');\r\n    const subName = document.getElementById('subName');\r\n    const avatar = document.getElementById('avatar');\r\n    const editBtn = document.getElementById('editBtn');\r\n    const copyBtn = document.getElementById('copyBtn');\r\n    const downloadBtn = document.getElementById('downloadBtn');\r\n\r\n    function updateAvatarLetter(){\r\n      const txt = mainName.textContent.trim();\r\n      avatar.textContent = txt ? txt[0].toUpperCase() : 'S';\r\n    }\r\n    updateAvatarLetter();\r\n\r\n    editBtn.addEventListener('click', () => {\r\n      const newMain = prompt('\u092e\u0941\u0916\u094d\u092f \u0928\u093e\u092e \u0921\u093e\u0932\u094b (example: Satbeer):', mainName.textContent) || mainName.textContent;\r\n      const newSub  = prompt('\u091b\u094b\u091f\u093e \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u0921\u093e\u0932\u094b (example: S.V Sarver Vard):', subName.textContent) || subName.textContent;\r\n      mainName.textContent = newMain.trim();\r\n      subName.textContent = newSub.trim();\r\n      updateAvatarLetter();\r\n    });\r\n\r\n    copyBtn.addEventListener('click', async () => {\r\n      const text = mainName.textContent + ' \u2014 ' + subName.textContent;\r\n      try{\r\n        await navigator.clipboard.writeText(text);\r\n        alert('\u0928\u093e\u092e clipboard \u092e\u0947\u0902 copy \u0939\u0941\u0906:\\n' + text);\r\n      }catch(e){\r\n        // fallback\r\n        const ta = document.createElement('textarea');\r\n        ta.value = text; document.body.appendChild(ta);\r\n        ta.select(); document.execCommand('copy'); ta.remove();\r\n        alert('Copied (fallback): ' + text);\r\n      }\r\n    });\r\n\r\n    downloadBtn.addEventListener('click', () => {\r\n      const text = mainName.textContent + ' - ' + subName.textContent;\r\n      const blob = new Blob([text], {type:'text/plain;charset=utf-8'});\r\n      const url = URL.createObjectURL(blob);\r\n      const a = document.createElement('a');\r\n      a.href = url; a.download = (mainName.textContent || 'name') + '.txt';\r\n      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);\r\n    });\r\n  </script>\r\n</body>\r\n</html>",
+            "committedDate": "2025-09-30T01:38:26Z",
+            "author": {
+              "name": "shivamprajapatishivam702-hash",
+              "user": {
+                "login": "shivamprajapatishivam702-hash"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6ocE6M",
+    "number": 1559,
+    "title": "Open",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1559",
+    "createdAt": "2025-09-13T21:00:24Z",
+    "closedAt": "2025-09-13T21:16:06Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 2,
+    "author": {
+      "login": "Will100001"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNjZjdhYmIzNTllMGE5OWZmODdhMjE4ZWYyNjRkMWRiMTk5ZTRiOTI",
+            "message": "Initial plan",
+            "committedDate": "2025-09-13T20:52:57Z",
+            "author": {
+              "name": "copilot-swe-agent[bot]",
+              "user": {
+                "login": "Copilot"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVjMTQzNGQ2Zjc0YTNkYzE2ZmNkMzkwMWE2YmUzMzM3OTlhOWNiOGE",
+            "message": "Merge pull request #1 from Will100001/copilot/fix-ec61c83c-d94e-4733-8a64-a15a86459be4",
+            "committedDate": "2025-09-13T20:53:26Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZmYzFlNTBkNTJjZTg4N2NlMWE4NjIyMDY0YjUzOTA3NTljYmEzNGM",
+            "message": "Initial plan",
+            "committedDate": "2025-09-13T20:57:38Z",
+            "author": {
+              "name": "copilot-swe-agent[bot]",
+              "user": {
+                "login": "Copilot"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ1OTM3NmRmZDA5MWRiYTE3Yjg4MWJkNzg3ODQxNzBiMzdjNTQ4YTI",
+            "message": "Create copilot-instructions.md file",
+            "committedDate": "2025-09-13T20:58:36Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdjYjcwNjNhODM1NDNjNjZkNjRiMzA3OTg3MTVkZjFlY2MxNGMwMzI",
+            "message": "Update .github/copilot-instructions.md\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+            "committedDate": "2025-09-13T20:59:21Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY1OTMwMGNkMGM2ZmE4YzA4Mjg3Yzg1OGFhNzU2ZmNlYzgxMTJjMDc",
+            "message": "Merge branch 'codecrafters-io:master' into master",
+            "committedDate": "2025-09-13T20:59:48Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZiYTA0MDM1YTIxODdjYTRmMzVlZjkyMzk3N2U1NDM1NTdjNWVlYjc",
+            "message": "Enhance VNC server with screen recording and LAN monitoring features.\n\nEnhance VNC server with screen recording and LAN monitoring features.",
+            "committedDate": "2025-09-13T21:02:15Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRmOWEyYzdiNzk2OThhNWNiN2EzNjUyOTIxZDU0YzU5ZTc0NDEwZjk",
+            "message": "Merge pull request #3 from Will100001/Will100001-patch-1",
+            "committedDate": "2025-09-13T21:02:48Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDEzNzM3YzU1OGEzMjg4N2VmZmM1Yjk4ODYyY2VhNjU0YzlkMTZiNWU",
+            "message": "Create README.md in .github directory",
+            "committedDate": "2025-09-13T21:04:32Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg5MGQ1YzcxMzM2MzBlMGE4NGFiYWQwMzAxNzQ4NmJjZmQ0NWM4ODc",
+            "message": "Initial plan",
+            "committedDate": "2025-09-13T21:08:20Z",
+            "author": {
+              "name": "copilot-swe-agent[bot]",
+              "user": {
+                "login": "Copilot"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVhMjdlMTVkMDZhZDE3NzlmYTBiODJhMjk1YzU4ZjIxZWI5MjVjYWQ",
+            "message": "Merge pull request #4 from Will100001/copilot/fix-98ca6c07-a29f-4dba-b392-b1ce80523056",
+            "committedDate": "2025-09-13T21:08:48Z",
+            "author": {
+              "name": "Will100001",
+              "user": {
+                "login": "Will100001"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7AAnup",
+          "state": "COMMENTED",
+          "body": "Copilot wasn't able to review any files in this pull request.\n\n\n\n---\n\n<sub>**Tip:** Customize your code reviews with copilot-instructions.md. <a href=\"/codecrafters-io/build-your-own-x/new/master/.github?filename=copilot-instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Create the file</a> or <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">learn how to get started</a>.</sub>",
+          "createdAt": "2025-09-13T21:00:27Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM7AAny2",
+          "state": "COMMENTED",
+          "body": "Copilot wasn't able to review any files in this pull request.\n\n\n\n---\n\n<sub>**Tip:** Customize your code reviews with copilot-instructions.md. <a href=\"/codecrafters-io/build-your-own-x/new/master/.github?filename=copilot-instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Create the file</a> or <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">learn how to get started</a>.</sub>",
+          "createdAt": "2025-09-13T21:00:51Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6nLkLN",
+    "number": 1553,
+    "title": "Adding new section For Processor Design",
+    "body": "Hello Maintainer,\r\njust adding the section for hardware designing as well\r\nhere adding processor design and in the processor design i am adding the link for Bruno Lavy's Tutorial From Blinker to RISC-V",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1553",
+    "createdAt": "2025-09-06T12:41:50Z",
+    "closedAt": "2026-02-21T09:34:05Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:05Z",
+    "additions": 5,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "darshilshah7070"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGJjN2E1ZDZkYWYyZTIwN2Q1NTg1YTU4YzQ0MGYwNGEzMjQ0ODk2ZWE",
+            "message": "Adding new section For Processor Design",
+            "committedDate": "2025-09-06T12:40:26Z",
+            "author": {
+              "name": "Darshil Shah",
+              "user": {
+                "login": "darshilshah7070"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6mGSCj",
+    "number": 1549,
+    "title": "Remove C: Roll your own toy UNIX-clone OS",
+    "body": "The link to the website, http://jamesmolloy.co.uk/tutorial_html/, does not work.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1549",
+    "createdAt": "2025-08-30T09:20:47Z",
+    "closedAt": "2025-10-03T10:58:07Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "appleroll"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdkYjc5YzM2MWU1YzIyNjU1NjgwZTg0YzgzYmI1MDBiZDRjODMyZmI",
+            "message": "Remove Roll your own toy UNIX-clone OS\n\nThe link does not work",
+            "committedDate": "2025-08-30T09:19:47Z",
+            "author": {
+              "name": "Ethan Zhang",
+              "user": {
+                "login": "appleroll"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6l3p_2",
+    "number": 1548,
+    "title": "Removed missing video link ",
+    "body": "Removes the Java Voxel Engine video link, due to the video no longer being available.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1548",
+    "createdAt": "2025-08-28T19:57:11Z",
+    "closedAt": "2025-08-29T00:08:20Z",
+    "merged": true,
+    "mergedAt": "2025-08-29T00:08:20Z",
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "CodeCrateDev"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDBiYmIwMTFjZjBlMzA5YWRiN2U0ODA4OTNhODg4NDZmMzUzOGNmODE",
+            "message": "Removed links that no longer function\n\nRemoved links:\n- Java Voxel Engine Tutorial\n- 3D Game Development with LWJGL 3",
+            "committedDate": "2025-08-28T15:52:36Z",
+            "author": {
+              "name": "CodeCrate",
+              "user": {
+                "login": "CodeCrateDev"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQyN2U2N2Y1OGZmNTJiMWE1N2I2YmE2NGE3NDBjNDQ0MTczNDU1ODM",
+            "message": "Reverted link removal\n\nReverted the removal of the Java 3D Game Development with LWJGL 3 link.",
+            "committedDate": "2025-08-28T16:14:55Z",
+            "author": {
+              "name": "CodeCrate",
+              "user": {
+                "login": "CodeCrateDev"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6l1cfp",
+    "number": 1547,
+    "title": "Removed links that no longer function",
+    "body": "Removed links:\r\n- Java Voxel Engine Tutorial\r\n- 3D Game Development with LWJGL 3",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1547",
+    "createdAt": "2025-08-28T15:53:34Z",
+    "closedAt": "2025-08-28T18:47:44Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "CodeCrateDev"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDBiYmIwMTFjZjBlMzA5YWRiN2U0ODA4OTNhODg4NDZmMzUzOGNmODE",
+            "message": "Removed links that no longer function\n\nRemoved links:\n- Java Voxel Engine Tutorial\n- 3D Game Development with LWJGL 3",
+            "committedDate": "2025-08-28T15:52:36Z",
+            "author": {
+              "name": "CodeCrate",
+              "user": {
+                "login": "CodeCrateDev"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQyN2U2N2Y1OGZmNTJiMWE1N2I2YmE2NGE3NDBjNDQ0MTczNDU1ODM",
+            "message": "Reverted link removal\n\nReverted the removal of the Java 3D Game Development with LWJGL 3 link.",
+            "committedDate": "2025-08-28T16:14:55Z",
+            "author": {
+              "name": "CodeCrate",
+              "user": {
+                "login": "CodeCrateDev"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6lpah8",
+    "number": 1546,
+    "title": "docs: docs: pluralize 'Command-Line Tool' heading in README",
+    "body": "- Updated heading from \"Command-Line Tool\" to \"Command-Line Tools\" for consistency across categories in the README.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1546",
+    "createdAt": "2025-08-27T17:33:32Z",
+    "closedAt": "2026-02-21T09:22:21Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "KeRwiZ"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE3ZDJiZGE2MTk2YjcwYTVmZGZiYjk2ZDA1M2U0NDAyMDFhYjA0Njc",
+            "message": "docs: pluralize Command-Line Tool heading for consistency",
+            "committedDate": "2025-08-27T17:32:37Z",
+            "author": {
+              "name": "KeRwiZ",
+              "user": {
+                "login": "KeRwiZ"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6lErMl",
+    "number": 1543,
+    "title": "feat: add SlowTorch for building Neural Networks from scratch",
+    "body": "- add repository link to a project to build your own PyTorch (autograd engine) from scratch in pure Python",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1543",
+    "createdAt": "2025-08-24T02:04:27Z",
+    "closedAt": "2026-02-21T09:34:19Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:19Z",
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "xames3"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE5NWE2MTUwZTA3Y2UxNjljZWZhZjYwNmQ3Njc1NzBkODg3MzRlNDU",
+            "message": "feat: add SlowTorch for building Neural Networks from scratch\n\nSigned-off-by: Akshay Mestry <xa@mes3.dev>",
+            "committedDate": "2025-08-24T02:02:19Z",
+            "author": {
+              "name": "Akshay Mestry",
+              "user": {
+                "login": "xames3"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6kITfa",
+    "number": 1538,
+    "title": "Fix link to \"F#: Building Neural Networks in F#\", add both parts",
+    "body": "Fixes #1537 ",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1538",
+    "createdAt": "2025-08-18T15:10:50Z",
+    "closedAt": "2026-02-21T09:34:46Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:46Z",
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Velnbur"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA4ZGVkMjM2NjA3NGI2OThmNDBkYThhNmZiNTIxNzdlNWMzYzExNDg",
+            "message": "Update link of \"F#: Building Neural Networks in F#\"",
+            "committedDate": "2025-08-18T15:04:03Z",
+            "author": {
+              "name": "Kyrylo Baibula",
+              "user": {
+                "login": "Velnbur"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQwNDJiYThkOTA1YjA3ODM4NmE1ZmUyNWQ5ZTExNzVlYzExYjIxYzY",
+            "message": "Add Part 2 of \"F#: Building Neural Networks in F#\"",
+            "committedDate": "2025-08-18T15:23:48Z",
+            "author": {
+              "name": "Kyrylo Baibula",
+              "user": {
+                "login": "Velnbur"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM67Zo2y",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-08-22T10:57:15Z",
+          "author": {
+            "login": "MohamedAymenSbei"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6kAHMv",
+    "number": 1534,
+    "title": "Added memory based search engine written in Go",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1534",
+    "createdAt": "2025-08-17T19:44:22Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "mg52"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMzNzEzM2JmZTA3MTZiZmMyNDQzODc2NmJmNzUzMGVmMGUwNDFlOWQ",
+            "message": "Added memory based search engine written in Go",
+            "committedDate": "2025-08-17T19:44:05Z",
+            "author": {
+              "name": "Mustafa G\u00f6rdesli",
+              "user": {
+                "login": "mg52"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6i5Dly",
+    "number": 1528,
+    "title": "Update README.md",
+    "body": "feat: Add user authentication system\r\n\r\nAdds a new user authentication system to the application, including user registration, login, and password reset functionality.\r\n\r\nThis change addresses a long-standing request to secure user data and enable personalized user experiences. The implementation uses JWTs for session management and Argon2 for secure password hashing. New endpoints have been added at `/api/auth/register`, `/api/auth/login`, and `/api/auth/reset`. A new `AuthService` was created to handle all authentication logic.\r\n\r\nThe new system requires a `JWT_SECRET` environment variable to be set. It also introduces a minor breaking change: users must now be logged in to access previously public profile pages.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1528",
+    "createdAt": "2025-08-09T18:07:33Z",
+    "closedAt": "2026-02-21T09:22:08Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 35,
+    "deletions": 170,
+    "changedFiles": 1,
+    "author": {
+      "login": "MohammedAdam240604"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGJiZDk2ZDdjYzEyNDlkMDVlZDg2NWEwYWE2ZjZjOWZjMzAxYmVhNDY",
+            "message": "Update README.md\n\nfeat: Add user authentication system\r\n\r\nAdds a new user authentication system to the application, including user registration, login, and password reset functionality.\r\n\r\nThis change addresses a long-standing request to secure user data and enable personalized user experiences. The implementation uses JWTs for session management and Argon2 for secure password hashing. New endpoints have been added at `/api/auth/register`, `/api/auth/login`, and `/api/auth/reset`. A new `AuthService` was created to handle all authentication logic.\r\n\r\nThe new system requires a `JWT_SECRET` environment variable to be set. It also introduces a minor breaking change: users must now be logged in to access previously public profile pages.",
+            "committedDate": "2025-08-09T18:04:41Z",
+            "author": {
+              "name": "Mohammed Adam",
+              "user": {
+                "login": "MohammedAdam240604"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

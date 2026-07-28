@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM7C2OhP",
+    "number": 1670,
+    "title": "Add Generative AI learning playlist",
+    "body": "Added a structured Generative AI fundamentals YouTube playlist to the Uncategorized section.\r\nThe resource provides step-by-step educational content and aligns with the repository\u2019s learning-by-building goal.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1670",
+    "createdAt": "2026-02-10T20:49:51Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "shubham055555"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVjYTE0YjM0MGIyYjczY2U1MThjMWQxOTIzOTU0NjNlZjg3ODA1MzY",
+            "message": "Add Generative AI learning playlist",
+            "committedDate": "2026-02-10T20:42:32Z",
+            "author": {
+              "name": "Shubham",
+              "user": {
+                "login": "shubham055555"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7BvZ0K",
+    "number": 1668,
+    "title": "Do",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1668",
+    "createdAt": "2026-02-05T14:18:40Z",
+    "closedAt": "2026-02-21T09:22:03Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "rupakkumar-76319"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFlNDFmMWI4N2UxZGFhNTVjMjljM2NiMzA3OTU2MDkyNjZmOGNmNTM",
+            "message": "Do",
+            "committedDate": "2026-02-05T14:18:21Z",
+            "author": {
+              "name": "Rupak Kumar",
+              "user": {
+                "login": "rupakkumar-76319"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7BCENV",
+    "number": 1667,
+    "title": "docs: Add WebGPU anime character renderer tutorial",
+    "body": "Closes #1653\n\nAdded a comprehensive tutorial on rendering anime characters using WebGPU from scratch.\n\n**Tutorial:** https://reze.one/tutorial\n\n**Features:**\n- High-level concepts and fundamentals\n- Step-by-step code snippets\n- Live interactive demos\n- Modern WebGPU implementation\n\nAdded to the 3D Renderer section under JavaScript/WebGPU.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1667",
+    "createdAt": "2026-02-02T23:59:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "kaigritun"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZmMmQyZmZiZmE2ZjdlMzc3MjAzNDVmZWYwYTQ2NmEzOTE4NjhiNWU",
+            "message": "docs: Add WebGPU anime character renderer tutorial\n\n- Added tutorial on rendering anime characters with WebGPU\n- Covers high-level concepts with step-by-step code snippets\n- Includes live demos and practical implementation\n\nCloses #1653",
+            "committedDate": "2026-02-02T23:59:25Z",
+            "author": {
+              "name": "Kai Gritun",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7A0eby",
+    "number": 1665,
+    "title": "Add Rust deep learning resource to README",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1665",
+    "createdAt": "2026-02-02T05:43:24Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Palash90"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdlM2Q2MzZiNzM0YmRiZmQzYWRiOWY2ZThjMTE0NDJiNjNmMTk0M2U",
+            "message": "Add Rust deep learning resource to README",
+            "committedDate": "2026-02-02T05:43:05Z",
+            "author": {
+              "name": "Palash Kanti Kundu",
+              "user": {
+                "login": "Palash90"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDYxOTFiMGExMjAxNzlmODM2ZDI2NTYzYTI3NTliZmE4MmI0NDk5YWI",
+            "message": "Merge branch 'master' into patch-1",
+            "committedDate": "2026-03-15T15:50:11Z",
+            "author": {
+              "name": "Palash Kanti Kundu",
+              "user": {
+                "login": "Palash90"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7rdXNj",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-03-15T16:13:34Z",
+          "author": {
+            "login": "ArhanAnsari"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM7tCOwL",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-03-19T17:33:00Z",
+          "author": {
+            "login": "ankitmodanwall"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM69h1nM",
+    "number": 1656,
+    "title": "Add language statistics reporting feature",
+    "body": "- Add generate_stats.py script to analyze README.md and extract language distribution\r\n- Generate STATS-main.md with visualized language statistics\r\n- Add GitHub Actions workflow to auto-update stats when README.md changes\r\n<img width=\"741\" height=\"827\" alt=\"Screenshot 2026-01-15 at 11 35 45\u202fPM\" src=\"https://github.com/user-attachments/assets/6e07e409-d44a-4def-9227-4df1a8c3e592\" />\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1656",
+    "createdAt": "2026-01-16T04:37:03Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 243,
+    "deletions": 0,
+    "changedFiles": 3,
+    "author": {
+      "login": "crouchcd"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVhMGNlMDg3MmIzMzc1YzVjMTQwZjQ4YzU4NDhhYTE3NmVkMjI5MTY",
+            "message": "Add language statistics reporting feature\n\n- Add generate_stats.py script to analyze README.md and extract language distribution\n- Generate STATS-main.md with visualized language statistics\n- Add GitHub Actions workflow to auto-update stats when README.md changes",
+            "committedDate": "2026-01-16T04:25:51Z",
+            "author": {
+              "name": "Cameron Crouch",
+              "user": {
+                "login": "crouchcd"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7keiNk",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-02-20T17:09:21Z",
+          "author": {
+            "login": "devarsx"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM69D9Pn",
+    "number": 1655,
+    "title": "Added Build Your Own content for frontend devs",
+    "body": "Added uilding Your Own JWT Decoder in JavaScript: No Third-Party Libraries Needed (UNCATEGORIZE)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1655",
+    "createdAt": "2026-01-14T03:39:10Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Jushiro012623"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQxYmZmZjQ5NWJjMjRlZWJmNDg2YjM3ZWE0YzRlZGY4MThkZTA2ZWM",
+            "message": "Added uilding Your Own JWT Decoder in JavaScript: No Third-Party Libraries Needed (UNCATEGORIZE)",
+            "committedDate": "2026-01-14T03:37:28Z",
+            "author": {
+              "name": "Ivan Allen Macabontoc",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM68wfGf",
+    "number": 1654,
+    "title": "add: TCP to HTTP video resource",
+    "body": "## What It Is\r\n\r\nA pretty amazing resource for learning the HTTP protocol. The course covers things like parsing request messages and making a simple HTTP server for sending responses in the format specified in the RFC. It also goes over chunked encoding, serving binary data, and some of the differences between TCP vs UDP, and HTTP/1.1, /2, and /3.\r\n\r\n[The YouTube walkthrough, listed in the README](https://www.youtube.com/watch?v=FknTw9bJsXM)\r\n[The actual course on boot.dev, content itself is free minus the interactive parts](https://www.boot.dev/courses/learn-http-protocol-golang)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1654",
+    "createdAt": "2026-01-12T18:12:19Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "tomasohCHOM"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGRlM2YyYTQ4ZmJhNTYzMTUwM2I3ZjNmMTRmMDBlYWRjNzNlNDM0NDU",
+            "message": "add: TCP to HTTP video resource",
+            "committedDate": "2026-01-12T18:04:48Z",
+            "author": {
+              "name": "Tomas Oh",
+              "user": {
+                "login": "tomasohCHOM"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM67cDMz",
+    "number": 1651,
+    "title": "Add: C-Shell tutorial to Shell section",
+    "body": "Adds the C-Shell repository (https://github.com/JeetMajumdar2003/C-Shell) to the \"Build your own `Shell`\" section in the README.\r\n\r\nFeatures:\r\n- Language: C.\r\n- Provides a step-by-step `Build from Scratch` guide and architecture documentation (`docs/BUILD_FROM_SCRATCH.md` and `docs/ARCHITECTURE.md`).\r\n- Includes implementation, tests, and helper scripts; licensed under MIT.\r\n- Covers core shell concepts (REPL, line editing, builtins, pipelines, redirections, tab completion), making it a good teaching resource.\r\n\r\nChecklist (included in PR):\r\n- [x] Matches repository style and formatting (single README entry).\r\n- [x] Focused change (adds one new tutorial link).\r\n\r\nISSUE_TEMPLATE fields:\r\n- Main programming language: C\r\n- Tutorial title: C-Shell\r\n- Tutorial URL: https://github.com/JeetMajumdar2003/C-Shell\r\n- Category: Shell",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1651",
+    "createdAt": "2026-01-04T19:53:15Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "JeetMajumdar2003"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg4ZTdiM2U5ZjkzNDNhYjgwOGRmYTY4YmYzM2E1OGFhODk3OGRhNGQ",
+            "message": "Add: C-Shell tutorial to Shell section",
+            "committedDate": "2026-01-04T19:31:59Z",
+            "author": {
+              "name": "Jeet Majumdar",
+              "user": {
+                "login": "JeetMajumdar2003"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNkYjQ5ZmYxZGM5M2FkMGM5OThjZTVhMjhjMDI0ZWJlN2E1ZmU3YjM",
+            "message": "Update README, following title pattern without extra description\n\nCo-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>",
+            "committedDate": "2026-01-10T06:51:23Z",
+            "author": {
+              "name": "Jeet Majumdar",
+              "user": {
+                "login": "JeetMajumdar2003"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7YE2Tz",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\nThis PR adds a new C-Shell tutorial resource to the \"Build your own Shell\" section of the README. The tutorial is a GitHub repository that provides step-by-step documentation for building a POSIX-oriented shell implementation in C.\n\n**Key Changes:**\n- Adds a single new entry linking to the C-Shell tutorial repository in the Shell section\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master/.github/instructions?filename=*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-01-04T19:55:06Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM6eirT9",
+                "body": "The title format is inconsistent with other entries in this section. Most entries use concise titles without parenthetical descriptions or detailed explanations. For example, other entries use titles like \"Write a shell in C\", \"Build Your Own Shell\", or \"Writing a UNIX Shell\". \n\nThe current title \"C-Shell (A lightweight, POSIX-oriented shell implementation in C)\" includes descriptive content in parentheses that breaks from the established pattern. Consider simplifying to just \"C-Shell\" or \"Build Your Own C-Shell\" to match the repository's style guide where titles are brief and action-oriented.\n```suggestion\n* [**C**: _C-Shell_](https://github.com/JeetMajumdar2003/C-Shell)\n```",
+                "path": "README.md",
+                "position": 1,
+                "createdAt": "2026-01-04T19:55:07Z"
+              },
+              {
+                "id": "PRRC_kwDOB-mdhM6eirUC",
+                "body": "The title should be wrapped in underscores for italic formatting to maintain consistency with other entries in the README. Most entries follow the pattern `[**Language**: _Title_](URL)` where the title is italicized using underscores. Compare with lines 358-361 and 364-365 which all use this format.\n```suggestion\n* [**C**: _Write a shell in C_](https://danishpraka.sh/posts/write-a-shell/)\n```",
+                "path": "README.md",
+                "position": 3,
+                "createdAt": "2026-01-04T19:55:07Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM7ZTP1i",
+          "state": "CHANGES_REQUESTED",
+          "body": "*I don't have permissions to merge.*\r\n\r\nBYO-X aims towards tutorials, and simple starting point. The addition you linked (which was still really good) was just a complete shell. Following the pattern for the titles, the extra description at the end doesn't follow the pattern. Overall would be a good addition, but it really just needs to be a tutorial or a starting point.",
+          "createdAt": "2026-01-09T22:05:06Z",
+          "author": {
+            "login": "thetoasta"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM67TLWV",
+    "number": 1647,
+    "title": "Add: Making your own NestJS on top of express under 180 lines",
+    "body": "This PR adds a guide on building a minimal **NestJS-like framework** from scratch to explain how NestJS works internally.\r\n\r\nThe article walks through:\r\n- How decorators attach metadata to classes, methods, and parameters\r\n- How routing can be implemented by reading method metadata at runtime\r\n- How constructor-based dependency injection works using `design:paramtypes`\r\n- How parameter decorators (e.g. `@Param`) enable data injection into route handlers\r\n\r\nThe implementation intentionally stays small and readable (~180 LOC) and avoids abstractions not essential to understanding the core ideas. All examples are runnable, and the final result wires everything together on top of Express.\r\n\r\n### Why this belongs in build-your-own-x\r\n\r\nNestJS is widely used but often feels \u201cmagical\u201d to newcomers. This guide:\r\n- Demystifies NestJS internals using plain TypeScript\r\n- Focuses on mechanisms, not APIs\r\n- Is suitable for readers already familiar with TypeScript and decorators\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1647",
+    "createdAt": "2026-01-02T15:54:06Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "sjsakib"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRjNDE0YjA5NjgxMmQyMWZiZDQ4NjllZDg3MzY3ZTRlM2U4NzU1MmE",
+            "message": "Update README.md",
+            "committedDate": "2026-01-02T15:44:07Z",
+            "author": {
+              "name": "Sharfin Jahan Sakib",
+              "user": {
+                "login": "sjsakib"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDlkYWVjYzc5YzBkNDM0MDIxYzAyNmJkNjBkMzEwMjI1NDQ4YzA1NmQ",
+            "message": "Update README.md",
+            "committedDate": "2026-01-02T15:47:29Z",
+            "author": {
+              "name": "Sharfin Jahan Sakib",
+              "user": {
+                "login": "sjsakib"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM66wFRD",
+    "number": 1644,
+    "title": "Add JavaScript: Build a Complete Chess Game from Scratch with Real-ti\u2026",
+    "body": "\u2026me Analysis\r\n\r\nAdded a new tutorial entry to the Game section. This JavaScript tutorial covers building a complete chess game engine from scratch with features like move validation, AI analysis, and real-time evaluation. Perfect for developers looking to master game development fundamentals through a practical project.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1644",
+    "createdAt": "2025-12-28T19:13:58Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "SnakeEye-sudo"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGUwMWFhNTcyOWE1ZWNiNGM0MmNlNWZiNTIwZGQ4ZWI1OWUzNzJhNDI",
+            "message": "Add JavaScript: Build a Complete Chess Game from Scratch with Real-time Analysis\n\nAdded a new tutorial entry to the Game section. This JavaScript tutorial covers building a complete chess game engine from scratch with features like move validation, AI analysis, and real-time evaluation. Perfect for developers looking to master game development fundamentals through a practical project.",
+            "committedDate": "2025-12-28T19:12:04Z",
+            "author": {
+              "name": "SnakeEye-sudo (Er. Sangam Krishna)",
+              "user": {
+                "login": "SnakeEye-sudo"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM66v5_F",
+    "number": 1643,
+    "title": "Add SmolML: A Machine Learning Library from Scratch! - Closes #1642",
+    "body": "### Main programming language\r\nPython\r\n\r\n### Tutorial title\r\nSmolML: A Machine Learning Library from Scratch!\r\n\r\n### Tutorial URL\r\nhttps://github.com/rodmarkun/SmolML\r\n\r\n### Category\r\n* [ ] 3D Renderer\r\n* [ ] Augmented Reality\r\n* [ ] BitTorrent Client\r\n* [ ] Blockchain / Cryptocurrency\r\n* [ ] Bot\r\n* [ ] Command-Line Tool\r\n* [ ] Database\r\n* [ ] Docker\r\n* [ ] Emulator / Virtual Machine\r\n* [ ] Front-end Framework / Library\r\n* [ ] Game\r\n* [ ] Git\r\n* [ ] Network Stack\r\n* [X] Neural Network\r\n* [ ] Operating System\r\n* [ ] Physics Engine\r\n* [ ] Programming Language\r\n* [ ] Regex Engine\r\n* [ ] Search Engine\r\n* [ ] Shell\r\n* [ ] Template Engine\r\n* [ ] Visual Recognition System\r\n* [ ] Voxel Engine\r\n* [ ] Web Search Engine\r\n* [ ] Web Server\r\n* [ ] Uncategorized\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1643",
+    "createdAt": "2025-12-28T17:55:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "rodmarkun"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDkyZjQ3ZDUwOTFlNTM1ZWY3MmMxYjAxMDZiMmE4OTJkN2ZkN2ExZDA",
+            "message": "Add SmolML: A Machine Learning Library from Scratch! - Closes #1642",
+            "committedDate": "2025-12-28T17:53:02Z",
+            "author": {
+              "name": "Pablo Rodr\u00edguez",
+              "user": {
+                "login": "rodmarkun"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM66i35n",
+    "number": 1639,
+    "title": "Add Code a database in 45 steps",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1639",
+    "createdAt": "2025-12-25T08:40:55Z",
+    "closedAt": "2025-12-26T19:40:39Z",
+    "merged": true,
+    "mergedAt": "2025-12-26T19:40:39Z",
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "byo-books"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDllOGIwNmY2MmYxMDg1ZTNhMWRkZGYyNzM1MDNlMWVhOWQ5NTViNWQ",
+            "message": "Add Code a database in 45 steps.",
+            "committedDate": "2025-12-25T08:29:16Z",
+            "author": {
+              "name": "root",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY0Y2YzMzJlM2ZlNjNhZTA1NzI0YWU1MmM2YmM0ZjdiOTE3NTRmZGM",
+            "message": "Update the subtitle of Build Your Own Database from Scratch.",
+            "committedDate": "2025-12-25T08:32:21Z",
+            "author": {
+              "name": "root",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM65wF5_",
+    "number": 1636,
+    "title": "Add Rust resource for building Git",
+    "body": "Added a link to Rust based git implementation in the readme\r\n[RIT: A rust-based git implementation] (https://github.com/srs-sudeep/RIT)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1636",
+    "createdAt": "2025-12-19T05:28:13Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "srs-sudeep"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMyYTU1OTVhNDljM2I2ZjM1NTIzYTMwNjFjOTA3MzYzZTg5OGFkZTE",
+            "message": "Add Rust resource for building Git",
+            "committedDate": "2025-12-19T05:27:05Z",
+            "author": {
+              "name": "SUDEEP RANJAN SAHOO",
+              "user": {
+                "login": "srs-sudeep"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM65peW3",
+    "number": 1635,
+    "title": "Update Reddit Bot link to correct URL",
+    "body": "Fixed broken link.\r\n\r\nChanged -> https://pythonforengineers.com/blog/build-a-reddit-bot-part-1 \r\nWith\r\nhttps://pythonforengineers.com/blog/build-a-reddit-bot-part-1/index.html",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1635",
+    "createdAt": "2025-12-18T17:47:26Z",
+    "closedAt": "2026-01-02T21:15:03Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 0,
+    "changedFiles": 0,
+    "author": {
+      "login": "Parthsonare"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": []
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM64_e9n",
+    "number": 1634,
+    "title": "Add tutorial on how to 'Build Your Own Container Runtime in Python'",
+    "body": "This repo is an educational implementation of runc written in pure python.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1634",
+    "createdAt": "2025-12-15T18:57:45Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Kaleab-Ayenew"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNiYjg2MmYxOWMxYzJkNTc1ZDBiYmI4MWZlZTY4NTNjN2I4YmFhNTM",
+            "message": "Add tutorial on how to 'Build Your Own Container Runtime in Python'",
+            "committedDate": "2025-12-15T18:55:12Z",
+            "author": {
+              "name": "Kal",
+              "user": {
+                "login": "Kaleab-Ayenew"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM64xvtX",
+    "number": 1632,
+    "title": "Added Implementation of a RESTful Web API with Spring Boot in Build your own 'Web Server' Section",
+    "body": "I saw that implementation of REST API's were there in different programming languages... But in java using Spring Boot was missing.. So updated a resource which in detail explains to build a REST API in spring boot in simple steps. ",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1632",
+    "createdAt": "2025-12-14T15:59:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "arshadpatel"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRhNjRkYjczZTA0ZWVlMmQ5ZDQ1ZGNlY2RjYzJkYmZjZjEzNTZmZjA",
+            "message": "Added Implementation of a RESTful Web API with Spring Boot in Build you own 'Web Server' Section",
+            "committedDate": "2025-12-14T15:56:05Z",
+            "author": {
+              "name": "Arshad Mahemood Patel",
+              "user": {
+                "login": "arshadpatel"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM62m7qu",
+    "number": 1626,
+    "title": "Add ChatGPT clone tutorial under Python neural network resources",
+    "body": "Adds a Python tutorial for building a ChatGPT-style model under the Neural Network section, offering beginners a clear and practical introduction to LLM fundamentals.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1626",
+    "createdAt": "2025-12-02T13:48:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "pratyushmishra9920-ship-it"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM2Mjk1ZjY1NTQ1NjA2NTE1MmU1OGNkZDQ1ZmRiODQyZWEzZGVhMjk",
+            "message": "Add ChatGPT clone tutorial under Python neural network resources",
+            "committedDate": "2025-12-02T13:47:20Z",
+            "author": {
+              "name": "Pratyush Mishra",
+              "user": {
+                "login": "pratyushmishra9920-ship-it"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY0MDVmMTcxZTkxYmMxNGUxNzJhYjhmOWRjYjdmZjY5MTE0ZDY5M2M",
+            "message": "Merge branch 'master' into add-chatgpt-python-tutorial",
+            "committedDate": "2026-03-29T07:27:47Z",
+            "author": {
+              "name": "Pratyush Mishra",
+              "user": {
+                "login": "pratyushmishra9920-ship-it"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60_DDl",
+    "number": 1621,
+    "title": "Fix Typos and Improve Formatting in README.md",
+    "body": "This pull request improves the overall clarity and professionalism of the README by correcting typos, fixing grammatical inconsistencies, and applying small formatting adjustments. These changes enhance readability while preserving the original structure and content of the repository. No sections, links, or categories were removed or modified beyond minor text corrections, ensuring full compatibility with the existing project style.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1621",
+    "createdAt": "2025-11-22T13:44:27Z",
+    "closedAt": "2026-02-21T09:22:10Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 119,
+    "deletions": 425,
+    "changedFiles": 4,
+    "author": {
+      "login": "yeshuawm999"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg2YmE5ZmYwNzY3MmZhMjA2N2RiZDdhZWI2MzllMTc2MjU2ZjE3NDI",
+            "message": "Add Alexa Assistant project",
+            "committedDate": "2025-11-22T13:35:57Z",
+            "author": {
+              "name": "yeshu",
+              "user": {
+                "login": "yeshuawm999"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGIyY2M1ZTk4NmMyZDg5NjVjNGNlN2EwN2FiMDUyNTQyNjQ0YjI0YzI",
+            "message": "Fix typos and improve formatting in README",
+            "committedDate": "2025-11-22T13:43:06Z",
+            "author": {
+              "name": "yeshu",
+              "user": {
+                "login": "yeshuawm999"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7VBd_D",
+          "state": "CHANGES_REQUESTED",
+          "body": "This removes categories upon categories. An example is the whole CLI tool section being gone. \r\n\r\n`+119 -425` There shouldn't be that much lines removed for some formatting changes.",
+          "createdAt": "2025-12-12T23:47:31Z",
+          "author": {
+            "login": "thetoasta"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60_CH5",
+    "number": 1620,
+    "title": "Add \u201cBuild Your Own Alexa Assistant\u201d Project to the Repository",
+    "body": "This pull request adds a fully functional Alexa-style voice assistant to the build-your-own-x collection. The project demonstrates how developers can build their own voice-controlled assistant from scratch using Python, covering speech recognition, text-to-speech, command processing, and web search integration.\r\n\r\nThe contribution follows the repository\u2019s structure by providing a dedicated folder containing the implementation (Alexaproject.py), supporting dependencies (requirements.txt), and a clear usage guide (README.md). This example expands the Voice/AI category of the repo and offers learners a practical, beginner-friendly starting point for building intelligent assistants.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1620",
+    "createdAt": "2025-11-22T13:38:11Z",
+    "closedAt": "2026-02-21T09:22:12Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 82,
+    "deletions": 0,
+    "changedFiles": 3,
+    "author": {
+      "login": "yeshuawm999"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg2YmE5ZmYwNzY3MmZhMjA2N2RiZDdhZWI2MzllMTc2MjU2ZjE3NDI",
+            "message": "Add Alexa Assistant project",
+            "committedDate": "2025-11-22T13:35:57Z",
+            "author": {
+              "name": "yeshu",
+              "user": {
+                "login": "yeshuawm999"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60mLRi",
+    "number": 1619,
+    "title": "Update Telegram bot tutorial link with Vercel note",
+    "body": "Updated the Node.js tutorial link for creating a responsive Telegram bot to include a note about Vercel.\r\n\r\nFixes #1577",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1619",
+    "createdAt": "2025-11-20T13:31:02Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Gnanasaikiran"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhkZWUwM2FiZjRkYTc3YWRkYmRiNjQ5YmU2NThjYTI3ZGU4ZTMwZGY",
+            "message": "Update Telegram bot tutorial link with Vercel note\n\nUpdated the Node.js tutorial link for creating a responsive Telegram bot to include a note about Vercel.",
+            "committedDate": "2025-11-20T13:27:26Z",
+            "author": {
+              "name": "Palla. Gnana Sai Kiran",
+              "user": {
+                "login": "Gnanasaikiran"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60aCN8",
+    "number": 1618,
+    "title": "docs: fix typos, formatting issues, and markdown spacing in README",
+    "body": "This PR fixes several small documentation issues in README.md:\r\n\r\n### \u2714 Fixed formatting issues\r\n- Removed extra space before closing bracket in Rust text editor link\r\n- Corrected misplaced newline for a `[video]` tag\r\n- Added missing blank line after the \u201cBuild your own Augmented Reality\u201d header\r\n\r\n### \u2714 Fixed typos\r\n- Changed \u201cTCP chater server\u201d \u2192 \u201cTCP chat server\u201d\r\n- Changed \u201cWriting a INI Parser\u201d \u2192 \u201cWriting an INI Parser\u201d\r\n\r\n### \u2714 Summary\r\nThese changes improve readability, markdown correctness, and consistency across the document. No content or structure was changed.\r\n\r\nThis is a pure documentation cleanup PR.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1618",
+    "createdAt": "2025-11-19T17:22:48Z",
+    "closedAt": "2025-12-21T05:22:23Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 9,
+    "deletions": 8,
+    "changedFiles": 1,
+    "author": {
+      "login": "Born-as-Harsha"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk4ZDkzZjAwMDZkMGQ2YzQ4MDJiZThkY2JjYzE0MzgzZTAxYTBjM2Y",
+            "message": "docs: fix typos, formatting issues, and markdown spacing in README",
+            "committedDate": "2025-11-19T17:20:14Z",
+            "author": {
+              "name": "Harshaabhi",
+              "user": {
+                "login": "Born-as-Harsha"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7Vbtvg",
+          "state": "CHANGES_REQUESTED",
+          "body": "*I'm not a person allowed to merge.\r\n\r\nThis is pretty good! It fixes typos well, and also makes it look just better to read. I noticed on the `Learn Video Game Programming in C video` that the actual link was not on the video ending. \r\n\r\n`* [**C**: _Learn Video Game Programming in C_] [video](https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt)`\r\n\r\nIs incorrect if you're trying to follow pattern. \r\n\r\n`* [**C**: _Learn Video Game Programming in C_]https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt) [video]`\r\n\r\nis correct. The rest seems correct!",
+          "createdAt": "2025-12-16T01:32:46Z",
+          "author": {
+            "login": "thetoasta"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60Z1J8",
+    "number": 1617,
+    "title": "docs: fix placeholder formatting in README",
+    "body": "This PR updates the section heading:\r\n\r\n## Build your own &lt;insert-technology-here&gt;\r\n\r\nand replaces the HTML escape codes with proper Markdown backticks:\r\n\r\n## Build your own `<insert-technology-here>`\r\n\r\nThis improves readability and ensures the placeholder renders correctly in Markdown.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1617",
+    "createdAt": "2025-11-19T17:04:11Z",
+    "closedAt": "2025-12-21T05:22:23Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 3,
+    "changedFiles": 1,
+    "author": {
+      "login": "Born-as-Harsha"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDAxYTJlN2FjNDM0MDRmODEzNmQ1OTA3NWE0OTk2NDczNWI4NDAyMmY",
+            "message": "docs: fix placeholder formatting in README",
+            "committedDate": "2025-11-19T17:01:15Z",
+            "author": {
+              "name": "Harshaabhi",
+              "user": {
+                "login": "Born-as-Harsha"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM60Xg3R",
+    "number": 1616,
+    "title": "Updated README.md with improvements",
+    "body": "### Summary\r\nThis pull request improves the readability and clarity of the `README.md` file.\r\n\r\n### Changes Made\r\n- Cleaned up spacing and formatting\r\n- Improved sentence structure for better clarity\r\n- Enhanced readability for beginners viewing the project\r\n- Fixed small grammatical and wording issues\r\n\r\n### Why This Helps\r\nThese updates make the documentation easier to understand and more user-friendly,\r\nespecially for new contributors and learners who are using this repository to study\r\nand recreate technologies from scratch.\r\n\r\nThank you for reviewing this PR!\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1616",
+    "createdAt": "2025-11-19T14:23:31Z",
+    "closedAt": "2026-02-21T09:22:18Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 10,
+    "deletions": 7,
+    "changedFiles": 1,
+    "author": {
+      "login": "Mahi-korrapati"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDAyZTA1MjhiN2RmODQ3MDY1NTIxNzgzMGYxZWU3YTJhYTRkNzFkZDA",
+            "message": "Updated README.md with improvements",
+            "committedDate": "2025-11-19T14:15:36Z",
+            "author": {
+              "name": "mahi_korrapti",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6znKgc",
+    "number": 1614,
+    "title": "docs: add new blockchain tutorial link",
+    "body": "### Summary\r\nAdded a new tutorial resource to the \"Build your own Blockchain\" section in the README.\r\n\r\n### Changes\r\n- Added a popular and helpful guide for building a blockchain in Python.\r\n\r\nThis improves the resource list for beginners and learners. Thank you!\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1614",
+    "createdAt": "2025-11-15T11:30:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "karthik-248"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk3ZTVjMDRmMWFjODNjZWMzZmI4NmQ0ZjllYTljZWM4MzM2ZGZjOGM",
+            "message": "docs: add new blockchain tutorial link",
+            "committedDate": "2025-11-15T11:28:52Z",
+            "author": {
+              "name": "karthik",
+              "user": {
+                "login": "karthik-248"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABA3nutg",
+          "state": "COMMENTED",
+          "body": "",
+          "createdAt": "2026-05-24T19:18:21Z",
+          "author": {
+            "login": "nadasshawer"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM7EaGHO",
+                "body": "Thank you for adding this! Python is a great language for blockchain tech because of its readability and clean syntax, making it perfect for understanding core ledger mechanics from scratch.\n\nJust a quick note on formatting to match the rest of the document: could we update this line to include the language tag and italicized title format used above?\n* [**Python**: _Build a Blockchain in Python_](https://github.com/dvf/blockchain)",
+                "path": "README.md",
+                "position": 4,
+                "createdAt": "2026-05-24T19:18:21Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6zZ9jV",
+    "number": 1613,
+    "title": "Fix: Resolved issue #1612",
+    "body": "I have successfully replaced the previously **broken link** with the **accurate** one.\r\n\r\n<img width=\"979\" height=\"29\" alt=\"Screenshot 2025-11-14 at 2 26 02\u202fPM\" src=\"https://github.com/user-attachments/assets/074d4dea-82d7-4666-86cf-dc139de731c6\" />\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1613",
+    "createdAt": "2025-11-14T08:56:39Z",
+    "closedAt": "2026-02-21T09:22:14Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 383,
+    "deletions": 384,
+    "changedFiles": 1,
+    "author": {
+      "login": "Nadeem-2005"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg0NGRmYjI5N2MwZjk4YWNhNDZlM2Q0ZTA0MjQ1ODQ5ODQwMjZlNDU",
+            "message": "Fix: Resolved issue #1612",
+            "committedDate": "2025-11-14T08:51:22Z",
+            "author": {
+              "name": "Nadeem-2005",
+              "user": {
+                "login": "Nadeem-2005"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

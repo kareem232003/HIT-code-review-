@@ -1,0 +1,67 @@
+[
+  {
+    "id": "MDEwOlJlcG9zaXRvcnkxNjA3NDAzMjU=",
+    "name": "fastapi",
+    "owner": "fastapi",
+    "full_name": "fastapi/fastapi",
+    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "stars": 78000,
+    "forks": 6500,
+    "language": "Python",
+    "pr_count": 5200,
+    "created_at": "2018-12-05T08:21:05Z",
+    "updated_at": "2026-07-28T15:00:00Z"
+  },
+  {
+    "id": "MDEwOlJlcG9zaXRvcnkxMDI3MDI1MA==",
+    "name": "react",
+    "owner": "facebook",
+    "full_name": "facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "stars": 225000,
+    "forks": 45000,
+    "language": "JavaScript",
+    "pr_count": 16800,
+    "created_at": "2013-05-24T16:15:54Z",
+    "updated_at": "2026-07-28T15:00:00Z"
+  },
+  {
+    "id": "MDEwOlJlcG9zaXRvcnkxNjEzNzA2OQ==",
+    "name": "gin",
+    "owner": "gin-gonic",
+    "full_name": "gin-gonic/gin",
+    "description": "Gin is a HTTP web framework written in Go (Golang).",
+    "stars": 76500,
+    "forks": 8000,
+    "language": "Go",
+    "pr_count": 3900,
+    "created_at": "2014-01-21T11:42:00Z",
+    "updated_at": "2026-07-28T15:00:00Z"
+  },
+  {
+    "id": "MDEwOlJlcG9zaXRvcnkxNzk0ODcwODI=",
+    "name": "tauri",
+    "owner": "tauri-apps",
+    "full_name": "tauri-apps/tauri",
+    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+    "stars": 82000,
+    "forks": 2400,
+    "language": "Rust",
+    "pr_count": 6100,
+    "created_at": "2019-04-11T13:46:00Z",
+    "updated_at": "2026-07-28T15:00:00Z"
+  },
+  {
+    "id": "MDEwOlJlcG9zaXRvcnk4OTA3NjA4",
+    "name": "okhttp",
+    "owner": "square",
+    "full_name": "square/okhttp",
+    "description": "Square’s meticulous HTTP client for the JVM, Android, and GraalVM.",
+    "stars": 45500,
+    "forks": 9100,
+    "language": "Java",
+    "pr_count": 4800,
+    "created_at": "2013-03-20T17:00:00Z",
+    "updated_at": "2026-07-28T15:00:00Z"
+  }
+]

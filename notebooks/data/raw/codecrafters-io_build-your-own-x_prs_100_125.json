@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM7zjT8U",
+    "number": 1866,
+    "title": "add: WebGPU anime character renderer (3D Renderer)",
+    "body": "Adds a from-scratch WebGPU renderer tutorial (anime character) to the `3D Renderer` section (issue #1653).\n\nWhy it fits: a guided, step-by-step from-scratch renderer \u2014 no framework glue, modern WebGPU. Page reachable (HTTP 200). Added after the existing 3D Renderer entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1866",
+    "createdAt": "2026-07-19T14:30:04Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNiNGY2ZThkYWZlNTc5NDUzMGVjMmIyNWM2OGQ2MTBiZWVjYzkzZWY",
+            "message": "add: WebGPU anime character renderer (3D Renderer)",
+            "committedDate": "2026-07-19T14:30:03Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjRDB",
+    "number": 1865,
+    "title": "add: Game tutorials in C/SDL (parallelrealities)",
+    "body": "Adds a collection of from-scratch game tutorials across multiple genres (C/SDL) to the `Game` section (issue #1378).\n\nWhy it fits: guided, from-scratch game builds (no engine glue for the core logic), in C/SDL. Site reachable (HTTP 200). Added at the end of the Game section, matching the C entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1865",
+    "createdAt": "2026-07-19T14:25:30Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA4MWU1Y2YwOWUzNTEwOGE1ZmUyNGI1NDRlNTY5YTg2MTdhYjJkOTE",
+            "message": "add: Game tutorials in C/SDL (parallelrealities)",
+            "committedDate": "2026-07-19T14:25:29Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjPtd",
+    "number": 1864,
+    "title": "add: Operating System in 1000 Lines",
+    "body": "Adds a from-scratch operating system built in ~1000 lines of C to the `Operating System` section (issue #1397).\n\nWhy it fits: a guided, framework-free OS build teaching the internals directly. The tutorial is written in C (verified by source inspection). Page reachable (HTTP 200). Added after the existing Operating System entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1864",
+    "createdAt": "2026-07-19T14:23:26Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM4NmY5YjIyOWViYTM0Yzc1MmQwMzY3ODllOTk4NGVlNzE3MmJmYzY",
+            "message": "add: Operating System in 1000 Lines",
+            "committedDate": "2026-07-19T14:23:25Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjOEE",
+    "number": 1863,
+    "title": "add: To-Do CLI Application in C++",
+    "body": "Adds a from-scratch To-Do CLI application written in C++ to the `Command-Line Tool` section (issue #1133).\n\nWhy it fits: a built-from-scratch CLI tool (no framework glue), in C++. Repo reachable (HTTP 200). Added after the existing Command-Line Tool entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1863",
+    "createdAt": "2026-07-19T14:21:00Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVmOTJkODA3NjZiYmY2MDAwNDQ4YjNjMWZlNmI1MTIwYTk5MmQ0Njc",
+            "message": "add: To-Do CLI Application in C++",
+            "committedDate": "2026-07-19T14:20:58Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjNGi",
+    "number": 1862,
+    "title": "add: Write your own Virtual Machine in 62 lines of Ada",
+    "body": "Adds a from-scratch virtual machine written in 62 lines of Ada to the `Emulator / Virtual Machine` section (issue #877).\n\nWhy it fits: a guided, framework-free from-scratch VM build (no libraries), in an unusual language for the section. Page reachable (HTTP 200). Added after the existing Emulator/VM entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1862",
+    "createdAt": "2026-07-19T14:19:32Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg4ODU4MGY3YWY3ZWE1YjJiNDFkOTFjMmI5MDYyZjRkMmU1N2Y1OGU",
+            "message": "add: Write your own Virtual Machine in 62 lines of Ada",
+            "committedDate": "2026-07-19T14:19:31Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjMKk",
+    "number": 1861,
+    "title": "add: LearnDB - a simple database from scratch in Python",
+    "body": "Adds LearnDB \u2014 a database implemented from scratch in Python \u2014 to the `Database` section (issue #946).\n\nWhy it fits: a from-scratch DB tutorial (no ORM/framework glue), teaching storage internals in Python. Repo reachable (HTTP 200). Added after the existing Python Database entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1861",
+    "createdAt": "2026-07-19T14:18:05Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNlY2E0MzRiYTQ2MTYxNTY0ZjgwNDFhODEyMjQzOWNmYzJmNTUxMjQ",
+            "message": "add: LearnDB - a simple database from scratch in Python",
+            "committedDate": "2026-07-19T14:18:04Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjJo7",
+    "number": 1860,
+    "title": "add: Building a Web App in Assembly (CGI proof of concept)",
+    "body": "Adds a from-scratch Assembly CGI web app to the `Web Server` section (issue #1585).\n\nWhy it fits: a guided, from-scratch build (Assembly + CGI) with no frameworks \u2014 an unusual, educational take on serving web content. The submitter left the category unchecked; placed under `Web Server` since CGI is server-side. Page reachable (HTTP 200). Added after the existing entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1860",
+    "createdAt": "2026-07-19T14:14:15Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNjYWUxM2ZiOTRlY2IyODYyYmY5ZTcwMWIzZWUyNmUzMmNkMzc4YzE",
+            "message": "add: Building a Web App in Assembly (CGI proof of concept)",
+            "committedDate": "2026-07-19T14:14:14Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjIhx",
+    "number": 1859,
+    "title": "add: Build Your Own LLM Agent with RAG from Scratch (Python)",
+    "body": "Adds a from-scratch LLM Q&A agent with RAG (Retrieval-Augmented Generation) to the `AI Model` section (issue #1813).\n\nWhy it fits the repo's bar: builds the agent in Python **without any agent frameworks** (no LangChain), teaching the core mechanics \u2014 tool calling, retrieval, conversation memory \u2014 directly. Repo reachable (HTTP 200). Added after the existing AI Model entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1859",
+    "createdAt": "2026-07-19T14:12:38Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDIyOTIzZTBjNDUyNmQ1NWJhNjFjMjE4MmY4M2JiYjcxMzc4NWQxZDQ",
+            "message": "add: Build Your Own LLM Agent with RAG from Scratch (Python)",
+            "committedDate": "2026-07-19T14:12:37Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjHMr",
+    "number": 1858,
+    "title": "add: C-Shell - a shell written from scratch in C",
+    "body": "Adds the C-Shell repository \u2014 a shell implemented from scratch in C \u2014 to the `Shell` section (issue #1651).\n\nWhy it fits: ships a step-by-step `Build from Scratch` guide and architecture docs (`docs/BUILD_FROM_SCRATCH.md`, `docs/ARCHITECTURE.md`), plus tests, under MIT. Repo reachable (HTTP 200). Added at the end of the C-shell entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1858",
+    "createdAt": "2026-07-19T14:10:37Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVlNTNmMTkzODQ0MTBjOWRhZjZjNjM0ZjM1ZmFhYWM2MGE0MzYzYTY",
+            "message": "add: C-Shell - a shell written from scratch in C",
+            "committedDate": "2026-07-19T14:10:35Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABGfvZmQ",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-19T14:21:49Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjGC8",
+    "number": 1857,
+    "title": "add: Rust-based git implementation (RIT)",
+    "body": "Adds RIT \u2014 a git implementation written from scratch in Rust \u2014 to the `Git` section (issue #1636).\n\nWhy it fits: a from-scratch reimplementation (not a wrapper around libgit2), teaching Git internals in Rust. Repo reachable (HTTP 200). Added after the existing Git entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1857",
+    "createdAt": "2026-07-19T14:08:50Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZiM2E0OGEzMjBiZjMxOTAzZWVhYTc0OGJlMjMyMGJjZGJhNGFmOTE",
+            "message": "add: Rust-based git implementation (RIT)",
+            "committedDate": "2026-07-19T14:08:48Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjE2d",
+    "number": 1856,
+    "title": "add: SmolML - a machine learning library from scratch (Python)",
+    "body": "Adds SmolML \u2014 a machine learning library implemented from scratch in Python \u2014 to the `Neural Network` section (issue #1643, closes #1642).\n\nWhy it fits the repo's bar: a from-scratch implementation (no ML-framework glue), building core ML primitives by hand. Repo reachable (HTTP 200). Added after the existing Python Neural Network entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1856",
+    "createdAt": "2026-07-19T14:06:58Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDc0YmMzZGE0YjY3MmNmZjcwNWVkZjFjMDlkYjI4NWI5NGIxYjFhMGU",
+            "message": "add: SmolML - a machine learning library from scratch (Python)",
+            "committedDate": "2026-07-19T14:06:56Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjDux",
+    "number": 1855,
+    "title": "add: Python search engine (inverted index + TF-IDF) tutorial",
+    "body": "Adds a from-scratch Python full-text search engine tutorial (inverted index + TF-IDF) to the `Search Engine` section (issue #1802).\n\nWhy it fits the repo's bar: built with the **Python standard library only** \u2014 no `nltk`, `whoosh`, `numpy`, or other third-party packages \u2014 so it teaches the internals rather than gluing libraries. Repo reachable (HTTP 200). Added after the existing Python Search Engine entries, matching formatting.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1855",
+    "createdAt": "2026-07-19T14:05:13Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDU0OGNmMWY3MGE3ZTY0ZmNjN2ZiZmM3Mzc4NGIwZWY3MDQ3ZjRhZmQ",
+            "message": "add: Python search engine (inverted index + TF-IDF) tutorial",
+            "committedDate": "2026-07-19T14:05:11Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjCgT",
+    "number": 1854,
+    "title": "add: OCaml/C++ \"proper\" programming language tutorial (Bolt)",
+    "body": "Adds Mukul Rathi's multi-part series _How I wrote my own \"proper\" programming language_ (OCaml frontend + C++/LLVM backend) to the `Programming Language` section (issue #1760).\n\nWhy it fits the repo's bar: a guided, multi-part series that builds an entire language (\"Bolt\") end-to-end \u2014 real grammar \u2192 parser \u2192 native code via LLVM \u2014 not a glue-libraries write-up. The intro post links eleven follow-up posts covering parsing, type-checking, and codegen.\n\nURL verified reachable (HTTP 200). Added after the existing OCaml entries, matching the `* [**OCaml / C++**: _Title_](url)` formatting convention.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1854",
+    "createdAt": "2026-07-19T14:03:22Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRiNjYzYjM0ZGYxNjA4NDNlNmMwNGY5ZWFlZjkwZmJkNjMyMzBjNWY",
+            "message": "add: OCaml/C++ \"proper\" programming language tutorial (Bolt)",
+            "committedDate": "2026-07-19T14:03:21Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjAkf",
+    "number": 1853,
+    "title": "fix: replace 7 dead tutorial links with archive.org snapshots",
+    "body": "Replaces 7 tutorials whose original URLs are dead (verified: connection failures or HTTP 404):\n- `tutorials.botsfloor.com` (Facebook Messenger bot)\n- `mattgathu.dev` (CLI tool in Rust)\n- `stories.algolia.com` (search engine in CSS)\n- `sj14.gitlab.io` (shell in Go)\n- `seasonofcode.com` (X Window Managers)\n- `blog.usejournal.com` (call/apply/bind)\n- `lethalbrains.com` (decision trees)\n\nEach is replaced with a Wayback Machine snapshot that returns HTTP 200. Note: only genuinely dead links were changed; live links returning 403/406 to bots (e.g. scratchapixel, towardsdatascience, thoughtbot) were intentionally left intact.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1853",
+    "createdAt": "2026-07-19T14:00:29Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 7,
+    "deletions": 7,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZlOTgzNTk1MDlhZDc1YmQ5YWFhOGJjZmQzN2U0ODU1NWE5MDg0NjU",
+            "message": "fix: replace 7 dead tutorial links with archive.org snapshots",
+            "committedDate": "2026-07-19T14:00:28Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zivaO",
+    "number": 1852,
+    "title": "fix: replace dead links with archive.org snapshots",
+    "body": "Two listed tutorials are dead (connection failures, verified):\n- `jamesmolloy.co.uk/tutorial_html/` (Roll your own toy UNIX-clone OS)\n- `dev.stephendiehl.com/fun/` (Write You a Haskell)\n\nBoth are replaced with Wayback Machine snapshots that preserve the original content. Each snapshot returns HTTP 200.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1852",
+    "createdAt": "2026-07-19T13:33:29Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 2,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE2ZTcyMDkwN2I2ZjUyODJhZWI2ZmI0Zjg3MWJlZjM1NWNlMzk3MDQ",
+            "message": "fix: replace dead links with archive.org snapshots",
+            "committedDate": "2026-07-19T13:33:27Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zZE1V",
+    "number": 1849,
+    "title": "Add \"Python: Build Your Own ChatBot Using Gradio\"",
+    "body": "## Description\r\n\r\nThis pull request adds **Build Your Own ChatBot** to the list of projects.\r\n\r\nThe repository is a beginner-friendly, step-by-step guide that teaches developers how to build an AI chatbot from scratch using Python. It walks through the entire development process, from setting up the project to creating an interactive conversational assistant powered by a large language model.\r\n\r\n### What readers will learn\r\n\r\n- Setting up a Python chatbot project\r\n- Connecting to an LLM API\r\n- Managing conversation history\r\n- Processing user input and generating AI responses\r\n- Building a command-line chatbot\r\n- Best practices for organizing chatbot code\r\n\r\nThe tutorial is intended for beginners and intermediate developers who want to understand how AI chatbots work without relying on complex frameworks.\r\n\r\n## Checklist\r\n\r\n- [x] This project is open source.\r\n- [x] The repository is publicly accessible.\r\n- [x] The tutorial is written in English.\r\n- [x] The content is original and educational.\r\n- [x] The project follows the formatting guidelines of this repository.\r\n\r\nThank you for considering my contribution!\r\n\r\nFor deep line-by-line explaination, Check out my blog: https://evapatel123.hashnode.dev/stop-crashing-your-colab-the-easiest-one-file-python-chatbot-that-actually-works\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1849",
+    "createdAt": "2026-07-18T19:13:32Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "evapatel123"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDBjMzE4MzAyMDg0NmRkOTVkYjMwMjliOTk1MTE5MzU1MjFmZTg1ZjQ",
+            "message": "Update README.md",
+            "committedDate": "2026-07-18T19:06:18Z",
+            "author": {
+              "name": "Eva Patel",
+              "user": {
+                "login": "evapatel123"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zOWfM",
+    "number": 1847,
+    "title": "Fix quote formatting by removing HTML entities",
+    "body": "Correct quote formatting in README.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1847",
+    "createdAt": "2026-07-18T02:05:18Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "zzz6519003"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGMyOTA0Mzk4MjE4NzhiZWM4NWUyY2QwMzI2ZTJjNDk2MTUxNTEzOGY",
+            "message": "Fix quote formatting by removing HTML entities\n\nCorrect quote formatting in README.",
+            "committedDate": "2026-07-18T02:05:09Z",
+            "author": {
+              "name": "Sam Snowman(\u8d75\u6b63\u4e2d)",
+              "user": {
+                "login": "zzz6519003"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7xiyGk",
+    "number": 1845,
+    "title": "Add digiwleea to Processor",
+    "body": "Adds one entry to **Build your own `Processor`**: an interactive, browser-based guide that walks from a single NMOS/PMOS transistor through gates, adders, latches, and registers to a working 8-bit CPU. Every step is built in a switch-level simulator, so the reader constructs each component for real rather than reading about it.\n\nDisclosure: I built this. The linked lessons are free and need no account. Happy to adjust the entry format if you'd prefer it phrased differently.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1845",
+    "createdAt": "2026-07-14T12:35:43Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "wleeaf"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY4ZGM2YmYzYjliYTI0Y2FjN2E0OTI0ZjVhNzcyZTQ5ZjA0MWUzODA",
+            "message": "Add digiwleea to Processor",
+            "committedDate": "2026-07-14T12:35:01Z",
+            "author": {
+              "name": "Tacettin Sancak",
+              "user": {
+                "login": "wleeaf"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABF80m_w",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\nAdds a new resource link under the \u201cBuild your own `Processor`\u201d section of the main README, expanding the curated list of \u201cbuild-your-own\u201d learning materials.\n\n**Changes:**\n- Added a new \u201c(any)\u201d entry linking to \u201cdigiwleea\u201d (browser-based 8-bit CPU build guide) under \u201cBuild your own `Processor`\u201d.\n\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-07-14T12:37:06Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABGfMqww",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-19T07:30:09Z",
+          "author": {
+            "login": "leveyp94-hash"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABHOM6aQ",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-25T16:30:01Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7xeYYc",
+    "number": 1844,
+    "title": "Fix incorrect anchor link for \"Build your own AI model\"",
+    "body": "## Summary\r\n\r\nThis PR fixes an incorrect anchor link in the README.\r\n\r\nThe existing link points to `#ai-model`, but the actual GitHub-generated anchor for the section is `#build-your-own-ai-model`.\r\n\r\nThis updates the link so it correctly navigates to the \"Build your own AI model\" section.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1844",
+    "createdAt": "2026-07-14T09:31:48Z",
+    "closedAt": "2026-07-14T19:25:58Z",
+    "merged": true,
+    "mergedAt": "2026-07-14T19:25:58Z",
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "ARJ544"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI5MTYzNTRhN2E2ZDc2YWU0YjMxM2ZkMDc3YTEzNjY2YzJjMjQ3Mjc",
+            "message": "Fix incorrect anchor link for AI model section",
+            "committedDate": "2026-07-14T09:25:50Z",
+            "author": {
+              "name": "Abhinav Ranjan Jha",
+              "user": {
+                "login": "ARJ544"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7xBYUS",
+    "number": 1842,
+    "title": "Add zero2robot (build a robot policy from scratch) under AI Model",
+    "body": "Adds **zero2robot** (https://www.zero2robot.com/) under `Build your own AI Model`.\n\nIt's a free, from-scratch course where you build an embodied-AI robot policy one readable file per chapter, starting from a bare MuJoCo simulation loop and working up to a vision-language-action model you train, evaluate, and drive in the browser. In the same spirit as the existing LLMs-from-scratch and diffusion entries, every piece is built by hand with no framework to excavate.\n\nSource: https://github.com/kaushikb11/zero2robot\n\nDisclosure: I'm the author. There's no robotics/RL category, so I placed it under AI Model as the closest fit; happy to move it or add a new category if you'd prefer.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1842",
+    "createdAt": "2026-07-13T10:40:51Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "kaushikb11"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDY2NTMxYThlZTY0ODM2NWM3Nzc2MGJhNzE4ZGU2Nzg3M2U5MzU5MWI",
+            "message": "Add zero2robot under Build your own AI Model",
+            "committedDate": "2026-07-13T10:40:48Z",
+            "author": {
+              "name": "Kaushik Bokka",
+              "user": {
+                "login": "kaushikb11"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7wwFxQ",
+    "number": 1840,
+    "title": "Add OSDev Wiki Tutorials link to README",
+    "body": "This PR adds the OSDev Wiki Tutorials link to the Build your own Operating System section under the `(any)` category.\r\n\r\nThe OSDev Wiki is widely considered the definitive, community-driven encyclopedia and starting point for operating system development. It provides essential guides on bootloaders, kernel development, and hardware interfacing that perfectly align with the goals of this repository.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1840",
+    "createdAt": "2026-07-12T13:53:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "arshalaromal"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDc3YmRmMTQ4ZjhlMWQyNDFhYzRlZDM4ODAyNTVjMjBiNzU0ZjhmNjg",
+            "message": "Add OSDev Wiki Tutorials link to README",
+            "committedDate": "2026-07-12T13:48:55Z",
+            "author": {
+              "name": "Arshal Aromal",
+              "user": {
+                "login": "arshalaromal"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7uFyFl",
+    "number": 1833,
+    "title": "Fix Handmade Hero link",
+    "body": "Fixes #1571.\\n\\nUpdates the Handmade Hero entry to point directly to the official episode guide, which is still reachable.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1833",
+    "createdAt": "2026-07-05T18:46:07Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "ahfoysal"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY4Y2E5ZDczNDRhNTYxNTZmYWJiMzIzYTMwN2ZjZjA5NGY2ODNkMzQ",
+            "message": "Fix Handmade Hero link",
+            "committedDate": "2026-07-05T18:45:46Z",
+            "author": {
+              "name": "ahfoysal",
+              "user": {
+                "login": "ahfoysal"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7t_AGh",
+    "number": 1832,
+    "title": "Add 'Build your own AI Agent' category",
+    "body": "## Summary\n\nAdds a `Build your own AI Agent` category: a table-of-contents entry (alphabetically between 3D Renderer and AI Model) and a section with five step-by-step, from-scratch tutorials covering the agent layer \u2014 the agent loop with tools, the Model Context Protocol, and token/cost accounting.\n\n## Why this category\n\nThe list covers the model itself (`AI Model`) and chat bots (`Bot`), but not the layer in between that so many people are building now: the loop that drives tool calls, the protocol agents use to discover tools, and the cost mechanics of running loops against an LLM. #1800 proposed the same category (its RAG entry has since been merged under `AI Model`), and #1697 gestures at it \u2014 this PR completes the idea with a formatted section, per-language sorting, and a TOC anchor that matches GitHub's generated heading id.\n\n## Entries\n\nAll five build the thing from an empty file with no frameworks, matching the contribution bar: Thorsten Ball's canonical agent-in-Go walkthrough, Kevin Yank's JavaScript equivalent, and three Node.js tutorials with a runnable checkpoint at every step and zero dependencies \u2014 a coding agent (loop, tools, workspace sandboxing, raw-HTTP model adapter), an MCP server + client over bare JSON-RPC on stdio, and token accounting (cost math, prompt-cache economics, streaming metrics).\n\nDisclosure: the three Node.js tutorials are mine.\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1832",
+    "createdAt": "2026-07-05T05:12:09Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 8,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "TheSeydiCharyyev"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGFkYjc4OTZlMzNiODVlY2M5YWQzZTU5ZTNjM2U3YTdlNjczMGIyMzk",
+            "message": "Add 'Build your own AI Agent' category with five from-scratch tutorials",
+            "committedDate": "2026-07-05T05:12:01Z",
+            "author": {
+              "name": "Seydi Charyyev",
+              "user": {
+                "login": "TheSeydiCharyyev"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABFnawPQ",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-10T13:25:47Z",
+          "author": {
+            "login": "buvaneswaraneb"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7t0JtN",
+    "number": 1831,
+    "title": " Add Python YouTube resource for building Git from scratch ",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1831",
+    "createdAt": "2026-07-04T07:27:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "thfoxcost"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRjZGMyOGI4YmZmN2IxNzU2NGI3YjRhODQ5NzMxNmEzMTY3OTc3YmE",
+            "message": "Add Python YouTube resource for building Git from scratch",
+            "committedDate": "2026-07-04T07:25:45Z",
+            "author": {
+              "name": "thefoxcost",
+              "user": {
+                "login": "thfoxcost"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZiZTI1ZGE3NWJjYzJmMjE3ZDA4NzUyNWU5NzU1NDBkMDI0MjMxZTg",
+            "message": "Merge pull request #1 from thfoxcost/thfoxcost-patch-1\n\nAdd Python YouTube resource for building Git from scratch",
+            "committedDate": "2026-07-04T07:26:19Z",
+            "author": {
+              "name": "thefoxcost",
+              "user": {
+                "login": "thfoxcost"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7tO1ib",
+    "number": 1828,
+    "title": "fix: broken navigation link",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1828",
+    "createdAt": "2026-07-02T16:59:30Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "brentspine"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDYzOGU2MzBkOGZkMjA1NTIzNjBlYmI0MzE4ODQxYmQyOGE3YjhmMzM",
+            "message": "fix: broken navigation link",
+            "committedDate": "2026-07-02T16:59:23Z",
+            "author": {
+              "name": "Luca",
+              "user": {
+                "login": "brentspine"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Database & Logs
+database/*.db
+database/*.sqlite
+logs/*.log
+
+# Data & Checkpoints
+checkpoints/*.json
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+data/llm/*
+!data/llm/.gitkeep
+
+# IDEs & Notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/

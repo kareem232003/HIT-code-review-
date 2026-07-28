@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM72wrgO",
+    "number": 1968,
+    "title": "Fix README TOC for Distributed Systems",
+    "body": "This updates the README table of contents to include the \"Distributed Systems\" section.\\n\\nFixes #1750",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1968",
+    "createdAt": "2026-07-27T06:41:01Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Hashim1999164"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE4NjczZWY4MGU2YWEwZGQzMGE4ZWFkM2JiNzBjN2ZiY2NiOGQ4OTc",
+            "message": "Fix README TOC for Distributed Systems",
+            "committedDate": "2026-07-27T06:39:59Z",
+            "author": {
+              "name": "Hashim Khan",
+              "user": {
+                "login": "Hashim1999164"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM72crpb",
+    "number": 1967,
+    "title": "Add ANSWER.md with RAG commit SHA",
+    "body": "This PR adds ANSWER.md containing the commit SHA (048cd3b3de70e4b429057891576ea394a50cdf48) that added the \"RAG for Document Search\" entry to the AI Model section.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1967",
+    "createdAt": "2026-07-26T02:06:05Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "xiaogecai"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFmYjBkNmFhMzhkYzBhMTRjZjg5ZGNhMTFlZjRkNmI3ODlhZjEwNTE",
+            "message": "Add ANSWER.md with RAG commit SHA",
+            "committedDate": "2026-07-26T02:05:01Z",
+            "author": {
+              "name": "xiaogecai",
+              "user": {
+                "login": "xiaogecai"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGFmZDY0NTBmYzRmNGI2OTM4OWU2YjgzNGZiMTMyZmNmNDk5MjNmNzk",
+            "message": "Add ANSWER.md with RAG for Document Search commit SHA",
+            "committedDate": "2026-07-26T02:19:01Z",
+            "author": {
+              "name": "xiaogecai",
+              "user": {
+                "login": "xiaogecai"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM71iolQ",
+    "number": 1966,
+    "title": "Added a link to a series of articles about creating a TLS protocol",
+    "body": "\u2026l from scratch",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1966",
+    "createdAt": "2026-07-23T19:45:24Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "DmytroHuzz"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY0ODE5YTg1ZDQ4MjM5MjM2NzFiZDk4YjFlMTU2NmIwZTBkNmQzOGI",
+            "message": "Added a link to a series of articles about creating a TLS/SSL protocol from scratch",
+            "committedDate": "2026-07-23T19:44:48Z",
+            "author": {
+              "name": "Dmytro",
+              "user": {
+                "login": "DmytroHuzz"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM70hnAw",
+    "number": 1964,
+    "title": "Add C++ cross-platform shell tutorial to Shell section",
+    "body": "Adds a tutorial on building a cross-platform (Windows/Linux) shell in C++, extending Stephen Brennan's classic  with native process creation on both OSes (fork/execvp/waitpid vs. _spawnvp).",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1964",
+    "createdAt": "2026-07-21T19:05:52Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "WaasilaAsif"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ4NzVmZDZlNjNjYjFiNWIzNjFlYjQwMmVmYTIzMDc1OTM5NzUwYjI",
+            "message": "Add resource for building a Cross OS shell in C++\n\nAppending my contribution",
+            "committedDate": "2026-07-21T19:02:33Z",
+            "author": {
+              "name": "Waasila Asif",
+              "user": {
+                "login": "WaasilaAsif"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABG8DyGA",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-23T03:45:34Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zufR_",
+    "number": 1963,
+    "title": "fix: correct Memory Allocator link",
+    "body": "Fixes #1961",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1963",
+    "createdAt": "2026-07-20T07:11:50Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "deepshekhardas"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGJjMzgyYmQ2MzI2MWFkMDYyMjdhZjdjYTg5MjdmYTM1NmY2NGMyNmU",
+            "message": "feat: add AI Agent build tutorial to AI Model section",
+            "committedDate": "2026-07-11T11:29:40Z",
+            "author": {
+              "name": "deepshekhardas",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUxZjgyMzc4M2Q5ODNhYWE2OTM4NmFlNDgzZWI4ODEwZjYzNjA0ZDI",
+            "message": "fix: update Memory Allocator link to canonical URL\n\nFixes #1961",
+            "committedDate": "2026-07-20T07:10:52Z",
+            "author": {
+              "name": "deepshekhardas",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABHJjVcQ",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-24T15:51:48Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABHJjlkg",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-24T15:52:24Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7ztGa0",
+    "number": 1962,
+    "title": "feat: add WebAssembly tutorial",
+    "body": "Automated PR from existing branch work.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1962",
+    "createdAt": "2026-07-20T06:00:24Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "deepshekhardas"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGJjMzgyYmQ2MzI2MWFkMDYyMjdhZjdjYTg5MjdmYTM1NmY2NGMyNmU",
+            "message": "feat: add AI Agent build tutorial to AI Model section",
+            "committedDate": "2026-07-11T11:29:40Z",
+            "author": {
+              "name": "deepshekhardas",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABGkPjjw",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-20T14:02:13Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABGkP6Sg",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-07-20T14:02:55Z",
+          "author": {
+            "login": "swapnilhingane18"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkUP3",
+    "number": 1960,
+    "title": "add: Build a Web Server (video, 3D) to Web Server",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #543.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1960",
+    "createdAt": "2026-07-19T16:04:47Z",
+    "closedAt": "2026-07-20T00:04:20Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNjNzc0ZWJjNTY5ODUyYzdkNzZlMjZhYmIxYzNlYzFhMzZmNjFjZmQ",
+            "message": "add: Build a Web Server (video, 3D) to Web Server",
+            "committedDate": "2026-07-19T16:04:46Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkULT",
+    "number": 1959,
+    "title": "add: Weather CLI app in Dart to Command-Line Tool",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1295.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1959",
+    "createdAt": "2026-07-19T16:04:43Z",
+    "closedAt": "2026-07-20T00:04:19Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDI5NDExNmJlOTJkNzM3OGRhMzQ5ODdjOGQ4YmE4YjI4NzI0YzZiYTA",
+            "message": "add: Weather CLI app in Dart to Command-Line Tool",
+            "committedDate": "2026-07-19T16:04:41Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkUHC",
+    "number": 1958,
+    "title": "add: WebAssembly Interpreter (video) to Programming Language",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #572.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1958",
+    "createdAt": "2026-07-19T16:04:38Z",
+    "closedAt": "2026-07-20T00:04:19Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGJjYzBlNjZhMjRkYjhmNWZiMjEwMDBiNGUzNGFiZTg1NmM1ZDViOWE",
+            "message": "add: WebAssembly Interpreter (video) to Programming Language",
+            "committedDate": "2026-07-19T16:04:37Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkUC3",
+    "number": 1957,
+    "title": "add: Build your own VPN (video) to Network Stack",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #658.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1957",
+    "createdAt": "2026-07-19T16:04:33Z",
+    "closedAt": "2026-07-20T00:04:18Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGE5ZTFmYzQ2YTYyNTAzZjM5NTQ2YTk0YTg4YTcyZDdmM2IzZWNhYzM",
+            "message": "add: Build your own VPN (video) to Network Stack",
+            "committedDate": "2026-07-19T16:04:31Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkT-4",
+    "number": 1956,
+    "title": "add: Tower Defense Game (video) to Game",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #528.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1956",
+    "createdAt": "2026-07-19T16:04:28Z",
+    "closedAt": "2026-07-20T00:04:18Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVkMTMwMWU2YzQ5MDE4NDQ3MWQ0M2I3NDE1MTNlYzhjMDMxMjRhMGI",
+            "message": "add: Tower Defense Game (video) to Game",
+            "committedDate": "2026-07-19T16:04:27Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkT5x",
+    "number": 1955,
+    "title": "add: How to program a text adventure in C to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #521.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1955",
+    "createdAt": "2026-07-19T16:04:22Z",
+    "closedAt": "2026-07-20T00:04:17Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDcyYzcyZTVjNGEwOTE2MjU2ZjZmMzQxMzMyMzQ0Nzk4ZjU1MjgyNWU",
+            "message": "add: How to program a text adventure in C to Uncategorized",
+            "committedDate": "2026-07-19T16:04:21Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkT16",
+    "number": 1954,
+    "title": "add: Build a simple template engine (spike.codes) to Template Engine",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #750.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1954",
+    "createdAt": "2026-07-19T16:04:17Z",
+    "closedAt": "2026-07-20T00:04:17Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGMwMjcxMDZmMWQyNzEyZWI1OWFjZmRjM2MzYTkzMjM2ZDQwZGUzZjc",
+            "message": "add: Build a simple template engine (spike.codes) to Template Engine",
+            "committedDate": "2026-07-19T16:04:16Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTxq",
+    "number": 1953,
+    "title": "add: Slack Bot tutorial (Python) to Bot",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #527.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1953",
+    "createdAt": "2026-07-19T16:04:12Z",
+    "closedAt": "2026-07-20T00:04:17Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQ4NzU5NTYyMWE4ZWViOGZjM2VmMmMyZTI0NjJhY2JjMjcwMzljOWQ",
+            "message": "add: Slack Bot tutorial (Python) to Bot",
+            "committedDate": "2026-07-19T16:04:11Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTt9",
+    "number": 1952,
+    "title": "add: A general regex tutorial to Regex Engine",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #509.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1952",
+    "createdAt": "2026-07-19T16:04:07Z",
+    "closedAt": "2026-07-20T00:04:16Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVhMDcxYjZmNjUyMGRiMDdlOWU4MGRkNzA2NDUwZjQ5MzY0NWM2MDk",
+            "message": "add: A general regex tutorial to Regex Engine",
+            "committedDate": "2026-07-19T16:04:06Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTqj",
+    "number": 1951,
+    "title": "add: Regular Expressions in Scala to Regex Engine",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #538.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1951",
+    "createdAt": "2026-07-19T16:04:02Z",
+    "closedAt": "2026-07-20T00:04:16Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhiYTc3ZTdkMWYzMmRiMTRlMTQ2OTdkYTUzNmM3YzBjYjJhNmYzOWM",
+            "message": "add: Regular Expressions in Scala to Regex Engine",
+            "committedDate": "2026-07-19T16:04:01Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTmm",
+    "number": 1950,
+    "title": "add: Build your own Redis in Rust to Database",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #446.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1950",
+    "createdAt": "2026-07-19T16:03:57Z",
+    "closedAt": "2026-07-20T00:04:15Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU4NzE3NDU2ZjZhY2ZjYjQwNzY5MzZkNjNlOGRiMjkyY2YwMzQxNzU",
+            "message": "add: Build your own Redis in Rust to Database",
+            "committedDate": "2026-07-19T16:03:56Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTiw",
+    "number": 1949,
+    "title": "add: Redis in Ruby to Database",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #500.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1949",
+    "createdAt": "2026-07-19T16:03:53Z",
+    "closedAt": "2026-07-20T00:04:15Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDViNzhkZmRkZjg3MTIwOWRhYjBhNmZkYWFjNTk0Nzk4MDdkMWUxMDc",
+            "message": "add: Redis in Ruby to Database",
+            "committedDate": "2026-07-19T16:03:51Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTf6",
+    "number": 1948,
+    "title": "add: Create a Programming Language using Python (video) to Programming Language",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #917.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1948",
+    "createdAt": "2026-07-19T16:03:48Z",
+    "closedAt": "2026-07-20T00:04:14Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDIzMTZmZmJhZjEwMDAxN2E5MDBlZTgyYzE1ZDUyNDZmMjM2MDE1MjI",
+            "message": "add: Create a Programming Language using Python (video) to Programming Language",
+            "committedDate": "2026-07-19T16:03:47Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTce",
+    "number": 1947,
+    "title": "add: NestJS custom transporters intro to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #539.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1947",
+    "createdAt": "2026-07-19T16:03:44Z",
+    "closedAt": "2026-07-20T00:04:14Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNlNzZjZmUxODkyMjI1YWYyZDdmMGE3MzkwMzM1MzkyNjMyZDU4NjU",
+            "message": "add: NestJS custom transporters intro to Uncategorized",
+            "committedDate": "2026-07-19T16:03:42Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTYo",
+    "number": 1946,
+    "title": "add: Build your own Loadbalancer (video) to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #537.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1946",
+    "createdAt": "2026-07-19T16:03:38Z",
+    "closedAt": "2026-07-20T00:04:14Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDMwOWYyNzYzNzhhMjAzNGRkNGZhNTIxMzQ0MjEyNTUzMWQ4NmExOTU",
+            "message": "add: Build your own Loadbalancer (video) to Uncategorized",
+            "committedDate": "2026-07-19T16:03:37Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTVt",
+    "number": 1945,
+    "title": "add: Build your own Web Thing to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #416.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1945",
+    "createdAt": "2026-07-19T16:03:34Z",
+    "closedAt": "2026-07-20T00:04:13Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI5OGQ3ODliOWNkZWU2YWMwYzhmNDZmMmI2YzkwN2M0NTE0ZDdhZDQ",
+            "message": "add: Build your own Web Thing to Uncategorized",
+            "committedDate": "2026-07-19T16:03:33Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTRi",
+    "number": 1944,
+    "title": "add: Introduction to HaxeFlixel to Game",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #684.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1944",
+    "createdAt": "2026-07-19T16:03:29Z",
+    "closedAt": "2026-07-20T00:04:13Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQwN2QyYTE5Nzg5MzRiZmNhNjY4OWUzZjQ1YzQ1OWI4NDkyZWU0ZWY",
+            "message": "add: Introduction to HaxeFlixel to Game",
+            "committedDate": "2026-07-19T16:03:28Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTOU",
+    "number": 1943,
+    "title": "add: Godot Game development (video) to Game",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1289.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1943",
+    "createdAt": "2026-07-19T16:03:24Z",
+    "closedAt": "2026-07-20T00:04:12Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGM5M2M2ZTM5YTY5YTU2NjkxNDIzYzlhYzNlMjJjZWViYzBlOTJiZDA",
+            "message": "add: Godot Game development (video) to Game",
+            "committedDate": "2026-07-19T16:03:23Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkTKw",
+    "number": 1942,
+    "title": "add: Simple Go HTTP REST server to Web Server",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #969.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1942",
+    "createdAt": "2026-07-19T16:03:19Z",
+    "closedAt": "2026-07-20T00:04:12Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDY4OTFhMDU3NDhhZDRkMzk2ZTU5ZmRiNDQ3MzVkOGMxODJlMjQ5Mjg",
+            "message": "add: Simple Go HTTP REST server to Web Server",
+            "committedDate": "2026-07-19T16:03:18Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

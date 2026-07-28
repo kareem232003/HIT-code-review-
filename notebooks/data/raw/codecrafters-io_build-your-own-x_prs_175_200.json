@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM7OaPc2",
+    "number": 1714,
+    "title": "Fix the table of contents",
+    "body": "Hi, and thanks for this awesome list. A quick fix while reading, it was missing the link to distributed systems, which wasn't at the right spot!",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1714",
+    "createdAt": "2026-03-29T18:19:38Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 5,
+    "deletions": 3,
+    "changedFiles": 1,
+    "author": {
+      "login": "almet"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDJlZjE1ZjEzYTAyOTY5NWU4YTI4YjM5Zjg4NjczYzcyYmQ4NTk2MGY",
+            "message": "Fix the table of contents\n\nAlso, put order the sections alphabetically, and put\n\"Distributed System\" at the right place.",
+            "committedDate": "2026-03-29T18:15:30Z",
+            "author": {
+              "name": "Alexis M\u00e9taireau",
+              "user": {
+                "login": "almet"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7OUK6w",
+    "number": 1713,
+    "title": "Fix wording in README",
+    "body": "Added a small word in the documentation.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1713",
+    "createdAt": "2026-03-28T21:36:50Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Manjeera-K"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE4ZGNiYWQ2ZDIxNjI1YTFhMzY0ZTExZGQ5MzFlNDMxMDY2M2M1OWY",
+            "message": "Added a word to a sentence\n\nAdded a small word in the documentation.",
+            "committedDate": "2026-03-28T21:28:23Z",
+            "author": {
+              "name": "Manjeera-K",
+              "user": {
+                "login": "Manjeera-K"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7x7sw_",
+          "state": "CHANGES_REQUESTED",
+          "body": "@Manjeera-K Why is this needed? Also, why is there a period after the exclamation marks?",
+          "createdAt": "2026-04-05T00:07:40Z",
+          "author": {
+            "login": "robotsnh"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7OK-m1",
+    "number": 1712,
+    "title": "Fix: Add missing Distributed Systems entry to Table of Contents",
+    "body": "## Description\r\nAdded missing \"Distributed Systems\" entry to the Table of Contents.\r\n\r\n## Motivation and Context\r\nThe Distributed Systems section exists in the README but was not linked in the Table of Contents, making it hard to navigate to.\r\n\r\n## Types of changes\r\n- [x] Content Update\r\n\r\n## Checklist\r\n- [x] My code follows the code style of this project.\r\n- [x] I have read the CONTRIBUTING document.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1712",
+    "createdAt": "2026-03-27T22:01:14Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Allwell987"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGFhYTM4ZWY3Y2Q5Y2Y3NWUzYmI2YTczNjY4N2I5OWMzY2U1ZjU0ZTI",
+            "message": "Fix: Add missing Distributed Systems link to Table of Contents",
+            "committedDate": "2026-03-27T21:59:07Z",
+            "author": {
+              "name": "Allwell",
+              "user": {
+                "login": "Allwell987"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7NzNWm",
+    "number": 1710,
+    "title": "docs: add simple AI agent reference",
+    "body": "## Summary\n- add a simple AI agent resource from LangChain\n- close #1696",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1710",
+    "createdAt": "2026-03-26T17:22:10Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "benogeorge"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUxZTI1NDQwMjVmZTliNDU0MTkxMTM1MjllMjU3OWU5NzIxOTFjNmU",
+            "message": "docs: add AI agent reference",
+            "committedDate": "2026-03-26T17:21:40Z",
+            "author": {
+              "name": "Beno George",
+              "user": {
+                "login": "benogeorge"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7vX3tV",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\nAdds a new documentation reference for building a simple AI agent, aligning with the repository\u2019s curated \u201cbuild your own X\u201d learning resources.\n\n**Changes:**\n- Introduce a new \u201cBuild your own `AI Agent`\u201d subsection in the README.\n- Add a Python LangChain \u201cHello World Agent\u201d reference link under the new subsection.\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-03-26T17:23:56Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM6ym2ee",
+                "body": "This bullet adds an em-dash description after the link, but other list items in this README generally include only the link/title (and occasional tags like \u201c[video]\u201d). To keep formatting consistent and easier to scan, consider removing the extra description (or applying the same pattern consistently across similar entries).\n```suggestion\n* [**Python**: _LangChain Hello World Agent_](https://python.langchain.com/docs/modules/agents/use_cases/hello_world)\n```",
+                "path": "README.md",
+                "position": 6,
+                "createdAt": "2026-03-26T17:23:56Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7NzInb",
+    "number": 1709,
+    "title": "docs: add zero-knowledge file sharing reference",
+    "body": "## Summary\n- add FileShot.io zero-knowledge file sharing reference\n- close #1680",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1709",
+    "createdAt": "2026-03-26T17:18:05Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "benogeorge"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA5YjAxYWYxN2ExOGZkOGQ1MzNkMTYyZDIwYmNkYzU5MzFjN2M1ZjI",
+            "message": "docs: add FileShot zero-knowledge reference",
+            "committedDate": "2026-03-26T17:15:56Z",
+            "author": {
+              "name": "Beno George",
+              "user": {
+                "login": "benogeorge"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7vXyaQ",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\nAdds a new documentation entry referencing FileShot.io as a zero-knowledge file sharing implementation, intended to close #1680.\n\n**Changes:**\n- Introduces a new \u201cBuild your own `Zero-Knowledge File Sharing Service`\u201d subsection.\n- Adds a JavaScript/Node.js link to the FileShotZKE repository.\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-03-26T17:20:26Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM6ymxsk",
+                "body": "This adds a new tutorial section, but the README table-of-contents list at the top doesn\u2019t include an entry for it (see README.md:11-40). Please add a TOC link for this new heading so it\u2019s discoverable via the README navigation.",
+                "path": "README.md",
+                "position": 4,
+                "createdAt": "2026-03-26T17:20:26Z"
+              },
+              {
+                "id": "PRRC_kwDOB-mdhM6ymxtL",
+                "body": "Section ordering looks inconsistent with the existing alphabetical sequence of headings (e.g., `Network Stack` -> `Neural Network` -> `Operating System` per README.md:249-279). Consider moving this new `Zero-Knowledge...` section to the appropriate place in the list (and keep the TOC in the same order).",
+                "path": "README.md",
+                "position": 4,
+                "createdAt": "2026-03-26T17:20:26Z"
+              },
+              {
+                "id": "PRRC_kwDOB-mdhM6ymxtc",
+                "body": "This bullet is the only tutorial entry using an em dash + long descriptive sentence and an unformatted raw URL (searching for ` \u2014 ` / `(see` only finds this line). To match the existing README style, consider keeping the entry to the link title (optionally adding separate markdown links for the site/license) and fix the grammar to \u201cencrypt files **with** AES-256-GCM\u201d.\n```suggestion\n* [**JavaScript / Node.js**: _FileShot.io Zero-Knowledge File Sharing_](https://github.com/FileShot/FileShotZKE) ([site](https://fileshot.io))\n```",
+                "path": "README.md",
+                "position": 6,
+                "createdAt": "2026-03-26T17:20:26Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Ny_nF",
+    "number": 1708,
+    "title": "docs: fix broken tutorial links in README",
+    "body": "## Summary\n- fix the broken PythonForEngineers Reddit bot link\n- fix the broken CodeProject Neural Network OCR link\n\nCloses #1612\nCloses #1683",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1708",
+    "createdAt": "2026-03-26T17:11:14Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 2,
+    "changedFiles": 1,
+    "author": {
+      "login": "benogeorge"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDljMjIyZTViMDQwMjJkZGRhNjdhNjRhNmQwNDc4NGQwNzcxMWVkMzg",
+            "message": "docs: fix broken tutorial links in README",
+            "committedDate": "2026-03-26T17:10:24Z",
+            "author": {
+              "name": "Beno George",
+              "user": {
+                "login": "benogeorge"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7vXkG1",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\nFixes two broken external tutorial links in the main README resource list, addressing reported link rot in the \u201cBuild your own \u2026\u201d sections.\n\n**Changes:**\n- Update the \u201cBuild a Reddit Bot\u201d tutorial URL to the current PythonForEngineers domain.\n- Update the CodeProject \u201cNeural Network OCR\u201d URL to the working path/casing.\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-03-26T17:12:52Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7M6ym2",
+    "number": 1707,
+    "title": "Update README.md",
+    "body": "VagasNoRio.com is a job listing [website](https://vagasnorio.com/) focused on employment opportunities in Rio de Janeiro and surrounding areas. It regularly publishes updated job openings across different industries, including customer service, education, technology, and administrative roles.\r\n\r\nThe platform serves as a resource for job seekers by providing detailed information about available positions, requirements, and application processes. It also shares career tips, hiring updates, and opportunities such as internships, trainee programs, and entry-level jobs.\r\n\r\nOverall, VagasNoRio.com aims to help individuals find employment quickly and stay informed about the local job market, making it a useful hub for anyone looking for work in Rio de Janeiro.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1707",
+    "createdAt": "2026-03-24T08:11:10Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "gmstar812-gif"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUwZjVmZmJjODc2MjU3YTdhOTdiMzNkMjkyYWEzOTVkYzY1ZjcwZTQ",
+            "message": "Update README.md\n\nVagasNoRio.com is a job listing website focused on employment opportunities in Rio de Janeiro and surrounding areas. It regularly publishes updated job openings across different industries, including customer service, education, technology, and administrative roles.\r\n\r\nThe platform serves as a resource for job seekers by providing detailed information about available positions, requirements, and application processes. It also shares career tips, hiring updates, and opportunities such as internships, trainee programs, and entry-level jobs.\r\n\r\nOverall, VagasNoRio.com aims to help individuals find employment quickly and stay informed about the local job market, making it a useful hub for anyone looking for work in Rio de Janeiro.",
+            "committedDate": "2026-03-24T08:09:16Z",
+            "author": {
+              "name": "gmstar812-gif",
+              "user": {
+                "login": "gmstar812-gif"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7ug4Q7",
+          "state": "CHANGES_REQUESTED",
+          "body": "This PR doesn't follow what the repos main intention is (which is to build your own technology).\n\nFurthermore the change is very specific to Rio de Janeiro (which is fine in a personal repo) but it's not benefitting anybody who isnt a local in the area.\n\nAlso the general placement of the link is respectively in my opinion lazy and seems like a very quick contribution to add to the graph.\n\n This shouldn't be merged. please close this.",
+          "createdAt": "2026-03-24T18:58:25Z",
+          "author": {
+            "login": "silver178"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7M10Og",
+    "number": 1706,
+    "title": "Build your own Key-Value Storage Engine",
+    "body": "I recently wrote a series of 8 posts with ScyllaDB, I thought this could live inside this repository.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1706",
+    "createdAt": "2026-03-23T23:46:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "teivah"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU3MDRlZjAzNmZlZWFjMTgzMDU1MjZjMmEwZjRiMzVhYTI5ZTYxZjA",
+            "message": "Build your own Key-Value Storage Engine\n\nI recently wrote a series of 8 posts with ScyllaDB, I thought this could live inside this repository.",
+            "committedDate": "2026-03-23T23:46:28Z",
+            "author": {
+              "name": "Teiva Harsanyi",
+              "user": {
+                "login": "teivah"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7MiA6Y",
+    "number": 1705,
+    "title": "Add two new resources for building AI models from scratch",
+    "body": "## Summary\nAdded two new educational resources to the \"Build your own AI Model\" section of the README to provide additional learning materials for understanding transformer architectures and language models.\n\n## Key Changes\n* Added link to Andrej Karpathy's \"Let's build GPT: from scratch, in code, spelled out\" video tutorial\n* Added link to Harvard NLP's \"The Annotated Transformer\" interactive guide\n\n## Details\nThese resources complement the existing LLM learning materials by offering:\n- A practical video walkthrough of GPT implementation from first principles\n- An annotated, line-by-line explanation of the transformer architecture with embedded code\n\nBoth resources are valuable for learners seeking to understand the foundational concepts behind modern language models.\n\nhttps://claude.ai/code/session_01SWXLQb3nFTiygbp74dpjVa",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1705",
+    "createdAt": "2026-03-22T22:45:43Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 395,
+    "deletions": 0,
+    "changedFiles": 6,
+    "author": {
+      "login": "Prockxy"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGM0MzlmMzU0OTZjOGNmMGNkNThhNWJjOGQ5ZWZiMzY0YTM1NzYxZjA",
+            "message": "Add LLM tutorials to AI Model section\n\nAdd Andrej Karpathy's \"Let's build GPT from scratch\" video tutorial and\nThe Annotated Transformer as additional resources for building large\nlanguage models from scratch.\n\nhttps://claude.ai/code/session_01SWXLQb3nFTiygbp74dpjVa",
+            "committedDate": "2026-03-22T22:44:48Z",
+            "author": {
+              "name": "Claude",
+              "user": {
+                "login": "claude"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFkM2NlOGNmZjcwOTRhZjIxM2FlYmEzNjQzZDczN2NiYWY2OTc4NWU",
+            "message": "Add basic LLM implementation from scratch\n\nImplements a character-level GPT-style Transformer:\n- model.py: CausalSelfAttention, FeedForward, TransformerBlock, LLM\n- tokenizer.py: CharTokenizer (char -> int mapping)\n- train.py: training loop with AdamW, gradient clipping, checkpointing, sampling\n- generate.py: load checkpoint and generate text from a prompt\n\nVerified working on a built-in Shakespeare excerpt (805k param model).\n\nhttps://claude.ai/code/session_01SWXLQb3nFTiygbp74dpjVa",
+            "committedDate": "2026-03-22T22:51:49Z",
+            "author": {
+              "name": "Claude",
+              "user": {
+                "login": "claude"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFlZjUyNTNjOTM2MjczNGZmM2MzNzcxM2Q4ZjkzNDI5OTRhYTQ2ZDY",
+            "message": "Add .gitignore for llm/, remove compiled/checkpoint files\n\nhttps://claude.ai/code/session_01SWXLQb3nFTiygbp74dpjVa",
+            "committedDate": "2026-03-22T22:51:54Z",
+            "author": {
+              "name": "Claude",
+              "user": {
+                "login": "claude"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7MF8qH",
+    "number": 1699,
+    "title": "fix: resolve issue #1695",
+    "body": "Fixes #1695\n\n(AI-assisted contribution)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1699",
+    "createdAt": "2026-03-20T09:24:19Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 3,
+    "changedFiles": 1,
+    "author": {
+      "login": "amit221"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA5MDVkZTRkNmY5NWYyZjA4YWZiMTM1MTI4ODIzODYzMWVlZTA3YTE",
+            "message": "fix: resolve issue #1695\n\nReplace broken dranger.com and blog.rogach.org links with Web Archive URLs.\nItalicize the \"Write a shell in C\" Shell entry for consistency.\n\nMade-with: Cursor",
+            "committedDate": "2026-03-20T09:24:06Z",
+            "author": {
+              "name": "dev",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7L8i_v",
+    "number": 1697,
+    "title": "AI Agents",
+    "body": "I have added a segment on \"AI AGENTS\" it includes all the steps to build an AI agent and also have some tutorials which would be helpful to build an agent from scratch.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1697",
+    "createdAt": "2026-03-19T19:15:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 18,
+    "deletions": 0,
+    "changedFiles": 2,
+    "author": {
+      "login": "vedantDeogade"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA3ZTlhMjYwZGFiMzUwNzY5ZjA0MTk3YTJlZGY3NGY0NGIyMjc3MWE",
+            "message": "added Build Your Own AI Agent",
+            "committedDate": "2026-03-19T18:07:35Z",
+            "author": {
+              "name": "vedant",
+              "user": {
+                "login": "vedantDeogade"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVmY2ViMzY5NDM4NjVkOGY0ZmE4MDkzN2FjYjA2M2ZlMTMwNWNiYmI",
+            "message": "heading updated",
+            "committedDate": "2026-03-19T18:15:23Z",
+            "author": {
+              "name": "vedant",
+              "user": {
+                "login": "vedantDeogade"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZhODYyMDU5MjIxYjI1ZGE4ZDAzZGM0M2ZjMmUxZDg3ZTdhNTU4ZTI",
+            "message": "AI agent",
+            "committedDate": "2026-03-19T18:21:50Z",
+            "author": {
+              "name": "vedant",
+              "user": {
+                "login": "vedantDeogade"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZhNGY0ZWQ5MmJkNTUzMjhlN2NkZGYyZTc3MGYwMGE2ZmMxNmMwNTc",
+            "message": "added AI Agents section",
+            "committedDate": "2026-03-19T19:08:50Z",
+            "author": {
+              "name": "vedant",
+              "user": {
+                "login": "vedantDeogade"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7LgjWz",
+    "number": 1695,
+    "title": "Fix broken tutorial links and formatting inconsistency",
+    "body": "## Summary\n- Replace broken `dranger.com/ffmpeg` tutorial link (TLS certificate error) with Web Archive URL\n- Replace broken `blog.rogach.org` 3D renderer tutorial link (certificate verification error) with Web Archive URL\n- Fix missing italic formatting on the \"Write a shell in C\" entry in the Shell section to match the rest of the list\n\n## Test plan\n- [x] Verified both original links are broken (TLS/certificate errors)\n- [x] Verified Web Archive URLs return HTTP 200\n- [x] Verified no existing open PRs address these specific links\n- [x] Confirmed formatting fix matches the italic style used by all other entries",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1695",
+    "createdAt": "2026-03-18T11:22:00Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 3,
+    "changedFiles": 1,
+    "author": {
+      "login": "apoorvdarshan"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGViNTQ1N2Q0M2MzNTM2NzVjZTEwYzBhNmE0OGM4MTIwMjNjNDkxNTk",
+            "message": "Fix broken tutorial links and formatting inconsistency\n\n- Replace broken dranger.com/ffmpeg link with Web Archive URL\n- Replace broken blog.rogach.org 3D renderer link with Web Archive URL\n- Fix missing italic formatting on Shell tutorial entry",
+            "committedDate": "2026-03-18T11:21:47Z",
+            "author": {
+              "name": "Apoorv Darshan",
+              "user": {
+                "login": "apoorvdarshan"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM72DhW5",
+          "state": "COMMENTED",
+          "body": "Transient labs have AutoCAD arch pilot extension drop shipping\n\nhuman.dna.net",
+          "createdAt": "2026-04-17T10:48:09Z",
+          "author": {
+            "login": "JDWILSON80"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7K15Ij",
+    "number": 1691,
+    "title": "Fix 6 broken tutorial links with Web Archive URLs",
+    "body": "## Summary\nSeveral tutorial links have become inaccessible. This PR updates them to point to their Web Archive snapshots, preserving access to the original content.\n\n### Fixed links:\n- **buildnewgames.com** (2 links) -- server is completely down (ECONNREFUSED):\n  - \"How Physics Engines Work\"\n  - \"Broad Phase Collision Detection Using Spatial Partitioning\"\n- **codeslinger.co.uk** (3 links) -- self-signed SSL certificate prevents browser access:\n  - \"Emulation tutorial (CHIP-8 interpreter)\"\n  - \"Emulation tutorial (GameBoy emulator)\"\n  - \"Emulation tutorial (Master System emulator)\"\n- **bits.citrusbyte.com** (1 link) -- SSL certificate expired, redirect chain to theorem.co also has expired cert:\n  - \"How to write a template engine in less than 30 lines of code\"\n\n## Verification\nAll original URLs were tested and confirmed inaccessible. All Web Archive replacement URLs were verified to contain the original tutorial content.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1691",
+    "createdAt": "2026-03-16T08:15:29Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 6,
+    "deletions": 6,
+    "changedFiles": 1,
+    "author": {
+      "login": "pavan-rangani"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA1YzdkM2M1NTNhZjcyZWFiYmRmNmFmYzRkNDcyNWMzOTA5YmY3NzY",
+            "message": "Fix broken tutorial links with Web Archive URLs\n\nSeveral tutorial links have become inaccessible:\n\n- buildnewgames.com (2 links): Server is completely down (ECONNREFUSED),\n  affecting \"How Physics Engines Work\" and \"Broad Phase Collision Detection\"\n- codeslinger.co.uk (3 links): Self-signed SSL certificate prevents access,\n  affecting CHIP-8, GameBoy, and Master System emulation tutorials\n- bits.citrusbyte.com (1 link): SSL certificate expired, affecting the\n  Ruby template engine tutorial\n\nAll links have been updated to point to their Web Archive snapshots,\npreserving access to the original content.",
+            "committedDate": "2026-03-16T08:09:23Z",
+            "author": {
+              "name": "Pavan Rangani",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Jh8oY",
+    "number": 1689,
+    "title": "Fix broken codeproject.com tutorial links",
+    "body": "Fixed 3 broken codeproject.com links using Wayback Machine archives:\n\n1. **C# Database** - Build Your Own Database\n2. **C# Neural Network OCR** - Neural Network OCR  \n3. **C# Web Server** - Writing a Web Server from Scratch\n\nThese links were previously inaccessible (connection timeout). The Wayback Machine archives provide access to the historical content.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1689",
+    "createdAt": "2026-03-10T23:01:23Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 4,
+    "changedFiles": 1,
+    "author": {
+      "login": "LincolnBurrows2017"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI2ODYzNTk2NzdlMTNlOGJmYzIxZDI4OWJkMTM4ZGU0MmI3YWY3Yjk",
+            "message": "Fix broken AI Model anchor link in TOC\n\n- Changed #ai-model to #build-your-own-ai-model to match the actual section anchor",
+            "committedDate": "2026-03-10T22:03:24Z",
+            "author": {
+              "name": "OpenClaw",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDkyZGRkMTJkNjVjMzU5N2Q1MTE3N2FlNWEwNjcwOGE5NDdmZjQ4NjU",
+            "message": "Fix broken codeproject.com links using Wayback Machine\n\n- C# Database tutorial -> Wayback Machine archive\n- C# Neural Network OCR -> Wayback Machine archive\n- C# Web Server tutorial -> Wayback Machine archive",
+            "committedDate": "2026-03-10T23:01:10Z",
+            "author": {
+              "name": "OpenClaw",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7JhnYO",
+    "number": 1688,
+    "title": "Fix broken anchor links and multiple broken tutorial links",
+    "body": "## Summary of Fixes\n\n### Anchor Links\n- Fixed AI Model anchor in TOC (#ai-model -> #build-your-own-ai-model)\n- Added missing Distributed Systems to TOC\n\n### Broken Tutorial Links\n1. **Template Engine (Ruby)**: citrusbyte.com SSL expired -> Wayback Machine\n2. **Game (Flappy Bird)**: HTTP -> HTTPS\n3. **Game (C# RPG)**: HTTP -> HTTPS\n4. **3D Renderer**: gabrielgambetta.com down -> Wayback Machine\n\nThis PR addresses issues #1677, #1687, and fixes multiple broken tutorial links.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1688",
+    "createdAt": "2026-03-10T22:30:39Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 6,
+    "deletions": 5,
+    "changedFiles": 1,
+    "author": {
+      "login": "LincolnBurrows2017"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI2ODYzNTk2NzdlMTNlOGJmYzIxZDI4OWJkMTM4ZGU0MmI3YWY3Yjk",
+            "message": "Fix broken AI Model anchor link in TOC\n\n- Changed #ai-model to #build-your-own-ai-model to match the actual section anchor",
+            "committedDate": "2026-03-10T22:03:24Z",
+            "author": {
+              "name": "OpenClaw",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI0MTA4ZDlkZTBjYTNmNDNjYmM5NmM2OWQ4ZDA1ODYxODZhYzhlMTM",
+            "message": "Add missing Distributed Systems to TOC\n\nThe Distributed Systems section exists in the README but was missing from the table of contents.",
+            "committedDate": "2026-03-10T22:35:27Z",
+            "author": {
+              "name": "OpenClaw",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGIwNWFkMjQ4ZDQ0M2ZkNWQ4ZjM5NzZhOWFmYzUzZTVmOWY2Y2I2MjA",
+            "message": "Fix multiple broken links\n\n- Template Engine: Ruby tutorial -> Wayback Machine\n- Game: Flappy Bird -> HTTPS\n- Game: C# RPG -> HTTPS\n- 3D Renderer: Computer Graphics -> Wayback Machine",
+            "committedDate": "2026-03-10T22:53:59Z",
+            "author": {
+              "name": "OpenClaw",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7I7IPf",
+    "number": 1687,
+    "title": "Fix broken link in Template Engine section",
+    "body": "The link to the Ruby template engine tutorial (citrusbyte.com) has an expired SSL certificate and is no longer accessible. The original domain (bits.citrusbyte.com) was migrated to bits.theorem.co, but the content is no longer available there either.\r\n\r\nReplaced with the Wayback Machine archived version so the tutorial remains accessible.\r\n\r\n**Before:** http://bits.citrusbyte.com/how-to-write-a-template-library/ (\u274c SSL expired)\r\n**After:** https://web.archive.org/web/20180913134144/http://bits.citrusbyte.com/how-to-write-a-template-library/ (\u2705 Working)\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1687",
+    "createdAt": "2026-03-09T00:44:21Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "CarlosAlbertoFurtado"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDEyN2MzZmQxMDJjMmUxMzUyNzRiNTk4YzZkNTAyMDNmZGVlYTFhOTQ",
+            "message": "Fix broken link in Template Engine section",
+            "committedDate": "2026-03-09T00:20:22Z",
+            "author": {
+              "name": "CarlosAlbertoFurtado",
+              "user": {
+                "login": "CarlosAlbertoFurtado"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7I5dIt",
+    "number": 1686,
+    "title": "Add Python Raft Consensus Protocol tutorial link",
+    "body": "Adds a step-by-step tutorial on building the Raft consensus protocol from scratch in Python. Covers leader election, log replication, persistence, snapshots, and linearizable reads. Includes a working distributed KV store with full test suite.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1686",
+    "createdAt": "2026-03-08T20:43:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "AlexDevFlow"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDJlZTFhZTAyZmNlY2MxZGJhMjc3NWMwNzRiODE3NDhjMWIxNGNlZDE",
+            "message": "Add Python Raft Consensus Protocol tutorial link",
+            "committedDate": "2026-03-08T20:28:13Z",
+            "author": {
+              "name": "AlexDevFlow",
+              "user": {
+                "login": "AlexDevFlow"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Ivx7j",
+    "number": 1684,
+    "title": "Update C# Neural Network OCR link to archived version",
+    "body": "This PR fixes the broken link for Neural Network OCR in the Build Your Own Neural Network section by replacing it with an archived working version.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1684",
+    "createdAt": "2026-03-07T17:53:36Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "twilight-debugger"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZkMzVlOGVlYmNmMWEzZmEyZjBlYWYyMDNkYzE5NzhhMGQ1Y2FjZDY",
+            "message": "Update C# Neural Network OCR link to archived version",
+            "committedDate": "2026-03-07T17:53:10Z",
+            "author": {
+              "name": "HARSH VERMA",
+              "user": {
+                "login": "twilight-debugger"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7H7Sft",
+    "number": 1682,
+    "title": "Add tutorial: Build your own AI agent credential vault",
+    "body": "This PR adds a tutorial for building an AI agent credential vault.\n\n**Changes:**\n- Added entry under \"Command-Line Tool\" section\n- Tutorial: Build your own AI agent credential vault\n- Language: Python\n- Repository: https://github.com/nKOxxx/agentvault\n\nThe tutorial teaches developers how to build a secure credential management system for AI agents, covering topics like encryption, secure storage, and API key management.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1682",
+    "createdAt": "2026-03-04T16:35:13Z",
+    "closedAt": "2026-03-24T20:58:25Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "nKOxxx"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGE1ZjA1MGI3MzZlNGIxZWYzOTgwYTBhNjA1MTYxOGY3MDk4ZjBiNzk",
+            "message": "Add tutorial: Build your own AI agent credential vault",
+            "committedDate": "2026-03-04T16:34:55Z",
+            "author": {
+              "name": "nKOxxx",
+              "user": {
+                "login": "nKOxxx"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7oOnLV",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-03-05T12:29:13Z",
+          "author": {
+            "login": "nareshrajkumar866"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Hf290",
+    "number": 1678,
+    "title": "Update link for AI Model section in README",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1678",
+    "createdAt": "2026-03-03T03:43:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "nicholasjpaterno"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGE3MjM0NDY2NGYwMmQ2OTVlOTg5YzZmYzYwMTJmNTYxYThhMzliYzk",
+            "message": "Update link for AI Model section in README",
+            "committedDate": "2026-03-03T03:43:51Z",
+            "author": {
+              "name": "Nick Paterno",
+              "user": {
+                "login": "nicholasjpaterno"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7oOnv4",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-03-05T12:29:42Z",
+          "author": {
+            "login": "nareshrajkumar866"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM7tKhbF",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-03-20T02:13:57Z",
+          "author": {
+            "login": "nareshrajkumar866"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Gv9qr",
+    "number": 1677,
+    "title": "Fix broken AI Model anchor link",
+    "body": "Fixes incorrect anchor link:\r\n\r\n[AI Model](#ai-model)\r\n\r\nUpdated to:\r\n\r\n[AI Model](#build-your-own-ai-model)\r\n\r\nto match actual section anchor.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1677",
+    "createdAt": "2026-02-27T07:16:29Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "danny6543211"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY0MmFhZjU1ODRkZmQ2NTc2MDgyNDkxYjVjM2E3YmQyMDRkNmJiN2U",
+            "message": "Fix broken AI Model anchor link",
+            "committedDate": "2026-02-27T07:14:18Z",
+            "author": {
+              "name": "danny6543211",
+              "user": {
+                "login": "danny6543211"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7GqFPJ",
+    "number": 1676,
+    "title": "Fix broken banner image URL",
+    "body": "## Summary\n- The banner image (`new-ccgithub-banner.png`) returns a 404\n- Updated to the current working image (`updated-byox-banner.gif`)\n\n## Test plan\n- [x] Verified old URL returns HTTP 404\n- [x] Verified new URL returns HTTP 200\n- [x] Confirm banner renders correctly in README preview",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1676",
+    "createdAt": "2026-02-26T21:05:55Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "BitWise-0x"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUwYTI0ZDcxODNiNDE2ZGQ1NTJlYzliOTRmNjllNWM1ZjA1YTgxZTA",
+            "message": "fix broken banner image URL\n\nThe banner PNG (new-ccgithub-banner.png) returns a 404.\nReplace with the current working image (updated-byox-banner.gif).",
+            "committedDate": "2026-02-26T21:05:37Z",
+            "author": {
+              "name": "BitWise-0x",
+              "user": {
+                "login": "BitWise-0x"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Fx9XC",
+    "number": 1675,
+    "title": "Add article: Containers from Scratch: Linux Isolation Primitives in Action!",
+    "body": "I'm adding a technical article that walks through building a container engine in Go/C from scratch using Linux primitives.\r\n\r\nKey topics covered:\r\n\r\n- Namespaces & Filesystem Isolation: Implementing pivot_root and namespace flags.\r\n- Resource Constraints: Managing limits via CgroupsV2.\r\n- Security Boundaries: Dropping Capabilities and implementing Seccomp-BPF filters (written in C).\r\n- Process Lifecycle: Why the double-fork pattern is essential for container runtimes.\r\n- Practical Examples: Tests for each isolation layer\r\n\r\nThe core logic is implemented in Go, with the Seccomp filter layer written in C to demonstrate low-level syscall filtering.\r\n\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1675",
+    "createdAt": "2026-02-24T00:10:59Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Johnermac"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDI1ZThlOTNhYjcwNDYxMWRiOTYyZTUxYmIwYTAzNGZlZDFiMDQyOTc",
+            "message": "Add article: Containers from Scratch by Johnermac",
+            "committedDate": "2026-02-23T23:59:31Z",
+            "author": {
+              "name": "Johnermac",
+              "user": {
+                "login": "Johnermac"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Fvdxq",
+    "number": 1674,
+    "title": "Add build-nanogpt to AI Model section",
+    "body": "Added Andrej Karpathy's build-nanogpt to the AI Model section. It's a step-by-step guide to reproducing GPT-2 from scratch in Python, and one of the most popular AI tutorials available.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1674",
+    "createdAt": "2026-02-23T20:21:46Z",
+    "closedAt": "2026-03-04T21:25:03Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "CarlosAlbertoFurtado"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDA5ZjViOGI4MmY1ZTQzNjkzZGZlNjM2OGQxNzUyNTA4ZTQyMzEwZGY",
+            "message": "Add build-nanogpt to AI Model section",
+            "committedDate": "2026-02-23T20:12:49Z",
+            "author": {
+              "name": "CarlosAlbertoFurtado",
+              "user": {
+                "login": "CarlosAlbertoFurtado"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7Fhga5",
+    "number": 1672,
+    "title": "fix(docs): Fixed broken link",
+    "body": "Changed [AI Model](#ai-model) -> [AI Model](#build-your-own-ai-model)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1672",
+    "createdAt": "2026-02-23T00:11:56Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "aagarwal10-csuchico"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDYyMzUxYzdlOGNjNGZmZWZiYTQ5MjliZTYxMjlhNDlmYzIxNTdmYTQ",
+            "message": "fix(docs): Fixed broken link\n\nChanged [AI Model](#ai-model) -> [AI Model](#build-your-own-ai-model)",
+            "committedDate": "2026-02-23T00:11:24Z",
+            "author": {
+              "name": "Apresh Agarwal",
+              "user": {
+                "login": "aagarwal10-csuchico"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

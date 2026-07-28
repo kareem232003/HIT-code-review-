@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "PR_kwDOAUuv-c73CF7V",
+    "number": 4355,
+    "title": "Create azure-webapps-node.yml",
+    "body": "<!-- Congrats on creating an Awesome list! \ud83c\udf89 -->\r\n\r\n<!-- Please fill in the below placeholders -->\r\n\r\n**[Insert URL to the list here]**\r\n\r\n**[Explain what this list is about and why it should be included here]**\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n**Please read it multiple times. I spent a lot of time on these guidelines and most people miss a lot.**\r\n\r\n## Requirements for your pull request\r\n\r\n- [ ] Fully AI-generated pull requests are not accepted.\r\n- [ ] Don't open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it. **Instead use [#2242](https://github.com/sindresorhus/awesome/issues/2242) for incubation visibility**.\r\n- [ ] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [ ] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).**\r\n\tTry to prioritize unreviewed PRs, but you can also add more comments to reviewed PRs. Go through the below list when reviewing. This requirement is meant to help make the Awesome project self-sustaining. Comment here which PRs you reviewed. You're expected to put a good effort into this and to be thorough. Look at previous PR reviews for inspiration. **Just commenting \u201clooks good\u201d or simply marking the pull request as approved does not count!** You have to actually point out mistakes or improvement suggestions. Comments pointing out lint violation are allowed, but does **not** count as a review.\r\n- [ ] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\r\n- [ ] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\r\n\t- \u2705 `Add Swift`\r\n\t- \u2705 `Add Software Architecture`\r\n\t- \u274c `Update readme.md`\r\n\t- \u274c `Add Awesome Swift`\r\n\t- \u274c `Add swift`\r\n\t- \u274c `add Swift`\r\n\t- \u274c `Adding Swift`\r\n\t- \u274c `Added Swift`\r\n- [ ] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot. It should be an objective description and not a tagline or marketing blurb. It should not contain the name of the list.\r\n\t- \u2705 `- [iOS](\u2026) - Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `- [Framer](\u2026) - Prototyping interactive UI designs.`\r\n\t- \u274c `- [iOS](\u2026) - Resources and tools for iOS development.`\r\n\t- \u274c `- [Framer](\u2026)`\r\n\t- \u274c `- [Framer](\u2026) - prototyping interactive UI designs`\r\n- [ ] Your entry should be added at the bottom of the appropriate category.\r\n- [ ] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n\t- Example: `- [Software Architecture](https://github.com/simskij/awesome-software-architecture#readme) - The discipline of designing and building software.`\r\n- [ ] No blockchain-related lists.\r\n- [ ] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [ ] **Has been around for at least 30 days.**<br>That means 30 days from either the first real commit or when it was open-sourced. Whatever is most recent.\r\n- [ ] Is not AI-generated.\r\n- [ ] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues. If there are false-positives or things that cannot/shouldn't be fixed, please [report it](https://github.com/sindresorhus/awesome-lint/issues/new).\r\n- [ ] The default branch should be named [`main`, not `master`](https://www.zdnet.com/article/github-to-replace-master-with-alternative-term-to-avoid-slavery-references/).\r\n- [ ] **Includes a succinct description of the project/theme at the top of the readme.** [(Example)](https://github.com/willempienaar/awesome-quantified-self)\r\n\t- \u2705 `Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `Prototyping interactive UI designs.`\r\n\t- \u274c `Resources and tools for iOS development.`\r\n\t- \u274c `Awesome Framer packages and tools.`\r\n- [ ] It's the result of hard work and the best I could possibly produce.\r\n\t**If you have not put in considerable effort into your list, your pull request will be immediately closed.**\r\n- [ ] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n\t- \u2705 `awesome-swift`\r\n\t- \u2705 `awesome-web-typography`\r\n\t- \u274c `awesome-Swift`\r\n\t- \u274c `AwesomeWebTypography`\r\n- [ ] The heading title of your list should be in [title case](https://capitalizemytitle.com/) format: `# Awesome Name of List`.\r\n\t- \u2705 `# Awesome Swift`\r\n\t- \u2705 `# Awesome Web Typography`\r\n\t- \u274c `# awesome-swift`\r\n\t- \u274c `# AwesomeSwift`\r\n- [ ] Non-generated Markdown file in a GitHub repo.\r\n- [ ] The repo should have `awesome-list` & `awesome` as [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics). I encourage you to add more relevant topics.\r\n- [ ] Not a duplicate. Please search for existing submissions.\r\n- [ ] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [ ] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. If you really need to include such items, they should be in a separate Markdown file.\r\n- [ ] Includes a project logo/illustration whenever possible.\r\n\t- Either centered, fullwidth, or placed at the top-right of the readme. [(Example)](https://github.com/sindresorhus/awesome-electron)\r\n\t- The image should link to the project website or any relevant website.\r\n\t- **The image should be high-DPI.** Set it to a maximum of half the width of the original image.\r\n\t- Don't include both a title saying `Awesome X` and a logo with `Awesome X`. You can put the header image in a `#` (Markdown header) or `<h1>`.\r\n- [ ] Entries have a description, unless the title is descriptive enough by itself. It rarely is though.\r\n- [ ] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\r\n\t- Should be placed on the right side of the readme heading.\r\n\t\t- Can be placed centered if the list has a centered graphics header.\r\n\t- Should link back to this list.\r\n- [ ] Has a Table of Contents section.\r\n\t- Should be named `Contents`, not `Table of Contents`.\r\n\t- Should be the first section in the list.\r\n\t- Should only have one level of [nested lists](https://commonmark.org/help/tutorial/10-nestedLists.html), preferably none.\r\n\t- Must not feature `Contributing` or `Footnotes` sections.\r\n- [ ] Has an appropriate license.\r\n\t- **We strongly recommend the [CC0 license](https://creativecommons.org/publicdomain/zero/1.0/), but any [Creative Commons license](https://creativecommons.org/choose/) will work.**\r\n\t\t- Tip: You can quickly add it to your repo by going to this URL: `https://github.com/<user>/<repo>/community/license/new?branch=main&template=cc0-1.0` (replace `<user>` and `<repo>` accordingly).\r\n\t- A code license like MIT, BSD, Apache, GPL, etc, is not acceptable. Neither are WTFPL and [Unlicense](https://unlicense.org).\r\n\t- Place a file named `license` or `LICENSE` in the repo root with the license text.\r\n\t- **Do not** add the license name, text, or a `Licence` section to the readme. GitHub already shows the license name and link to the full text at the top of the repo.\r\n\t- To verify that you've read all the guidelines, please comment on your pull request with just the word `unicorn`.\r\n- [ ] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\r\n\t- The file should be named `contributing.md`. The casing is up to you.\r\n\t- It can optionally be linked from the readme in a dedicated section titled `Contributing`, positioned at the top or bottom of the main content.\r\n\t- The section should not appear in the Table of Contents.\r\n- [ ] All non-important but necessary content (like extra copyright notices, hyperlinks to sources, pointers to expansive content, etc) should be grouped in a `Footnotes` section at the bottom of the readme. The section should not be present in the Table of Contents.\r\n- [ ] Has consistent formatting and proper spelling/grammar.\r\n\t- The link and description are separated by a dash. <br>Example: `- [AVA](\u2026) - JavaScript test runner.`\r\n\t- The description starts with an uppercase character and ends with a period.\r\n\t- Consistent and correct naming. For example, `Node.js`, not `NodeJS` or `node.js`.\r\n- [ ] Does not use [hard-wrapping](https://stackoverflow.com/questions/319925/difference-between-hard-wrap-and-soft-wrap).\r\n- [ ] Does not include a CI (e.g. GitHub Actions) badge.<br>You can still use a CI for linting, but the badge has no value in the readme.\r\n- [ ] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` kinda link at the top of the readme. The Awesome badge is enough.\r\n\r\n**Go to the top and read it again.**\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4355",
+    "createdAt": "2026-07-27T17:09:45Z",
+    "closedAt": "2026-07-27T18:36:48Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 78,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "asp69offices-debug"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGVhZjUyMjRkZTUzYTdkNjhiMjYwYmEwODVlOTUxMTYyMzE2ZGFkMDc",
+            "message": "Create azure-webapps-node.yml",
+            "committedDate": "2026-07-27T17:09:25Z",
+            "author": {
+              "name": "asp69offices-debug",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c72P69F",
+    "number": 4353,
+    "title": "Add FastStream",
+    "body": "https://github.com/lesnik512/awesome-faststream#readme\n\nFastStream is an asynchronous Python framework for building event-driven services on top of Kafka, RabbitMQ, NATS, and Redis. It gives you a single API across those brokers plus typed messages, dependency injection, testing helpers, and generated AsyncAPI docs.\n\nOver the past year a real ecosystem has grown around it - broker adapters (IBM MQ, KubeMQ, STOMP), DI integrations, reliability patterns like a transactional outbox and distributed timers, observability tooling, and starter templates - but it is scattered across many separate repos and orgs. I maintain a number of these projects myself, so I put this list together to collect the ones actually worth knowing and keep it curated rather than exhaustive. It fits Back-End Development next to FastAPI, which FastStream is closely modeled on.\n\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\n\n## Requirements for your pull request\n\n- [x] Fully AI-generated pull requests are not accepted.\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines.\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\n- [x] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).** Reviewed: #4350, #4345, #3564, #3901.\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\n- [x] This pull request has a title in the format `Add Name of List`.\n- [x] Your entry here includes a short description of the project/theme of the list.\n- [x] Your entry is added at the bottom of the appropriate category.\n- [x] The title of your entry is title-cased and the URL to your list ends in `#readme`.\n- [x] No blockchain-related lists.\n- [x] The suggested Awesome list complies with the below requirements.\n\n## Requirements for your Awesome list\n\n- [x] **Has been around for at least 30 days.**\n- [x] Is not AI-generated.\n- [x] Run `awesome-lint` on your list and fix the reported issues.\n- [x] The default branch is named `main`, not `master`.\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\n- [x] It's the result of hard work and the best I could possibly produce.\n- [x] The repo name of the list is in lowercase slug format: `awesome-faststream`.\n- [x] The heading title of the list is in title case: `# Awesome FastStream`.\n- [x] Non-generated Markdown file in a GitHub repo.\n- [x] The repo has `awesome-list` & `awesome` as GitHub topics.\n- [x] Not a duplicate. I searched for existing submissions.\n- [x] Only has awesome items.\n- [x] Does not contain items that are unmaintained, archived, deprecated, or missing docs.\n- [x] Includes a project logo/illustration.\n- [x] Entries have a description.\n- [x] Includes the Awesome badge.\n- [x] Has a Table of Contents section named `Contents` as the first section.\n- [x] Has an appropriate license (CC0-1.0).\n- [x] Has contribution guidelines in `contributing.md`.\n- [x] Has consistent formatting and proper spelling/grammar.\n- [x] Does not use hard-wrapping.\n- [x] Does not include a CI badge.\n- [x] Does not include an `Inspired by awesome-foo` link at the top of the readme.\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4353",
+    "createdAt": "2026-07-25T06:21:41Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "lesnik512"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGRhMWNhZTAxNWQzZjllOTkwMjI0YTZiNTllNjExNjNlOWYyMDg5MzM",
+            "message": "Add FastStream",
+            "committedDate": "2026-07-25T06:20:38Z",
+            "author": {
+              "name": "Artur Shiriev",
+              "user": {
+                "login": "lesnik512"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABHXnk7g",
+          "state": "COMMENTED",
+          "body": "The PR seems to follow the guidelines",
+          "createdAt": "2026-07-27T16:57:07Z",
+          "author": {
+            "login": "GeekCornerGH"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c71ZNBN",
+    "number": 4350,
+    "title": "Add Analysis",
+    "body": "**https://github.com/sbarkalov/awesome-analysis#readme**\r\n\r\n**Business, systems, and product analysis \u2014 turning stakeholder needs into clear, verifiable requirements, designs, and product decisions.**\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n## Requirements for your pull request\r\n\r\n- [x] Fully AI-generated pull requests are not accepted.\r\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines.\r\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [x] **You have to review at least 4 other open pull requests.**\r\n\tReviewed:\r\n\t- https://github.com/sindresorhus/awesome/pull/4345\r\n\t- https://github.com/sindresorhus/awesome/pull/4205\r\n\t- https://github.com/sindresorhus/awesome/pull/4099\r\n\t- https://github.com/sindresorhus/awesome/pull/4325\r\n- [x] You have read and understood the instructions for creating a list.\r\n- [x] This pull request has a title in the format `Add Name of List` \u2192 `Add Analysis`.\r\n- [x] Your entry includes a short, objective description of the theme, uppercase first char, ends in a dot.\r\n- [x] Your entry is added at the bottom of the appropriate category.\r\n- [x] The title is title-cased and the URL ends in `#readme`.\r\n- [x] No blockchain-related lists.\r\n- [x] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [x] **Has been around for at least 30 days.**\r\n- [x] Is not AI-generated.\r\n- [x] Ran `awesome-lint` and fixed the reported issues.\r\n- [x] The default branch is named `main`, not `master`.\r\n- [x] **Includes a succinct description of the theme at the top of the readme.**\r\n- [x] It's the result of hard work and the best I could possibly produce.\r\n- [x] The repo name is in lowercase slug format: `awesome-analysis`.\r\n- [x] The heading title is in title case: `# Awesome Analysis`.\r\n- [x] Non-generated Markdown file in a GitHub repo.\r\n- [x] The repo has `awesome-list` & `awesome` as GitHub topics.\r\n- [x] Not a duplicate.\r\n- [x] Only has awesome items.\r\n- [x] Does not contain unmaintained, archived, deprecated, or undocumented items.\r\n- [x] Includes a project logo/illustration whenever possible.\r\n- [x] Entries have a description.\r\n- [x] Includes the Awesome badge.\r\n- [x] Has a Table of Contents section named `Contents`.\r\n- [x] Has an appropriate license (CC0-1.0).\r\n- [x] Has contribution guidelines (`contributing.md`).\r\n- [x] All non-important but necessary content is grouped in a `Footnotes` section.\r\n- [x] Has consistent formatting and proper spelling/grammar.\r\n- [x] Does not use hard-wrapping.\r\n- [x] Does not include a CI badge.\r\n- [x] Does not include an `Inspired by awesome-foo` link at the top of the readme.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4350",
+    "createdAt": "2026-07-23T13:40:28Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "sbarkalov"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGZmYjE0YjYzNWFhNWZmOGRmNTM3ZjZhZWY2NjAzZDE3ZTMwZWI4Yjk",
+            "message": "Add Analysis",
+            "committedDate": "2026-07-23T13:33:27Z",
+            "author": {
+              "name": "Sergei Barkalov",
+              "user": {
+                "login": "sbarkalov"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c70ZUxq",
+    "number": 4345,
+    "title": "Add AI Search Readiness",
+    "body": "**https://github.com/VictorOsondu/awesome-ai-search-readiness#readme**\n\nThis list covers AI search readiness \u2014 making websites discoverable and citable in AI-generated answers from ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews (also called GEO, AEO, and LLMO). It's an emerging, fast-moving field with growing industry interest, and there's no established Awesome list for it yet. The focus is on resources that help you fix readiness, not a vendor/product directory.\n\n\n\n### Reviewed pull requests\n\n- #4350 (Add Analysis) \u2014 ToC gaps, stale + rebranded links, section balance, badge/licence duplication\n- #4205 (Add Company as a Service) \u2014 wrong entry URL, licence not detected, leftover generation artifact, scope mismatch\n- #3962 (Add Vibecoded Apps) \u2014 inclusion criterion is build method rather than quality\n- #4335 (Add AI Agent Governance) \u2014 curation and scope\n\nAlso reviewed: #4002 (Add Agent Services), #4317 (Add Japanese), #4336 (Add LLM Attacks).\n\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\n\n## Requirements for your pull request\n\n- [x] Fully AI-generated pull requests are not accepted.\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines.\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\n- [x] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).** Reviewed: #4350, #4205, #3962, #4335 (plus #4002, #4317, #4336)\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\n- [x] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\n- [x] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.**\n- [x] Your entry should be added at the bottom of the appropriate category.\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\n- [x] No blockchain-related lists.\n- [x] The suggested Awesome list complies with the below requirements.\n\n## Requirements for your Awesome list\n\n- [x] **Has been around for at least 30 days.**\n- [x] Is not AI-generated.\n- [x] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues.\n- [x] The default branch should be named `main`, not `master`.\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\n- [x] It's the result of hard work and the best I could possibly produce.\n- [x] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\n- [x] The heading title of your list should be in title case format: `# Awesome Name of List`.\n- [x] Non-generated Markdown file in a GitHub repo.\n- [x] The repo should have `awesome-list` & `awesome` as GitHub topics.\n- [x] Not a duplicate. Please search for existing submissions.\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs.\n- [x] Includes a project logo/illustration whenever possible.\n- [x] Entries have a description, unless the title is descriptive enough by itself.\n- [x] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\n- [x] Has a Table of Contents section named `Contents`, without `Contributing` or `Footnotes`.\n- [x] Has an appropriate license (CC0).\n- [x] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\n- [x] All non-important but necessary content is grouped in a `Footnotes` section at the bottom of the readme.\n- [x] Has consistent formatting and proper spelling/grammar.\n- [x] Does not use hard-wrapping.\n- [x] Does not include a CI (e.g. GitHub Actions) badge.\n- [x] Does not include an `Inspired by awesome-foo` kinda link at the top of the readme.\n\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4345",
+    "createdAt": "2026-07-21T14:02:44Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "VictorOsondu"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGIxYjczNWUzNzlhNDJmYzdmMzI5NDYzYWQ2NDRjMzUxZWU4NTU4ZDU",
+            "message": "Add AI Search Readiness",
+            "committedDate": "2026-07-21T11:33:15Z",
+            "author": {
+              "name": "\u201cVictor",
+              "user": {
+                "login": "Neodrex"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7y2YCn",
+    "number": 4340,
+    "title": "Add daily.dev to Awesome lists",
+    "body": "This PR adds daily.dev, a developer news and learning platform, to the awesome list.\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4340",
+    "createdAt": "2026-07-17T06:47:24Z",
+    "closedAt": "2026-07-17T12:41:23Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "blandib"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDZlYWVhNzhiMjUzZTM5ODUxMGM5ZGMwYWM3ODQwODQyM2NiMmQyZTM",
+            "message": "Add daily.dev to Awesome lists",
+            "committedDate": "2026-07-17T06:40:56Z",
+            "author": {
+              "name": "blandib",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7ynV2O",
+    "number": 4339,
+    "title": "Add Loop Engineering",
+    "body": "**https://github.com/ChaoYue0307/awesome-loop-engineering**\n\nLoop Engineering is the practice of designing recurring AI-agent systems that discover work, delegate to agents, verify results, persist state, decide next actions, and run again. This project maps the emerging AI/coding-agent layer above prompt, context, and harness engineering through 509 source-audited resources, operational patterns, validated contracts, runnable templates, and a structured dataset.\n\n### By submitting this pull request I confirm I've read and complied with the below requirements\n\n## Requirements for this pull request\n\n- [x] This is not a fully AI-generated pull request. The repository is owner-directed and source-audited; automation is used for validation, export, and maintenance rather than a one-shot generated list.\n- [x] This is ready for review and is not a Draft or WIP submission.\n- [x] I read the current contribution guidelines, list-creation instructions, and pull request template multiple times.\n- [x] I reviewed four open pull requests substantively:\n  - https://github.com/sindresorhus/awesome/pull/4336#pullrequestreview-4715797375\n  - https://github.com/sindresorhus/awesome/pull/4335#pullrequestreview-4715798802\n  - https://github.com/sindresorhus/awesome/pull/4325#pullrequestreview-4715800378\n  - https://github.com/sindresorhus/awesome/pull/4291#pullrequestreview-4715801596\n- [x] The title is `Add Loop Engineering`.\n- [x] The proposed entry describes the theme rather than the list, starts uppercase, and ends with a period.\n- [x] The entry is at the bottom of the Computer Science category.\n- [x] The title is title-cased and the URL ends in `#readme`.\n- [x] The submission is not blockchain-related.\n\n## Requirements for the Awesome list\n\n- [x] The first real commit was published on 2026-06-10, more than 30 days ago.\n- [x] The list is human-directed and individually source-audited, not a generated link dump.\n- [x] `awesome-lint` passes locally and against the public GitHub URL; the exact upstream CI script also passes.\n- [x] The default branch is `main`.\n- [x] The README includes a succinct description and a scoped definition at the top.\n- [x] The repository reflects sustained curation work: 509 annotated resources, source-status checks, contribution/novelty/impact/evidence metadata, 15 patterns, 15 validated contracts, and 6 runnable templates.\n- [x] The repository name is the lowercase slug `awesome-loop-engineering`.\n- [x] The heading is title-cased: `Awesome Loop Engineering`.\n- [x] The canonical list is a maintained Markdown file in a public GitHub repository.\n- [x] The repository has both `awesome-list` and `awesome` topics.\n- [x] Open issues, closed issues, open pull requests, and closed pull requests were searched; no duplicate Loop Engineering submission exists.\n- [x] The resource list is selective, scoped to recurring AI-agent systems, and excludes unrelated meanings of loop.\n- [x] Source status and canonical links are audited; deprecated or unsuitable material is excluded or explicitly contextualized outside the main curation.\n- [x] The README includes a high-resolution project illustration.\n- [x] Entries include specific, builder-oriented descriptions.\n- [x] The Awesome badge links back to this repository.\n- [x] The first main section is `Contents`, with one level of nested items at most and no `Contributing` or `Footnotes` entry.\n- [x] The root `LICENSE` contains CC0-1.0 text.\n- [x] The root `CONTRIBUTING.md` defines scope, quality, and formatting requirements.\n- [x] Necessary ancillary material is kept out of the main resource flow.\n- [x] Formatting and spelling are checked by markdownlint, `awesome-lint`, and repository-specific quality gates.\n- [x] The canonical list does not use hard-wrapped prose.\n- [x] The README does not include a CI badge.\n- [x] The README does not use an `Inspired by` link at the top.\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4339",
+    "createdAt": "2026-07-16T16:40:08Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "ChaoYue0307"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGJhNGQwNDlmNGY2MTdjNzc4MmE5OTgyZjBhODk4MWQ1ZmRiNWJiNzM",
+            "message": "Add Loop Engineering",
+            "committedDate": "2026-07-16T16:38:14Z",
+            "author": {
+              "name": "ChaoYue0307",
+              "user": {
+                "login": "ChaoYue0307"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABGRaVmA",
+          "state": "COMMENTED",
+          "body": "\n### \ud83d\udca1 Codex Review\n\nHere are some automated review suggestions for this pull request.\n\n**Reviewed commit:** `ba4d049f4f`\n    \n\n<details> <summary>\u2139\ufe0f About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\".\n\nIf Codex has suggestions, it will comment; otherwise it will react with \ud83d\udc4d.\n\n\n\n\nCodex can also answer questions or update the PR. Try commenting \"@codex address that feedback\".\n            \n</details>",
+          "createdAt": "2026-07-16T16:46:10Z",
+          "author": {
+            "login": "chatgpt-codex-connector"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOAUuv-c7WatP5",
+                "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Put the target list's Contents section first**\n\nFor this added list, I checked the linked README and it currently introduces a `### Quick Orientation` heading before `## Contents`; `pull_request_template.md:80-82` requires an Awesome list to have a `Contents` section and for it to be the first section. Until the target README moves or removes that heading, this new entry does not satisfy the repository's own submission requirements.\n\nUseful? React with \ud83d\udc4d\u00a0/ \ud83d\udc4e.",
+                "path": "readme.md",
+                "position": 4,
+                "createdAt": "2026-07-16T16:46:10Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABGeRh9g",
+          "state": "COMMENTED",
+          "body": "Leave Review ",
+          "createdAt": "2026-07-18T21:57:30Z",
+          "author": {
+            "login": "Prana111025"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7yJlOv",
+    "number": 4336,
+    "title": "Add LLM Attacks",
+    "body": "<!-- Congrats on creating an Awesome list! \ud83c\udf89 -->\r\n\r\n<!-- Please fill in the below placeholders -->\r\n\r\n**https://github.com/martinholovsky/awesome-llm-attacks**\r\n\r\n**Awesome LLM Attacks is a framework-mapped catalog of adversarial techniques against large language models and generative-AI systems: prompt injection, jailbreaks, encoding/obfuscation, multimodal, training-phase poisoning, privacy extraction, agentic/MCP, availability, trust/reliability, and reasoning-model attacks. Each entry has a stable ID, a description, mitigations, and primary-source references, and is cross-referenced to OWASP LLM Top 10, OWASP Agentic (ASI), OWASP MCP Top 10, MITRE ATLAS, and Google SAIF. It differs from the existing Awesome Prompt Injection entry, which covers a single attack class \u2014 this list spans the full LLM/GenAI attack surface as a red-team and threat-modeling reference.**\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n**Please read it multiple times. I spent a lot of time on these guidelines and most people miss a lot.**\r\n\r\n## Requirements for your pull request\r\n\r\n- [x] Fully AI-generated pull requests are not accepted.\r\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it. **Instead use [#2242](https://github.com/sindresorhus/awesome/issues/2242) for incubation visibility**.\r\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [x] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).**\r\n\tReviewed: #4286, #4203, #4095, #4150\r\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\r\n- [x] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\r\n\t- \u2705 `Add Swift`\r\n\t- \u2705 `Add Software Architecture`\r\n\t- \u274c `Update readme.md`\r\n\t- \u274c `Add Awesome Swift`\r\n\t- \u274c `Add swift`\r\n\t- \u274c `add Swift`\r\n\t- \u274c `Adding Swift`\r\n\t- \u274c `Added Swift`\r\n- [x] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot. It should be an objective description and not a tagline or marketing blurb. It should not contain the name of the list.\r\n\t- \u2705 `- [iOS](\u2026) - Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `- [Framer](\u2026) - Prototyping interactive UI designs.`\r\n\t- \u274c `- [iOS](\u2026) - Resources and tools for iOS development.`\r\n\t- \u274c `- [Framer](\u2026)`\r\n\t- \u274c `- [Framer](\u2026) - prototyping interactive UI designs`\r\n- [x] Your entry should be added at the bottom of the appropriate category.\r\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n\t- Example: `- [Software Architecture](https://github.com/simskij/awesome-software-architecture#readme) - The discipline of designing and building software.`\r\n- [x] No blockchain-related lists.\r\n- [x] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [x] **Has been around for at least 30 days.**<br>That means 30 days from either the first real commit or when it was open-sourced. Whatever is most recent.\r\n- [x] Is not AI-generated.\r\n- [x] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues. If there are false-positives or things that cannot/shouldn't be fixed, please [report it](https://github.com/sindresorhus/awesome-lint/issues/new).\r\n- [x] The default branch should be named [`main`, not `master`](https://www.zdnet.com/article/github-to-replace-master-with-alternative-term-to-avoid-slavery-references/).\r\n- [x] **Includes a succinct description of the project/theme at the top of the readme.** [(Example)](https://github.com/willempienaar/awesome-quantified-self)\r\n\t- \u2705 `Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `Prototyping interactive UI designs.`\r\n\t- \u274c `Resources and tools for iOS development.`\r\n\t- \u274c `Awesome Framer packages and tools.`\r\n- [x] It's the result of hard work and the best I could possibly produce.\r\n\t**If you have not put in considerable effort into your list, your pull request will be immediately closed.**\r\n- [x] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n\t- \u2705 `awesome-swift`\r\n\t- \u2705 `awesome-web-typography`\r\n\t- \u274c `awesome-Swift`\r\n\t- \u274c `AwesomeWebTypography`\r\n- [x] The heading title of your list should be in [title case](https://capitalizemytitle.com/) format: `# Awesome Name of List`.\r\n\t- \u2705 `# Awesome Swift`\r\n\t- \u2705 `# Awesome Web Typography`\r\n\t- \u274c `# awesome-swift`\r\n\t- \u274c `# AwesomeSwift`\r\n- [x] Non-generated Markdown file in a GitHub repo.\r\n- [x] The repo should have `awesome-list` & `awesome` as [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics). I encourage you to add more relevant topics.\r\n- [x] Not a duplicate. Please search for existing submissions.\r\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. If you really need to include such items, they should be in a separate Markdown file.\r\n- [x] Includes a project logo/illustration whenever possible.\r\n\t- Either centered, fullwidth, or placed at the top-right of the readme. [(Example)](https://github.com/sindresorhus/awesome-electron)\r\n\t- The image should link to the project website or any relevant website.\r\n\t- **The image should be high-DPI.** Set it to a maximum of half the width of the original image.\r\n\t- Don't include both a title saying `Awesome X` and a logo with `Awesome X`. You can put the header image in a `#` (Markdown header) or `<h1>`.\r\n- [x] Entries have a description, unless the title is descriptive enough by itself. It rarely is though.\r\n- [x] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\r\n\t- Should be placed on the right side of the readme heading.\r\n\t\t- Can be placed centered if the list has a centered graphics header.\r\n\t- Should link back to this list.\r\n- [x] Has a Table of Contents section.\r\n\t- Should be named `Contents`, not `Table of Contents`.\r\n\t- Should be the first section in the list.\r\n\t- Should only have one level of [nested lists](https://commonmark.org/help/tutorial/10-nestedLists.html), preferably none.\r\n\t- Must not feature `Contributing` or `Footnotes` sections.\r\n- [x] Has an appropriate license.\r\n\t- **We strongly recommend the [CC0 license](https://creativecommons.org/publicdomain/zero/1.0/), but any [Creative Commons license](https://creativecommons.org/choose/) will work.**\r\n\t\t- Tip: You can quickly add it to your repo by going to this URL: `https://github.com/<user>/<repo>/community/license/new?branch=main&template=cc0-1.0` (replace `<user>` and `<repo>` accordingly).\r\n\t- A code license like MIT, BSD, Apache, GPL, etc, is not acceptable. Neither are WTFPL and [Unlicense](https://unlicense.org).\r\n\t- Place a file named `license` or `LICENSE` in the repo root with the license text.\r\n\t- **Do not** add the license name, text, or a `Licence` section to the readme. GitHub already shows the license name and link to the full text at the top of the repo.\r\n\t- To verify that you've read all the guidelines, please comment on your pull request with just the word `unicorn`.\r\n- [x] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\r\n\t- The file should be named `contributing.md`. The casing is up to you.\r\n\t- It can optionally be linked from the readme in a dedicated section titled `Contributing`, positioned at the top or bottom of the main content.\r\n\t- The section should not appear in the Table of Contents.\r\n- [x] All non-important but necessary content (like extra copyright notices, hyperlinks to sources, pointers to expansive content, etc) should be grouped in a `Footnotes` section at the bottom of the readme. The section should not be present in the Table of Contents.\r\n- [x] Has consistent formatting and proper spelling/grammar.\r\n\t- The link and description are separated by a dash. <br>Example: `- [AVA](\u2026) - JavaScript test runner.`\r\n\t- The description starts with an uppercase character and ends with a period.\r\n\t- Consistent and correct naming. For example, `Node.js`, not `NodeJS` or `node.js`.\r\n- [x] Does not use [hard-wrapping](https://stackoverflow.com/questions/319925/difference-between-hard-wrap-and-soft-wrap).\r\n- [x] Does not include a CI (e.g. GitHub Actions) badge.<br>You can still use a CI for linting, but the badge has no value in the readme.\r\n- [x] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` kinda link at the top of the readme. The Awesome badge is enough.\r\n\r\n**Go to the top and read it again.**\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4336",
+    "createdAt": "2026-07-15T17:48:41Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "martinholovsky"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDY3MWQ3OTFmYTYzNjA4YjcyM2FhNmViN2Y4ODQxZDE1ZDcxOTdkNDU",
+            "message": "Add LLM Attacks",
+            "committedDate": "2026-07-15T17:46:24Z",
+            "author": {
+              "name": "Martin Holovsky",
+              "user": {
+                "login": "martinholovsky"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDllZjU0YzQwMTcyZWI4MTYyMDgwZWVjMjBiMzhlNDRhMmE4YmMzZmU",
+            "message": "Fix LLM Attacks repo URL and description",
+            "committedDate": "2026-07-15T19:19:55Z",
+            "author": {
+              "name": "Martin Holovsky",
+              "user": {
+                "login": "martinholovsky"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABGRVbfw",
+          "state": "COMMENTED",
+          "body": "I checked the current list repository, not only the one-line directory diff. `awesome-lint` passes, but I found several guideline and curation issues that lint does not cover:\n\n1. `LICENSE` is a short summary with a link to the legal code, not the complete CC-BY-4.0 license text. The upstream checklist requires the license text in the root license file; replacing this with the unmodified official text would also make the license easier for GitHub to detect.\n2. The README intro says `Licensed CC-BY-4.0.` The upstream checklist explicitly asks lists not to put the license name or text in the README, since GitHub already exposes the root license.\n3. The opening sentence begins `A curated, framework-mapped catalog...`, which describes the list rather than the topic. A theme-first version would be closer to the requirement, for example: `Adversarial techniques against large language models and generative-AI systems, mapped to major security frameworks.`\n4. Many technique rows are taxonomy records rather than linked resources, and some reference cells contain unlinked labels such as `OWASP LLM01` or `OWASP LLM01; Embrace The Red - ASCII smuggling`. For an Awesome list, each curated item should lead to a stable canonical source. I would link every framework/paper reference directly and remove or source rows that currently have no clickable primary reference.\n\nThe last point is the main fit question: the current artifact is a useful custom attack taxonomy, but it needs a clearer source-curation layer to function as an Awesome list.\n",
+          "createdAt": "2026-07-16T16:34:44Z",
+          "author": {
+            "login": "ChaoYue0307"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7x8eB9",
+    "number": 4335,
+    "title": "Add AI Agent Governance",
+    "body": "https://github.com/permission-protocol/awesome-ai-agent-governance#readme\n\nGovernance and authorization for autonomous AI agents is an emerging category that spans policy engines, human-in-the-loop approval layers, identity and attestation, audit trails, and sandboxing. No existing entry on the awesome list covers this specific intersection \u2014 the closest are individual security entries (application security, prompt injection) but none address the governance primitives that control what agents are *allowed to do* and provide an auditable record proving it. This list curates the standards (OWASP Agentic Top 10, NIST AI RMF), tools (OPA, SPIFFE, Sigstore, HumanLayer), protocols (A2A, MCP), and research across that stack.\n\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\n\n## Requirements for your pull request\n\n- [ ] Fully AI-generated pull requests are not accepted.\n- [ ] Don't open a Draft / WIP pull request while you work on the guidelines.\n- [ ] **Don't waste my time.**\n- [x] **I have reviewed at least 4 other open pull requests:**\n  - https://github.com/sindresorhus/awesome/pull/4262#issuecomment-4978823939\n  - https://github.com/sindresorhus/awesome/pull/4291#issuecomment-4978825730\n  - https://github.com/sindresorhus/awesome/pull/4286#issuecomment-4978828170\n  - https://github.com/sindresorhus/awesome/pull/4265#issuecomment-4978830031\n- [x] You have read and understood the instructions for creating a list.\n- [x] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\n- [x] Your entry includes a short description that does not describe the list itself. First character uppercase, ends in a period, no name of the list.\n- [x] Entry added at the bottom of the Security category.\n- [x] Title is title-cased and URL ends in `#readme`.\n- [x] No blockchain-related lists.\n- [x] The suggested Awesome list complies with the below requirements.\n\n## Requirements for your Awesome list\n\n- [x] **Has been around for at least 30 days.** (First commit: 2026-06-15; today: 2026-07-15 \u2014 exactly 30 days.)\n- [x] Is not AI-generated.\n- [x] Run `awesome-lint` \u2014 passes with no errors.\n- [x] Default branch is `main`.\n- [x] Includes a succinct description at the top of the readme.\n- [x] It's the result of hard work and the best I could possibly produce.\n- [x] Repo name: `awesome-ai-agent-governance` (lowercase slug).\n- [x] Heading: `# Awesome AI Agent Governance` (title case).\n- [x] Non-generated Markdown file in a GitHub repo.\n- [x] Repo has `awesome-list` and `awesome` as GitHub topics.\n- [x] Not a duplicate.\n- [x] Only has awesome items.\n- [x] No unmaintained, archived, or deprecated items.\n- [x] No single-project logo applicable \u2014 cross-vendor standards space.\n- [x] Entries have descriptions.\n- [x] Includes the Awesome badge.\n- [x] Contents section named `Contents`.\n- [x] CC0 license in LICENSE file.\n- [x] Contribution guidelines in CONTRIBUTING.md.\n- [x] Consistent formatting and proper spelling/grammar.\n- [x] No hard-wrapping.\n- [x] No CI badge.\n- [x] No \"Inspired by\" link.\n\nunicorn",
+    "url": "https://github.com/sindresorhus/awesome/pull/4335",
+    "createdAt": "2026-07-15T09:05:54Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "rodchalski"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGI1MGQ1N2YyOTlkOGFlYzQxM2RlNDUxZmNhNWZkM2ViNGI4MTgyNWY",
+            "message": "Add AI Agent Governance",
+            "committedDate": "2026-07-15T09:03:58Z",
+            "author": {
+              "name": "Charles (Cron Worker)",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABGRVhEg",
+          "state": "COMMENTED",
+          "body": "I reviewed the current list and its repository metadata. `awesome-lint` passes, but I found four substantive issues:\n\n1. The root `LICENSE` is only a 28-line excerpt plus a link to the CC0 legal code, and GitHub currently identifies it as `Other`. The checklist asks for the license text in the root file. Replacing it with the complete, unmodified CC0-1.0 text should resolve that.\n2. The first line is `A curated list of frameworks, tools, standards, and research...`, which describes the list rather than the subject. A topic description such as `Authorization, identity, policy enforcement, auditability, and human oversight for autonomous AI agents.` would meet the stated requirement more directly.\n3. `Articles & Guides` contains one item, and it is the maintainer's own Permission Protocol page; the maintainer's project is also the most detailed entry in the approval section. That makes the list read as product-led rather than vendor-neutral. I would either add several independent primary sources or remove/merge the singleton section and shorten the self-entry to the same level as peers.\n4. The EU AI Act entry points to a third-party explainer. For a standards/governance list, the canonical EUR-Lex legal text should be the primary link; the explainer can be a secondary resource.\n\nI would also state an inclusion boundary for generic infrastructure such as OPA, gVisor, and Firecracker. Each should either link to agent-governance-specific implementation guidance or explain the concrete governance primitive it supplies, otherwise the scope can expand to general application security.\n",
+          "createdAt": "2026-07-16T16:34:57Z",
+          "author": {
+            "login": "ChaoYue0307"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABHIIEnA",
+          "state": "COMMENTED",
+          "body": "<!doctype html>\n<html ng-app=\"Instagram\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Instagram - Powered by Satellizer</title>\n  <link rel=\"stylesheet\" href=\"//code.ionicframework.com/ionicons/1.5.2/css/ionicons.min.css\">\n  <!--<link rel=\"stylesheet\" href=\"css/bootstrap.css\">-->\n  <!--<link rel=\"stylesheet\" href=\"css/sweet-alert.css\">-->\n  <link rel=\"stylesheet\" href=\"css/styles.min.css\">\n</head>\n<body>\n\n<div ng-controller=\"NavbarCtrl\" class=\"navbar navbar-default navbar-static-top\">\n  <div class=\"container\">\n    <ul class=\"nav navbar-nav\">\n      <a href=\"/\" class=\"navbar-brand\"><i class=\"ion-images\"></i> Instagram</a>\n      <li><a href=\"#/\">Home</a></li>\n      <li ng-if=\"!isAuthenticated()\"><a href=\"#/login\">Log in</a></li>\n      <li ng-if=\"!isAuthenticated()\"><a href=\"#/signup\">Sign up</a></li>\n      <li ng-if=\"isAuthenticated()\"><a ng-click=\"logout()\" href=\"\">Logout</a></li>\n    </ul>\n    <ul class=\"nav navbar-nav navbar-right\">\n      <li ng-if=\"isAuthenticated() && currentUser.username\">\n        <a href=\"http://instagram.com/{{currentUser.username}}\">\n          <img class=\"media-object img-rounded\" ng-src=\"{{currentUser.picture}}\">\n          @{{currentUser.username}}\n        </a>\n      </li>\n    </ul>\n  </div>\n</div>\n\n<div ng-view></div>\n\n<!--<script src=\"vendor/angular.js\"></script>-->\n<!--<script src=\"vendor/angular-route.js\"></script>-->\n<!--<script src=\"vendor/angular-messages.js\"></script>-->\n<!--<script src=\"vendor/sweet-alert.js\"></script>-->\n<!--<script src=\"vendor/satellizer.js\"></script>-->\n\n<!--<script src=\"app.js\"></script>-->\n<!--<script src=\"services/api.js\"></script>-->\n<!--<script src=\"directives/serverError.js\"></script>-->\n<!--<script src=\"controllers/home.js\"></script>-->\n<!--<script src=\"controllers/navbar.js\"></script>-->\n<!--<script src=\"controllers/login.js\"></script>-->\n<!--<script src=\"controllers/signup.js\"></script>-->\n<!--<script src=\"controllers/detail.js\"></script>-->\n\n<script src=\"app.min.js\"></script>\n</body>\n</html>\nI'd check password\n[Prajapat_palak_18741]",
+          "createdAt": "2026-07-24T12:45:42Z",
+          "author": {
+            "login": "prajapatyogesh710-byte"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7xjyqq",
+    "number": 4333,
+    "title": "Add Marmo UI to the readme",
+    "body": "Added Marmo UI to the list of UI frameworks.\r\n\r\n<!-- Congrats on creating an Awesome list! \ud83c\udf89 -->\r\n\r\n<!-- Please fill in the below placeholders -->\r\n\r\n**[Insert URL to the list here]**\r\n\r\n**[Explain what this list is about and why it should be included here]**\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n**Please read it multiple times. I spent a lot of time on these guidelines and most people miss a lot.**\r\n\r\n## Requirements for your pull request\r\n\r\n- [ ] Fully AI-generated pull requests are not accepted.\r\n- [ ] Don't open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it. **Instead use [#2242](https://github.com/sindresorhus/awesome/issues/2242) for incubation visibility**.\r\n- [ ] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [ ] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).**\r\n\tTry to prioritize unreviewed PRs, but you can also add more comments to reviewed PRs. Go through the below list when reviewing. This requirement is meant to help make the Awesome project self-sustaining. Comment here which PRs you reviewed. You're expected to put a good effort into this and to be thorough. Look at previous PR reviews for inspiration. **Just commenting \u201clooks good\u201d or simply marking the pull request as approved does not count!** You have to actually point out mistakes or improvement suggestions. Comments pointing out lint violation are allowed, but does **not** count as a review.\r\n- [ ] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\r\n- [ ] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\r\n\t- \u2705 `Add Swift`\r\n\t- \u2705 `Add Software Architecture`\r\n\t- \u274c `Update readme.md`\r\n\t- \u274c `Add Awesome Swift`\r\n\t- \u274c `Add swift`\r\n\t- \u274c `add Swift`\r\n\t- \u274c `Adding Swift`\r\n\t- \u274c `Added Swift`\r\n- [ ] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot. It should be an objective description and not a tagline or marketing blurb. It should not contain the name of the list.\r\n\t- \u2705 `- [iOS](\u2026) - Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `- [Framer](\u2026) - Prototyping interactive UI designs.`\r\n\t- \u274c `- [iOS](\u2026) - Resources and tools for iOS development.`\r\n\t- \u274c `- [Framer](\u2026)`\r\n\t- \u274c `- [Framer](\u2026) - prototyping interactive UI designs`\r\n- [ ] Your entry should be added at the bottom of the appropriate category.\r\n- [ ] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n\t- Example: `- [Software Architecture](https://github.com/simskij/awesome-software-architecture#readme) - The discipline of designing and building software.`\r\n- [ ] No blockchain-related lists.\r\n- [ ] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [ ] **Has been around for at least 30 days.**<br>That means 30 days from either the first real commit or when it was open-sourced. Whatever is most recent.\r\n- [ ] Is not AI-generated.\r\n- [ ] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues. If there are false-positives or things that cannot/shouldn't be fixed, please [report it](https://github.com/sindresorhus/awesome-lint/issues/new).\r\n- [ ] The default branch should be named [`main`, not `master`](https://www.zdnet.com/article/github-to-replace-master-with-alternative-term-to-avoid-slavery-references/).\r\n- [ ] **Includes a succinct description of the project/theme at the top of the readme.** [(Example)](https://github.com/willempienaar/awesome-quantified-self)\r\n\t- \u2705 `Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `Prototyping interactive UI designs.`\r\n\t- \u274c `Resources and tools for iOS development.`\r\n\t- \u274c `Awesome Framer packages and tools.`\r\n- [ ] It's the result of hard work and the best I could possibly produce.\r\n\t**If you have not put in considerable effort into your list, your pull request will be immediately closed.**\r\n- [ ] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n\t- \u2705 `awesome-swift`\r\n\t- \u2705 `awesome-web-typography`\r\n\t- \u274c `awesome-Swift`\r\n\t- \u274c `AwesomeWebTypography`\r\n- [ ] The heading title of your list should be in [title case](https://capitalizemytitle.com/) format: `# Awesome Name of List`.\r\n\t- \u2705 `# Awesome Swift`\r\n\t- \u2705 `# Awesome Web Typography`\r\n\t- \u274c `# awesome-swift`\r\n\t- \u274c `# AwesomeSwift`\r\n- [ ] Non-generated Markdown file in a GitHub repo.\r\n- [ ] The repo should have `awesome-list` & `awesome` as [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics). I encourage you to add more relevant topics.\r\n- [ ] Not a duplicate. Please search for existing submissions.\r\n- [ ] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [ ] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. If you really need to include such items, they should be in a separate Markdown file.\r\n- [ ] Includes a project logo/illustration whenever possible.\r\n\t- Either centered, fullwidth, or placed at the top-right of the readme. [(Example)](https://github.com/sindresorhus/awesome-electron)\r\n\t- The image should link to the project website or any relevant website.\r\n\t- **The image should be high-DPI.** Set it to a maximum of half the width of the original image.\r\n\t- Don't include both a title saying `Awesome X` and a logo with `Awesome X`. You can put the header image in a `#` (Markdown header) or `<h1>`.\r\n- [ ] Entries have a description, unless the title is descriptive enough by itself. It rarely is though.\r\n- [ ] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\r\n\t- Should be placed on the right side of the readme heading.\r\n\t\t- Can be placed centered if the list has a centered graphics header.\r\n\t- Should link back to this list.\r\n- [ ] Has a Table of Contents section.\r\n\t- Should be named `Contents`, not `Table of Contents`.\r\n\t- Should be the first section in the list.\r\n\t- Should only have one level of [nested lists](https://commonmark.org/help/tutorial/10-nestedLists.html), preferably none.\r\n\t- Must not feature `Contributing` or `Footnotes` sections.\r\n- [ ] Has an appropriate license.\r\n\t- **We strongly recommend the [CC0 license](https://creativecommons.org/publicdomain/zero/1.0/), but any [Creative Commons license](https://creativecommons.org/choose/) will work.**\r\n\t\t- Tip: You can quickly add it to your repo by going to this URL: `https://github.com/<user>/<repo>/community/license/new?branch=main&template=cc0-1.0` (replace `<user>` and `<repo>` accordingly).\r\n\t- A code license like MIT, BSD, Apache, GPL, etc, is not acceptable. Neither are WTFPL and [Unlicense](https://unlicense.org).\r\n\t- Place a file named `license` or `LICENSE` in the repo root with the license text.\r\n\t- **Do not** add the license name, text, or a `Licence` section to the readme. GitHub already shows the license name and link to the full text at the top of the repo.\r\n\t- To verify that you've read all the guidelines, please comment on your pull request with just the word `unicorn`.\r\n- [ ] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\r\n\t- The file should be named `contributing.md`. The casing is up to you.\r\n\t- It can optionally be linked from the readme in a dedicated section titled `Contributing`, positioned at the top or bottom of the main content.\r\n\t- The section should not appear in the Table of Contents.\r\n- [ ] All non-important but necessary content (like extra copyright notices, hyperlinks to sources, pointers to expansive content, etc) should be grouped in a `Footnotes` section at the bottom of the readme. The section should not be present in the Table of Contents.\r\n- [ ] Has consistent formatting and proper spelling/grammar.\r\n\t- The link and description are separated by a dash. <br>Example: `- [AVA](\u2026) - JavaScript test runner.`\r\n\t- The description starts with an uppercase character and ends with a period.\r\n\t- Consistent and correct naming. For example, `Node.js`, not `NodeJS` or `node.js`.\r\n- [ ] Does not use [hard-wrapping](https://stackoverflow.com/questions/319925/difference-between-hard-wrap-and-soft-wrap).\r\n- [ ] Does not include a CI (e.g. GitHub Actions) badge.<br>You can still use a CI for linting, but the badge has no value in the readme.\r\n- [ ] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` kinda link at the top of the readme. The Awesome badge is enough.\r\n\r\n**Go to the top and read it again.**\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4333",
+    "createdAt": "2026-07-14T13:14:20Z",
+    "closedAt": "2026-07-14T13:41:03Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "mahmoudilyan"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDFhZGNiNWMzZDdkZTMxMjM1ZmMwYzMwNDM1OGYwNDRmNmI4ZDE0Nzc",
+            "message": "Add Marmo UI to the readme\n\nAdded Marmo UI to the list of UI frameworks.",
+            "committedDate": "2026-07-14T13:14:06Z",
+            "author": {
+              "name": "Mahmoud Ilyan",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7wg212",
+    "number": 4327,
+    "title": "feat: add LLM Agents resource to Machine Learning section",
+    "body": "Added kyrolabs/awesome-llm-agents to the Machine Learning section - a curated list for building autonomous agents powered by large language models.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4327",
+    "createdAt": "2026-07-11T11:14:59Z",
+    "closedAt": "2026-07-11T12:01:27Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "deepshekhardas"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDgxZTIzNzZhZGEzMzIwOWI3MjdhNTNkMmU5OTQ5NWJhMjFmNGRkMGE",
+            "message": "feat: add LLM Agents resource to Machine Learning section",
+            "committedDate": "2026-07-11T11:14:08Z",
+            "author": {
+              "name": "deepshekhardas",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7wOCrx",
+    "number": 4325,
+    "title": "Add Free BYOK Models",
+    "body": "<!-- Congrats on creating an Awesome list! \ud83c\udf89 -->\r\n\r\n<!-- Please fill in the below placeholders -->\r\n\r\n**https://github.com/velo4705/awesome-free-byok-models#readme**\r\n\r\nText\u2011generation LLM API models with permanently free, self\u2011replenishing API providers, stress\u2011tested for coding and everyday chat. \r\nThe list fills an important gap where LLM models stop working once drained, since they rely on trial credits or a one-time credit. By only including LLM models whose free tier automatically replenishes, the list ensures every provider stays usable at no cost over time.\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n## Requirements for your pull request\r\n\r\n- [X] Fully AI-generated pull requests are not accepted.\r\n- [X] Don't open a Draft / WIP pull request while you work on the guidelines.\r\n- [X] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [X] **You have to review at least 4 other open pull requests.**\r\n  - https://github.com/sindresorhus/awesome/pull/3322#issuecomment-4709356461 - Missing descriptions in entries, finding a deprecated entry.\r\n  - https://github.com/sindresorhus/awesome/pull/4135#pullrequestreview-4630954678 - Found broken link, suggested short description for Awesome entry.\r\n  - https://github.com/sindresorhus/awesome/pull/4237#pullrequestreview-4537224044 - Suggested \"Contents\" not \"Overview\" for ToC, Found description not according to theme.\r\n  - https://github.com/sindresorhus/awesome/pull/4262#pullrequestreview-4584707489 - Found archived repositories and broken links.\r\n  - https://github.com/sindresorhus/awesome/pull/4265#pullrequestreview-4508353417 - Found Broken Links, suggested Theme of list description.\r\n\r\n- [X] You have read and understood the instructions for creating a list.\r\n- [X] This pull request has a title in the format `Add Name of List`.\r\n- [X] Your entry here should include a short description of the project/theme of the list.\r\n- [X] Your entry should be added at the bottom of the appropriate category.\r\n- [X] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n- [X] No blockchain-related lists.\r\n- [X] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [X] **Has been around for at least 30 days.** First commit on 2026-06-09.\r\n- [X] Is not AI-generated.\r\n- [X] Run `awesome-lint` on your list and fix the reported issues. Lint passed.\r\n- [X] The default branch should be named `main`, not `master`.\r\n- [X] **Includes a succinct description of the project/theme at the top of the readme.**\r\n- [X] It's the result of hard work and the best I could possibly produce.\r\n- [X] The repo name of your list should be in lowercase slug format: `awesome-free-byok-models`.\r\n- [X] The heading title of your list should be in title case: `# Awesome Free BYOK Models`.\r\n- [X] Non-generated Markdown file in a GitHub repo.\r\n- [X] The repo should have `awesome-list` & `awesome` as GitHub topics.\r\n- [X] Not a duplicate. Please search for existing submissions.\r\n- [X] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [X] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs.\r\n- [X] Includes a project logo/illustration whenever possible.\r\n- [X] Entries have a description, unless the title is descriptive enough by itself.\r\n- [X] Includes the Awesome badge.\r\n- [X] Has a Table of Contents section.\r\n- [X] Has an appropriate license.\r\n- [X] Has contribution guidelines.\r\n- [X] All non-important but necessary content should be grouped in a `Footnotes` section at the bottom of the readme.\r\n- [X] Has consistent formatting and proper spelling/grammar.\r\n- [X] Does not use hard-wrapping.\r\n- [X] Does not include a CI badge.\r\n- [X] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` link.\r\n\r\n**Go to the top and read it again.**\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4325",
+    "createdAt": "2026-07-10T14:48:05Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "velo4705"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDU4MWY0NTgxNjljOTA2YTE5MjJlNzlmZWM4OGM5NGM3MjVkNjRmZGM",
+            "message": "Add Free BYOK Models",
+            "committedDate": "2026-07-10T13:25:36Z",
+            "author": {
+              "name": "spaceyyy",
+              "user": {
+                "login": "velo4705"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGVmZDJmZWZmZTgyZTQ1ZTBjZTA2OGMwZmNiYzJlYTRkZWJhZWJkNDE",
+            "message": "Add Free BYOK Models",
+            "committedDate": "2026-07-10T14:42:17Z",
+            "author": {
+              "name": "spaceyyy",
+              "user": {
+                "login": "velo4705"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABGRVnOg",
+          "state": "COMMENTED",
+          "body": "I rechecked the current repository after the ratings/opinion cleanup. `awesome-lint` passes, but the central data claims still need a verifiable maintenance model:\n\n1. The README promises `permanently free` providers, then warns that free tiers `rotate often`, and includes credit-based allowances such as weekly or monthly credits. No provider can guarantee permanent pricing. `Currently available, self-replenishing free tiers` would be a defensible scope if the inclusion rule and removal policy are explicit.\n2. Exact quotas, context sizes, latency figures, model IDs, capability checks, and rankings are presented without links to provider quota/model documentation or a reproducible test artifact. The `stress-tested` claim especially needs a public methodology and dated results. I would add a canonical source and verification date per provider plus the test procedure, or remove figures that cannot be independently checked.\n3. The leaderboard remains subjective despite removing star ratings: phrases such as `Speed Demon`, `Best pick`, `chokes on large systems`, and `no surprises` are opinions. Either define quantitative ranking criteria or use neutral factual descriptions.\n4. The provider names in `The Best API Providers` table are plain text. Making each provider a direct link to its canonical API/free-tier documentation would turn those rows into usable curated entries.\n\nThe concept is useful, but its value depends on volatile facts. Source provenance and a repeatable verification process are more important here than additional provider coverage.\n",
+          "createdAt": "2026-07-16T16:35:11Z",
+          "author": {
+            "login": "ChaoYue0307"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7vlpXz",
+    "number": 4324,
+    "title": "Add AI Exam Prep Tools to Learn section",
+    "body": "## Adding to: Learn section\n\n### Resource\n[AI Exam Prep Tools](https://github.com/roykim26/ai-exam-prep-tools)\n\n### Description\nA curated collection of AI-powered exam preparation tools, including:\n- Spaced repetition & flashcard tools (Anki, FSRS, etc.)\n- AI exam prep platforms with adaptive learning\n- Open source study tools\n- Learning science foundations and research papers\n\n### Why it belongs here\nThis list helps developers and learners discover AI-powered study tools that use proven learning science principles (spaced repetition, active recall, metacognition). It complements existing resources in the Learn section by focusing specifically on exam preparation tools.\n\n### Checklist\n- [x] List is not a duplicate\n- [x] List has been around for at least 30 days\n- [x] List is related to the topic\n- [x] Description is concise and clear",
+    "url": "https://github.com/sindresorhus/awesome/pull/4324",
+    "createdAt": "2026-07-09T05:45:24Z",
+    "closedAt": "2026-07-09T09:07:19Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "roykim26"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDNlNjQyZjAzZTZmYjFmNGU3MGVkZmEwZGRkMjI2OGVhODhmMDI1MDU",
+            "message": "Add awesome-learn resource",
+            "committedDate": "2026-07-09T05:45:22Z",
+            "author": {
+              "name": "roykim26",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7vGgTl",
+    "number": 4322,
+    "title": "Add gugugaga",
+    "body": "Adding my project gugugaga to the awesome list.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4322",
+    "createdAt": "2026-07-08T03:19:50Z",
+    "closedAt": "2026-07-08T08:33:31Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "arccat-114"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDU0YTZjOTE3MGRkM2ZlMjI1NmE1MzU1M2IxNjFhODk0Yzc1MDAwZjQ",
+            "message": "Add gugugaga to list",
+            "committedDate": "2026-07-08T03:19:26Z",
+            "author": {
+              "name": "arccat-114",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7u_vpf",
+    "number": 4321,
+    "title": "Add Heym AI workflow automation platform to Platforms section",
+    "body": "This pull request adds Heym to the Platforms section of the awesome list.\n\nHeym is an open-source AI workflow automation platform that provides a visual editor for building complex automation workflows. It offers LLM nodes for integrating large language models, agent capabilities for autonomous task execution, and MCP integration for connecting with various tools and services.\n\nThe platform is similar to n8n but focuses specifically on AI-powered workflows, making it a valuable addition for developers and organizations looking to automate tasks with artificial intelligence. Being open-source, it allows for community contributions and customization, which aligns well with the spirit of the awesome list.\n\nHeym fills an important gap in the current Platforms section by representing the growing category of AI workflow automation tools that are becoming increasingly relevant in modern software development and business process automation.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4321",
+    "createdAt": "2026-07-07T20:21:38Z",
+    "closedAt": "2026-07-07T21:36:48Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 2,
+    "changedFiles": 1,
+    "author": {
+      "login": "heym-coder"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGFlZDUxNWZhMGVlODgxNDk0YWM3NTVhZDAzNjRjZDZhYmQwMWM5Y2I",
+            "message": "Add Heym AI workflow automation platform to the Platforms section",
+            "committedDate": "2026-07-07T20:21:31Z",
+            "author": {
+              "name": "Heym Codex",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7uzo2x",
+    "number": 4320,
+    "title": "Add Specmatic",
+    "body": "Adding Specmatic to the Testing section. Submitting on behalf of user request.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4320",
+    "createdAt": "2026-07-07T11:53:45Z",
+    "closedAt": "2026-07-07T11:57:30Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "SamirXR"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGY0Mjk0YmI0ZjU1ZmQ0NzAzZWRiMDQxNjY5ZWJiYTQzMWJjMzA5MWU",
+            "message": "Add Specmatic",
+            "committedDate": "2026-07-07T11:51:13Z",
+            "author": {
+              "name": "xr7777",
+              "user": {
+                "login": "xr7777"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7uISEe",
+    "number": 4317,
+    "title": "Add Japanese",
+    "body": "https://github.com/yudataguy/awesome-japanese\r\n\r\nA curated list of resources for learning the Japanese language \u2014 beginner guides, textbooks, courses, hiragana/katakana and kanji tools, grammar guides, reading and listening practice, dictionaries, and software, covering beginner through advanced learners. It has been open source and maintained since 2017 and fits the Learn category alongside the other learning-resource lists.\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n## Requirements for your pull request\r\n\r\n- [x] Fully AI-generated pull requests are not accepted.\r\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines.\r\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [x] **You have to review at least 4 other open pull requests.** Reviewed:\r\n  - #4271 (Add Arabic Tools)\r\n  - #4291 (Add AgentOS)\r\n  - #4275 (Add Singapore CS1010)\r\n  - #4316 (Add NGINX)\r\n- [x] You have read and understood the instructions for creating a list.\r\n- [x] This pull request has a title in the format `Add Name of List`.\r\n- [x] Your entry here should include a short description of the project/theme of the list.\r\n- [x] Your entry should be added at the bottom of the appropriate category.\r\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n- [x] No blockchain-related lists.\r\n- [x] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [x] **Has been around for at least 30 days.**\r\n- [x] Is not AI-generated.\r\n- [x] Run `awesome-lint` on your list and fix the reported issues.\r\n- [x] The default branch should be named `main`, not `master`.\r\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\r\n- [x] It's the result of hard work and the best I could possibly produce.\r\n- [x] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n- [x] The heading title of your list should be in title case format: `# Awesome Name of List`.\r\n- [x] Non-generated Markdown file in a GitHub repo.\r\n- [x] The repo should have `awesome-list` & `awesome` as GitHub topics.\r\n- [x] Not a duplicate. Please search for existing submissions.\r\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs.\r\n- [x] Includes a project logo/illustration whenever possible.\r\n- [x] Entries have a description, unless the title is descriptive enough by itself.\r\n- [x] Includes the Awesome badge.\r\n- [x] Has a Table of Contents section.\r\n- [x] Has an appropriate license.\r\n- [x] Has contribution guidelines.\r\n- [x] All non-important but necessary content is grouped in a `Footnotes` section at the bottom of the readme.\r\n- [x] Has consistent formatting and proper spelling/grammar.\r\n- [x] Does not use hard-wrapping.\r\n- [x] Does not include a CI badge.\r\n- [x] Does not include an `Inspired by awesome-foo` kinda link at the top of the readme.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4317",
+    "createdAt": "2026-07-05T23:33:34Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "yudataguy"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGMyYzdhZWZlNWEzOGE3ZDU0Y2NmMjE3ODQyMTI0NTQ3YTAxMjQxYjM",
+            "message": "Add Japanese",
+            "committedDate": "2026-07-05T23:16:43Z",
+            "author": {
+              "name": "Sam S. Yu",
+              "user": {
+                "login": "yudataguy"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFWt3nw",
+          "state": "COMMENTED",
+          "body": "Nice addition! The repository is well-organized, includes a table of contents named `Contents`, and conforms to the formatting guidelines. A small suggestion: under the `Textbook` section, the list includes raw Amazon links labeled with price indicators (like `Amazon :moneybag:`), which feel more like search results rather than curated resource descriptions. It might be cleaner to integrate these into a single descriptive entry for each textbook rather than having individual Amazon shopping links in the main list.",
+          "createdAt": "2026-07-08T12:59:57Z",
+          "author": {
+            "login": "cYoren"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFgkVGQ",
+          "state": "COMMENTED",
+          "body": "Looks good overall.\n\nOnly rule violation I can spot is that Readme description says \"a curated list of...\" instead of\n> Includes a succinct description of the project/theme at the top of the readme.\n\nYou could fix it to conform the rules.\n\nBut I would advise maintainer to bend the rules, as description makes it clear that the list is about the Japanese language & starting with \"The Japanese langauge is spoken on the island of Japan\" or similar intros would only cause confusion. ",
+          "createdAt": "2026-07-09T15:57:17Z",
+          "author": {
+            "login": "Mo-way"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7uF2L2",
+    "number": 4316,
+    "title": "Add NGINX Ecosystem",
+    "body": "**https://github.com/GetPageSpeed/awesome-nginx#readme**\n\n[NGINX](https://nginx.org/) is the web server, reverse proxy, and load balancer behind a large share of the web. This list covers its production ecosystem: third-party modules, distributions and forks (Angie, freenginx, OpenResty, Tengine), security/WAF tooling, packaging, and learning resources \u2014 about 200 entries, every one verified in production use.\n\nNote on the existing [nginx](https://github.com/fcambus/nginx-resources#readme) entry in this category: that list is a general collection of articles and resources. This one is complementary, focused on the module and packaging ecosystem: which modules exist, which are maintained, and how to deploy them. Renamed the entry to **NGINX Ecosystem** following a reviewer suggestion to make that distinction unambiguous at a glance.\n\nThe list is over 30 days old (first commit 2026-06-02), passes awesome-lint in CI on every push, is CC0-licensed, and has contribution guidelines.\n\nReviewed PRs (4) \u2014 see follow-up comment.\n\n### By submitting this pull request I confirm I&#39;ve read and complied with the below requirements \ud83d\udd96\n\n## Requirements for your pull request\n\n- [ ] Fully AI-generated pull requests are not accepted.\n- [x] Don&#39;t open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it.\n- [x] **Don&#39;t waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\n- [x] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).** (see follow-up comment for links)\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\n- [x] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\n- [x] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot. It should be an objective description and not a tagline or marketing blurb. It should not contain the name of the list.\n- [x] Your entry should be added at the bottom of the appropriate category.\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\n- [x] No blockchain-related lists.\n\n## Requirements for your Awesome list\n\n- [x] **Has been around for at least 30 days.** First commit: 2026-06-02.\n- [x] Is not AI-generated.\n- [x] Run `awesome-lint` on your list and fix the reported issues. Passing in CI on every push.\n- [x] The default branch should be named `main`.\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\n- [x] It&#39;s the result of hard work and the best I could possibly produce. 200+ entries, every one verified in production use, curated over years of NGINX packaging work.\n- [x] The repo name of your list should be in lowercase slug format: `awesome-nginx`.\n- [x] The heading title of your list should be in title case format: `# Awesome NGINX`.\n- [x] Non-generated Markdown file in a GitHub repo.\n- [x] The repo should have `awesome-list` &amp; `awesome` as GitHub topics.\n- [x] Not a duplicate. The existing `nginx-resources` list is a different scope (articles/resources); this one \u2014 titled **NGINX Ecosystem** \u2014 covers the module/packaging ecosystem.\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. CI link auditing ensures this on every push.\n- [x] Includes a project logo/illustration.\n- [x] Entries have a description.\n- [x] Includes the Awesome badge.\n- [x] Has a Table of Contents section named `Contents`.\n- [x] Has an appropriate license. CC0.\n- [x] Has contribution guidelines (`contributing.md`).\n- [x] Has consistent formatting and proper spelling/grammar.\n- [x] Does not use hard-wrapping.\n- [x] Does not include a CI badge.\n- [x] Does not include an &#34;Inspired by awesome-foo&#34; link.\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4316",
+    "createdAt": "2026-07-05T18:53:16Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dvershinin"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGE1MGQ4ODlhYjEzMTlmNDZjNjNhNzk2MGVhNzdmMWY2MTA3ZmNkYjA",
+            "message": "Add NGINX Ecosystem",
+            "committedDate": "2026-07-10T16:06:43Z",
+            "author": {
+              "name": "Danila Vershinin",
+              "user": {
+                "login": "dvershinin"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFK9Urw",
+          "state": "COMMENTED",
+          "body": "Thanks @dvershinin ",
+          "createdAt": "2026-07-07T05:45:34Z",
+          "author": {
+            "login": "anupddas"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFWt6YA",
+          "state": "COMMENTED",
+          "body": "Great list of production-grade modules and tools! The layout is extremely clean and compliant. One suggestion: the list uses emojis like `\ud83d\udce6` and `\u2b50` to highlight packages and author-owned repositories. While informative, awesome lists generally prefer to minimize self-promotion symbols to maintain an objective tone. It could be worth clarifying or toning down these markers in the intro, but the content quality itself is excellent.",
+          "createdAt": "2026-07-08T13:00:01Z",
+          "author": {
+            "login": "cYoren"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFgotwg",
+          "state": "COMMENTED",
+          "body": "@dvershinin For the checklist lgtm.\n\nFor the name, I suggest using a different name than existing list to avoid confusion, e.g. nginx modules.",
+          "createdAt": "2026-07-09T16:06:49Z",
+          "author": {
+            "login": "Mo-way"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7t3lTw",
+    "number": 4311,
+    "title": "Add awesome-pentest to Security",
+    "body": "Adds `enaqx/awesome-pentest` to the Security section.\n\nIt's a popular curated list of penetration testing resources, tools and other shiny things. Currently maintained with 26K+ stars and recent activity.\n\n- Alphabetically placed at end of the Security section\n- Description formatted consistently with siblings\n- Single line addition with link + brief description ending in period",
+    "url": "https://github.com/sindresorhus/awesome/pull/4311",
+    "createdAt": "2026-07-04T14:00:27Z",
+    "closedAt": "2026-07-04T14:05:28Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "afuckingco"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGM1OGVmZmMyMmJlYmZhZWYyY2ZkM2RmYzI0NDRkN2IyMTYyMThlN2M",
+            "message": "Add awesome-pentest to Security",
+            "committedDate": "2026-07-04T13:58:30Z",
+            "author": {
+              "name": "Afiq Andico (Pahchin / Ruby)",
+              "user": {
+                "login": "afuckingco"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7t0E66",
+    "number": 4309,
+    "title": "Replace Chess list",
+    "body": "**https://github.com/atamano/awesome-chess#readme**\n\n**What this is about:**\n\nChess: the strategy board game played on a 64-square chequered board between two players.\n\nThis PR replaces the current Chess entry rather than adding a new one. The entry currently points to [hkirat/awesome-chess](https://github.com/hkirat/awesome-chess), which has been unmaintained since November 2020 (last commit over 5 years ago), fails `awesome-lint` with 80 errors, has no `awesome`/`awesome-list` topics, and is a short list with many stale links.\n\nThe proposed list is actively maintained, passes `awesome-lint` with zero errors, is CC0-licensed, and covers the whole chess ecosystem in 40+ categories: online play, engines, GUIs, programming libraries, APIs and datasets, openings and endgames, training, media, history, and organized play. The entry also gains the description the current one lacks.\n\n**Reviewed PRs (4):**\n\n- #4304 (Living in Korea): https://github.com/sindresorhus/awesome/pull/4304#issuecomment-4881083391\n- #4265 (Testing Tools): https://github.com/sindresorhus/awesome/pull/4265#issuecomment-4881083554\n- #4216 (JavaScript Grids): https://github.com/sindresorhus/awesome/pull/4216#issuecomment-4881101532\n- #4203 (Terraform Compliance): https://github.com/sindresorhus/awesome/pull/4203#issuecomment-4881101685\n\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\n\n## Requirements for your pull request\n\n- [x] Fully AI-generated pull requests are not accepted.\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it.\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\n- [x] **You have to review at least 4 other open pull requests.** (Links above.)\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\n- [x] This pull request has a title in the format `Add Name of List`. (Titled `Replace Chess list` since it replaces the existing unmaintained entry.)\n- [x] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot.\n- [x] Your entry should be added at the bottom of the appropriate category. (Kept in place in Gaming, since this is a replacement.)\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\n- [x] No blockchain-related lists.\n- [x] The suggested Awesome list complies with the below requirements.\n\n## Requirements for your Awesome list\n\n- [x] **Has been around for at least 30 days.** (First commit 2026-04-21, 74 days ago.)\n- [x] Is not AI-generated.\n- [x] Run `awesome-lint` on your list and fix the reported issues. (Passes with zero errors.)\n- [x] The default branch should be named `main`, not `master`.\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\n- [x] It's the result of hard work and the best I could possibly produce.\n- [x] The repo name of your list should be in lowercase slug format: `awesome-chess`.\n- [x] The heading title of your list should be in title case format: `# Awesome Chess`.\n- [x] Non-generated Markdown file in a GitHub repo.\n- [x] The repo should have `awesome-list` & `awesome` as GitHub topics.\n- [x] Not a duplicate. (The existing Chess entry is being replaced, not duplicated; it is unmaintained since 2020 and fails lint.)\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs.\n- [x] Includes a project logo/illustration whenever possible.\n- [x] Entries have a description, unless the title is descriptive enough by itself.\n- [x] Includes the Awesome badge.\n- [x] Has a Table of Contents section named `Contents`, as the first section.\n- [x] Has an appropriate license. (CC0, in a root `license` file, no license section in the readme.)\n- [x] Has contribution guidelines (`contributing.md`).\n- [x] All non-important but necessary content grouped in a `Footnotes` section.\n- [x] Has consistent formatting and proper spelling/grammar.\n- [x] Does not use hard-wrapping.\n- [x] Does not include a CI (e.g. GitHub Actions) badge.\n- [x] Does not include an `Inspired by awesome-foo` kinda link at the top of the readme.\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4309",
+    "createdAt": "2026-07-04T07:16:40Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "atamano"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDZhZDcwYTQyZjM3ZDY3ODRkMDA4Mjg1MjI0NzA5OTkwOTRlMzdmNDU",
+            "message": "Replace Chess list\n\nThe previous list has been unmaintained since November 2020 and fails\nawesome-lint with 80 errors. Point the entry to an actively maintained\nlist that passes awesome-lint, and add the missing description.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>",
+            "committedDate": "2026-07-04T07:15:16Z",
+            "author": {
+              "name": "atamano",
+              "user": {
+                "login": "atamano"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFWt-XQ",
+          "state": "COMMENTED",
+          "body": "This is a much-needed and high-quality replacement for the old Chess list. The categorizations are logical and the descriptions are succinct. One note for long-term maintenance: sections like \"YouTube Channels\" and \"Twitch Streamers\" tend to attract a lot of subjective PRs. It might be helpful to define clear inclusion criteria (e.g., minimum follower count or active posting within the last 6 months) in the contributing guidelines to make moderation easier.",
+          "createdAt": "2026-07-08T13:00:05Z",
+          "author": {
+            "login": "cYoren"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7txN0v",
+    "number": 4308,
+    "title": "Add psychology-laws-awesome: 40 psychology laws & cognitive biases",
+    "body": "Adds psychology-laws-awesome to the Learn section.\n\n## Summary\n\nAdding **psychology-laws-awesome** \u2014 a comprehensive, verified collection of 40 psychology laws and cognitive biases.\n\n## Why This Resource\n\nMost psychology resources are either too academic or too casual. This collection bridges the gap with practical, tested content for real decision-making.\n\n## Features\n\n- 40 psychology laws organized in 7 categories\n- Interactive quiz with 320+ real-world scenarios\n- In-depth guides for each law with examples and frameworks\n- 8,000+ global users\n- MIT Licensed, fully open-source\n- All links verified and working\n\n## Resource Stats\n\n- GitHub: https://github.com/daligao/psychology-laws-awesome\n- Quiz: https://ordinarymantrying.com/tools/mind-traps.html\n- Categories: Perception, Self-Awareness, Social, Decision-Making, Competition, Systems, Measurement\n\nComplements existing psychology resources by focusing on practical patterns that affect real decisions.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4308",
+    "createdAt": "2026-07-04T01:09:17Z",
+    "closedAt": "2026-07-04T08:59:27Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "daligao"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGNiN2Y2YWNhZjg2MzAzNGY4ZmIyNzA2YTdmZTE3NWYxMDIxY2JlYmY",
+            "message": "Add awesome-psychology-laws to Psychology section\n\n- 40 psychology laws organized by category\n- Interactive quiz with 320+ scenarios\n- Real-world applications and frameworks\n- High-quality curated resource for decision-making",
+            "committedDate": "2026-07-04T00:38:50Z",
+            "author": {
+              "name": "sunyu",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGI0OWQ0NzA5Zjg4ZjcyMzIwNGI2MTIwZDkxMDgzYTdiNmE4M2VhOGE",
+            "message": "Add awesome-psychology-laws\n\n- 40 psychology laws and cognitive biases\n- Interactive quiz with 320+ scenarios\n- Real-world applications and decision frameworks\n- MIT licensed, open-source",
+            "committedDate": "2026-07-04T01:08:30Z",
+            "author": {
+              "name": "sunyu",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7tw_ml",
+    "number": 4307,
+    "title": "Add awesome-psychology-laws: 40 psychology laws and cognitive biases",
+    "body": "## Summary\n\nAdd awesome-psychology-laws to the Psychology section.\n\n## Why This Resource\n\n- **40 psychology laws** organized into 4 categories\n- **Interactive quiz** with 320+ real-world scenarios\n- **In-depth guides** for each law with examples and frameworks\n- **8,000+ users tested** this resource\n\n## Repository\n\n- GitHub: https://github.com/daligao/awesome-psychology-laws\n- Quiz: https://ordinarymantrying.com/tools/mind-traps.html\n\nComplements existing psychology resources by focusing on practical patterns that affect real decisions.",
+    "url": "https://github.com/sindresorhus/awesome/pull/4307",
+    "createdAt": "2026-07-04T00:39:24Z",
+    "closedAt": "2026-07-04T01:09:15Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "daligao"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGNiN2Y2YWNhZjg2MzAzNGY4ZmIyNzA2YTdmZTE3NWYxMDIxY2JlYmY",
+            "message": "Add awesome-psychology-laws to Psychology section\n\n- 40 psychology laws organized by category\n- Interactive quiz with 320+ scenarios\n- Real-world applications and frameworks\n- High-quality curated resource for decision-making",
+            "committedDate": "2026-07-04T00:38:50Z",
+            "author": {
+              "name": "sunyu",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKGI0OWQ0NzA5Zjg4ZjcyMzIwNGI2MTIwZDkxMDgzYTdiNmE4M2VhOGE",
+            "message": "Add awesome-psychology-laws\n\n- 40 psychology laws and cognitive biases\n- Interactive quiz with 320+ scenarios\n- Real-world applications and decision frameworks\n- MIT licensed, open-source",
+            "committedDate": "2026-07-04T01:08:30Z",
+            "author": {
+              "name": "sunyu",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7s7L8F",
+    "number": 4304,
+    "title": "Add Living in Korea",
+    "body": "**List URL:** https://github.com/seoulstart/awesome-living-in-korea#readme\r\n\r\n**What it is and why it should be included:**\r\n\r\nA curated list of the resources a foreigner actually needs to live in South Korea: government portals, community hubs, everyday apps, and guides across visas, housing, healthcare, taxes, work, and culture. Korea has roughly 3 million foreign residents, and the information they need is scattered across cold government portals, outdated blog posts, and closed Facebook groups. This list pulls the reliable primary sources into one place, organized in the order people actually hit these problems (arrival, then visas, then housing, and so on). The README also has 21 language editions so non-English speakers can use it.\r\n\r\nDisclosure: I maintain this as part of Seoulstart, a multilingual guide site for foreign residents in Korea. Seoulstart's own guides appear where they add plain-language depth, but they sit alongside official and community sources (about a third of the entries) and are never presented as the only option.\r\n\r\nI reviewed 4 open pull requests with substantive comments (not approvals):\r\n- https://github.com/sindresorhus/awesome/pull/4265 (flagged a Web3/Blockchain section that violates the no-blockchain rule, plus vendor-tagline descriptions)\r\n- https://github.com/sindresorhus/awesome/pull/4262 (entry describes the list rather than the topic; several entries are not SRE agents)\r\n- https://github.com/sindresorhus/awesome/pull/4222 (machine-generated Themes Index section and a duplicated heading anchor)\r\n- https://github.com/sindresorhus/awesome/pull/4216 (list is exhaustive rather than curated, with stale and overlapping vendor SKUs)\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n## Requirements for your pull request\r\n\r\n- [x] Fully AI-generated pull requests are not accepted.\r\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines.\r\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [x] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).** (Reviewed: #4265, #4262, #4222, #4216, listed above.)\r\n- [x] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\r\n- [x] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\r\n- [x] Your entry here should include a short description of the project/theme of the list. It should not describe the list itself.\r\n- [x] Your entry should be added at the bottom of the appropriate category.\r\n- [x] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n- [x] No blockchain-related lists.\r\n- [x] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [x] **Has been around for at least 30 days.**\r\n- [x] Is not AI-generated.\r\n- [x] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues.\r\n- [x] The default branch should be named `main`, not `master`.\r\n- [x] **Includes a succinct description of the project/theme at the top of the readme.**\r\n- [x] It's the result of hard work and the best I could possibly produce.\r\n- [x] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n- [x] The heading title of your list should be in title case format: `# Awesome Name of List`.\r\n- [x] Non-generated Markdown file in a GitHub repo.\r\n- [x] The repo should have `awesome-list` & `awesome` as GitHub topics.\r\n- [x] Not a duplicate. Please search for existing submissions.\r\n- [x] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [x] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs.\r\n- [x] Includes a project logo/illustration whenever possible.\r\n- [x] Entries have a description, unless the title is descriptive enough by itself.\r\n- [x] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\r\n- [x] Has a Table of Contents section.\r\n- [x] Has an appropriate license.\r\n- [x] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\r\n- [x] All non-important but necessary content is grouped in a `Footnotes` section at the bottom of the readme.\r\n- [x] Has consistent formatting and proper spelling/grammar.\r\n- [x] Does not use hard-wrapping.\r\n- [x] Does not include a CI (e.g. GitHub Actions) badge.\r\n- [x] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` kinda link at the top of the readme.\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4304",
+    "createdAt": "2026-07-02T01:40:58Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "hwajongpark"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDA2ZTg0ODJlYzg2NGQ3NjE1YmIxY2M5Yjc2OTE3OGU0ZGVjMmE1YjY",
+            "message": "Add Living in Korea",
+            "committedDate": "2026-07-01T08:32:16Z",
+            "author": {
+              "name": "Howard Park",
+              "user": {
+                "login": "hwajongpark"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOAUuv-c8AAAABFWuD3g",
+          "state": "COMMENTED",
+          "body": "This is a very comprehensive and helpful list, especially with the multilingual translations! The layout complies perfectly with the guidelines. One minor point: the readme includes quite a few links to `seoulstart.com` guides (the host domain). While they are useful, a good practice is to prioritize official government portals or primary community resources where possible to avoid a heavy reliance on a single domain. Otherwise, it looks ready to go.",
+          "createdAt": "2026-07-08T13:00:13Z",
+          "author": {
+            "login": "cYoren"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7sJNMj",
+    "number": 4299,
+    "title": "Remove Yeoman generator suggestion from list",
+    "body": "I'm no longer maintaining this Yeoman generator, and once this recommendation is removed, I will mark the npm package as deprecated. Thanks for everything.\r\n\r\n<!-- Congrats on creating an Awesome list! \ud83c\udf89 -->\r\n\r\n<!-- Please fill in the below placeholders -->\r\n\r\n**[Insert URL to the list here]** Not applicable\r\n\r\n**[Explain what this list is about and why it should be included here]** Not applicable\r\n\r\n### By submitting this pull request I confirm I've read and complied with the below requirements \ud83d\udd96\r\n\r\n**Please read it multiple times. I spent a lot of time on these guidelines and most people miss a lot.**\r\n\r\n## Requirements for your pull request\r\n\r\n- [x] Fully AI-generated pull requests are not accepted.\r\n- [x] Don't open a Draft / WIP pull request while you work on the guidelines. A pull request should be 100% ready and should adhere to all the guidelines when you open it. **Instead use [#2242](https://github.com/sindresorhus/awesome/issues/2242) for incubation visibility**.\r\n- [x] **Don't waste my time.** Do a good job, adhere to all the guidelines, and be responsive.\r\n- [ ] **You have to review at least 4 other [open pull requests](https://github.com/sindresorhus/awesome/pulls?q=is%3Apr+is%3Aopen).**\r\n\tTry to prioritize unreviewed PRs, but you can also add more comments to reviewed PRs. Go through the below list when reviewing. This requirement is meant to help make the Awesome project self-sustaining. Comment here which PRs you reviewed. You're expected to put a good effort into this and to be thorough. Look at previous PR reviews for inspiration. **Just commenting \u201clooks good\u201d or simply marking the pull request as approved does not count!** You have to actually point out mistakes or improvement suggestions. Comments pointing out lint violation are allowed, but does **not** count as a review.\r\n- [ ] You have read and understood the [instructions for creating a list](https://github.com/sindresorhus/awesome/blob/main/create-list.md).\r\n- [ ] This pull request has a title in the format `Add Name of List`. It should not contain the word `Awesome`.\r\n\t- \u2705 `Add Swift`\r\n\t- \u2705 `Add Software Architecture`\r\n\t- \u274c `Update readme.md`\r\n\t- \u274c `Add Awesome Swift`\r\n\t- \u274c `Add swift`\r\n\t- \u274c `add Swift`\r\n\t- \u274c `Adding Swift`\r\n\t- \u274c `Added Swift`\r\n- [ ] Your entry here should include a short description of the project/theme of the list. **It should not describe the list itself.** The first character should be uppercase and the description should end in a dot. It should be an objective description and not a tagline or marketing blurb. It should not contain the name of the list.\r\n\t- \u2705 `- [iOS](\u2026) - Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `- [Framer](\u2026) - Prototyping interactive UI designs.`\r\n\t- \u274c `- [iOS](\u2026) - Resources and tools for iOS development.`\r\n\t- \u274c `- [Framer](\u2026)`\r\n\t- \u274c `- [Framer](\u2026) - prototyping interactive UI designs`\r\n- [ ] Your entry should be added at the bottom of the appropriate category.\r\n- [ ] The title of your entry should be title-cased and the URL to your list should end in `#readme`.\r\n\t- Example: `- [Software Architecture](https://github.com/simskij/awesome-software-architecture#readme) - The discipline of designing and building software.`\r\n- [ ] No blockchain-related lists.\r\n- [ ] The suggested Awesome list complies with the below requirements.\r\n\r\n## Requirements for your Awesome list\r\n\r\n- [ ] **Has been around for at least 30 days.**<br>That means 30 days from either the first real commit or when it was open-sourced. Whatever is most recent.\r\n- [ ] Is not AI-generated.\r\n- [ ] Run [`awesome-lint`](https://github.com/sindresorhus/awesome-lint) on your list and fix the reported issues. If there are false-positives or things that cannot/shouldn't be fixed, please [report it](https://github.com/sindresorhus/awesome-lint/issues/new).\r\n- [ ] The default branch should be named [`main`, not `master`](https://www.zdnet.com/article/github-to-replace-master-with-alternative-term-to-avoid-slavery-references/).\r\n- [ ] **Includes a succinct description of the project/theme at the top of the readme.** [(Example)](https://github.com/willempienaar/awesome-quantified-self)\r\n\t- \u2705 `Mobile operating system for Apple phones and tablets.`\r\n\t- \u2705 `Prototyping interactive UI designs.`\r\n\t- \u274c `Resources and tools for iOS development.`\r\n\t- \u274c `Awesome Framer packages and tools.`\r\n- [ ] It's the result of hard work and the best I could possibly produce.\r\n\t**If you have not put in considerable effort into your list, your pull request will be immediately closed.**\r\n- [ ] The repo name of your list should be in lowercase slug format: `awesome-name-of-list`.\r\n\t- \u2705 `awesome-swift`\r\n\t- \u2705 `awesome-web-typography`\r\n\t- \u274c `awesome-Swift`\r\n\t- \u274c `AwesomeWebTypography`\r\n- [ ] The heading title of your list should be in [title case](https://capitalizemytitle.com/) format: `# Awesome Name of List`.\r\n\t- \u2705 `# Awesome Swift`\r\n\t- \u2705 `# Awesome Web Typography`\r\n\t- \u274c `# awesome-swift`\r\n\t- \u274c `# AwesomeSwift`\r\n- [ ] Non-generated Markdown file in a GitHub repo.\r\n- [ ] The repo should have `awesome-list` & `awesome` as [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics). I encourage you to add more relevant topics.\r\n- [ ] Not a duplicate. Please search for existing submissions.\r\n- [ ] Only has awesome items. Awesome lists are curations of the best, not everything.\r\n- [ ] Does not contain items that are unmaintained, has archived repo, deprecated, or missing docs. If you really need to include such items, they should be in a separate Markdown file.\r\n- [ ] Includes a project logo/illustration whenever possible.\r\n\t- Either centered, fullwidth, or placed at the top-right of the readme. [(Example)](https://github.com/sindresorhus/awesome-electron)\r\n\t- The image should link to the project website or any relevant website.\r\n\t- **The image should be high-DPI.** Set it to a maximum of half the width of the original image.\r\n\t- Don't include both a title saying `Awesome X` and a logo with `Awesome X`. You can put the header image in a `#` (Markdown header) or `<h1>`.\r\n- [ ] Entries have a description, unless the title is descriptive enough by itself. It rarely is though.\r\n- [ ] Includes the [Awesome badge](https://github.com/sindresorhus/awesome/blob/main/awesome.md#awesome-badge).\r\n\t- Should be placed on the right side of the readme heading.\r\n\t\t- Can be placed centered if the list has a centered graphics header.\r\n\t- Should link back to this list.\r\n- [ ] Has a Table of Contents section.\r\n\t- Should be named `Contents`, not `Table of Contents`.\r\n\t- Should be the first section in the list.\r\n\t- Should only have one level of [nested lists](https://commonmark.org/help/tutorial/10-nestedLists.html), preferably none.\r\n\t- Must not feature `Contributing` or `Footnotes` sections.\r\n- [ ] Has an appropriate license.\r\n\t- **We strongly recommend the [CC0 license](https://creativecommons.org/publicdomain/zero/1.0/), but any [Creative Commons license](https://creativecommons.org/choose/) will work.**\r\n\t\t- Tip: You can quickly add it to your repo by going to this URL: `https://github.com/<user>/<repo>/community/license/new?branch=main&template=cc0-1.0` (replace `<user>` and `<repo>` accordingly).\r\n\t- A code license like MIT, BSD, Apache, GPL, etc, is not acceptable. Neither are WTFPL and [Unlicense](https://unlicense.org).\r\n\t- Place a file named `license` or `LICENSE` in the repo root with the license text.\r\n\t- **Do not** add the license name, text, or a `Licence` section to the readme. GitHub already shows the license name and link to the full text at the top of the repo.\r\n\t- To verify that you've read all the guidelines, please comment on your pull request with just the word `unicorn`.\r\n- [ ] Has [contribution guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md#include-contribution-guidelines).\r\n\t- The file should be named `contributing.md`. The casing is up to you.\r\n\t- It can optionally be linked from the readme in a dedicated section titled `Contributing`, positioned at the top or bottom of the main content.\r\n\t- The section should not appear in the Table of Contents.\r\n- [ ] All non-important but necessary content (like extra copyright notices, hyperlinks to sources, pointers to expansive content, etc) should be grouped in a `Footnotes` section at the bottom of the readme. The section should not be present in the Table of Contents.\r\n- [ ] Has consistent formatting and proper spelling/grammar.\r\n\t- The link and description are separated by a dash. <br>Example: `- [AVA](\u2026) - JavaScript test runner.`\r\n\t- The description starts with an uppercase character and ends with a period.\r\n\t- Consistent and correct naming. For example, `Node.js`, not `NodeJS` or `node.js`.\r\n- [ ] Does not use [hard-wrapping](https://stackoverflow.com/questions/319925/difference-between-hard-wrap-and-soft-wrap).\r\n- [ ] Does not include a CI (e.g. GitHub Actions) badge.<br>You can still use a CI for linting, but the badge has no value in the readme.\r\n- [ ] Does not include an `Inspired by awesome-foo` or `Inspired by the Awesome project` kinda link at the top of the readme. The Awesome badge is enough.\r\n\r\n**Go to the top and read it again.**\r\n",
+    "url": "https://github.com/sindresorhus/awesome/pull/4299",
+    "createdAt": "2026-06-30T08:57:24Z",
+    "closedAt": "2026-06-30T18:21:16Z",
+    "merged": true,
+    "mergedAt": "2026-06-30T18:21:16Z",
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "dar5hak"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDI0YTU4ODdmMWI0MDE2YjEyYmM2ODFlZTk5NmY4MmNmNDM2MjQ5YjE",
+            "message": "Remove Yeoman generator suggestion from list\n\nI'm no longer maintaining this Yeoman generator, and once this recommendation is removed, I will mark the npm package as deprecated. Thanks for everything.",
+            "committedDate": "2026-06-30T08:54:42Z",
+            "author": {
+              "name": "Darshak Parikh",
+              "user": {
+                "login": "dar5hak"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7r6eXL",
+    "number": 4298,
+    "title": "Add OpenRuna to Artificial Intelligence section",
+    "body": "Adds [OpenRuna](https://www.openruna.com) \u2014 a graph-based AI resource catalog linking prompts, tools, agents, datasets, workflows, and benchmarks. Free, open catalog with MCP API.\n\nMade with [Cursor](https://cursor.com)",
+    "url": "https://github.com/sindresorhus/awesome/pull/4298",
+    "createdAt": "2026-06-29T18:47:35Z",
+    "closedAt": "2026-06-29T23:05:44Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dcnl1980"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDg5ODFmZGJhMzQ5ZGU0OWM3NGQwNWFmMWEyOGRmOWY1ZmJmYTlmMmM",
+            "message": "Add OpenRuna to Artificial Intelligence section\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+            "committedDate": "2026-06-29T18:47:33Z",
+            "author": {
+              "name": "TheDev",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOAUuv-c7rVCXC",
+    "number": 4296,
+    "title": "Add Zvec",
+    "body": "## Project: [Zvec](https://github.com/alibaba/zvec)\n\nZvec is an open-source embedded vector database by Alibaba Tongyi Lab \u2014 the SQLite of vector databases. It runs in-process with zero external dependencies, just `pip install zvec`.\n\n### Why it belongs in Databases\n\n- Embedded, serverless vector database with zero-config deployment\n- 12,500+ GitHub stars, actively maintained (latest: v0.5.1, June 2026)\n- Built on Alibaba production-proven Proxima engine\n- Python SDK plus Go, Rust, and Dart bindings",
+    "url": "https://github.com/sindresorhus/awesome/pull/4296",
+    "createdAt": "2026-06-27T15:57:36Z",
+    "closedAt": "2026-06-27T16:04:11Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "chinaux"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOAUuv-doAKDBhYzQ5NWI5OTc0MDliODE1NDUxMGYwYzAxYzBjYjYyZjRlMWVjMmU",
+            "message": "Add Zvec to Databases section",
+            "committedDate": "2026-06-27T15:56:35Z",
+            "author": {
+              "name": "lichen2015",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]

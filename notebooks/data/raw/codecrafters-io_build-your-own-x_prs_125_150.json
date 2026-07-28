@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM7tBqCv",
+    "number": 1827,
+    "title": "Added Creating an MC mod and Graphing Calculator Sources",
+    "body": "## Summary\r\n\r\nThis pull request adds two new educational resources to the uncategorized section:\r\n\r\n* **Building a Graphing Calculator Using HTML5**  - A video on YT by _Curran Kelleher_ explaining step by step that how to build a graphing calculator from scratch.\r\n* **Creating a Minecraft Mod using Java and Fabric** - A blog by _Horus Lugo_ containing all the steps of creating an MC mod in Fabric using Java from start to end.\r\n\r\n## Changes\r\n* Added Italicising on line 435\r\n* Added Building a Graphing Calculator using HTML5 on line 453 [HTML]\r\n* Added Creating a Minecraft Mod using Java and Fabric on line 454 [Java]",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1827",
+    "createdAt": "2026-07-02T08:13:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Terminay"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDYwNWZmMmNjZWNkNjU1NmM3OTY4MzllNzgyYTVjYzE3MzdiMmZhMzc",
+            "message": "Adding new uncategorized resources and fixing italicizing on line 435",
+            "committedDate": "2026-07-02T07:44:23Z",
+            "author": {
+              "name": "tanay",
+              "user": {
+                "login": "Terminay"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVmMDdjYzA2NWZiZDdjNWE4MWE2NWQxN2E5M2I3ZTFhMWY3M2IxMTI",
+            "message": "Fixing capitalization and adding direct youtube link for clarity on new submissions",
+            "committedDate": "2026-07-02T07:52:16Z",
+            "author": {
+              "name": "tanay",
+              "user": {
+                "login": "Terminay"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7ri5NR",
+    "number": 1825,
+    "title": "Testing out spam bot",
+    "body": "<!-- CURSOR_SUMMARY -->\n> [!NOTE]\n> **Low Risk**\n> README-only promotional text with no code or runtime impact; main risk is reputational if merged into a public curated list.\n> \n> **Overview**\n> Inserts a new **Tokenmaxxxing** subsection at the top of the **Tutorials** section in `README.md`, before the existing \u201cBuild your own Distributed Systems\u201d heading. The added copy is promotional (\u201cYou need to try out tokenmaxxxing! 99% off!\u201d) and does not link to a tutorial or match the rest of the curated resource list.\n> \n> <sup>Reviewed by [Cursor Bugbot](https://cursor.com/bugbot) for commit 848e6aaa5110ea63d77923f3b819b298fe55c211. Bugbot is set up for automated code reviews on this repo. Configure [here](https://www.cursor.com/dashboard/bugbot).</sup>\n<!-- /CURSOR_SUMMARY -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1825",
+    "createdAt": "2026-06-28T20:36:20Z",
+    "closedAt": "2026-06-28T20:36:37Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "andy1li"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg0OGU2YWFhNTExMGVhNjNkNzc5MjNmM2I4MTliMjk4ZmU1NWMyMTE",
+            "message": "add Tokenmaxxxing section to README with promotional content",
+            "committedDate": "2026-06-28T20:35:38Z",
+            "author": {
+              "name": "Andy Li",
+              "user": {
+                "login": "andy1li"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7q4jQJ",
+    "number": 1822,
+    "title": "docs: fix dead links and update redirect URLs in README",
+    "body": "This PR cleans up the README by:\n1. Removing the dead link to Matt Gathu's Rust CLI tutorial (domain offline, no active wayback machine snapshots found).\n2. Updating Tomomi Imura's Node.js Facebook Messenger bot tutorial link to the author's active personal blog (girliemac.com) as the old tutorials.botsfloor.com domain is defunct.\n3. Updating redirected links for the ATS Functional Blockchain tutorial and C++ Rasterization tutorial to avoid 301 redirects.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1822",
+    "createdAt": "2026-06-26T07:38:47Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 4,
+    "changedFiles": 1,
+    "author": {
+      "login": "aoright"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU0MWZhOTQ2YzY1NzBkNjhjNGZkNDE3OWI2NDIyZWI0YjNlODFhN2Q",
+            "message": "docs: fix dead links and update redirect URLs in README",
+            "committedDate": "2026-06-26T07:24:01Z",
+            "author": {
+              "name": "\u8fb0\u8a00",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7qPRLF",
+    "number": 1821,
+    "title": "Add AOS to Operating Systems (C)",
+    "body": "Proposing the addition of AOS to the Operating Systems section under the C category. \r\n\r\nAOS is a modern 64-bit educational monolithic kernel built from scratch, featuring an integrated network stack, dynamic memory management, a round-robin scheduler, FAT32 support, and a custom shell. The entry has been sorted alphabetically by its title. and much more to come and will be added soon ... you can try booting it into your own pc and can connect it to ollama via ethernet but with static ip and port handling creating your own private network it worked pretty well with gemma on the other machine ... i think will help may guys ",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1821",
+    "createdAt": "2026-06-24T18:31:58Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 36,
+    "deletions": 30,
+    "changedFiles": 1,
+    "author": {
+      "login": "DAEDGOAT17"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRmNDMyMjJkZGQ5Y2YxZjkxYzRjY2NkYzExNWY5MGY2ZmUzY2E2ZGI",
+            "message": "eat(operating-system): add Jarvis OS to C section\n\n- Add Jarvis OS resource under the Operating System section\n- Sort entry alphabetically by title within the C language list\n- Link entry directly to the project repository at DAEDGOAT17/AOS",
+            "committedDate": "2026-06-24T18:29:22Z",
+            "author": {
+              "name": "DAEDGOAT17",
+              "user": {
+                "login": "DAEDGOAT17"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDExYzdhMmQ0Y2JlYmE0ODU4NzY2OTVhYWYzZjIwNjg2M2RiM2JjOGM",
+            "message": "Merge branch 'codecrafters-io:master' into master",
+            "committedDate": "2026-06-27T16:04:25Z",
+            "author": {
+              "name": "DAEDGOAT17",
+              "user": {
+                "login": "DAEDGOAT17"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7qKh2H",
+    "number": 1820,
+    "title": "add python webserver",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1820",
+    "createdAt": "2026-06-24T14:59:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "mohsen481"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGI4MzIxZmU0NGMzNWMyMmFlNjc0N2NiNWFkM2YzNGNmMzljMmI2NjM",
+            "message": "Update readme.md",
+            "committedDate": "2026-06-24T14:53:02Z",
+            "author": {
+              "name": "mohsen",
+              "user": {
+                "login": "mohsen481"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7qB2C5",
+    "number": 1819,
+    "title": "Remove broken Rust CLI tutorial link",
+    "body": "## Description\n\nRemoves the Rust CLI tutorial link reported in #1815 because the `mattgathu.dev` host no longer resolves.\n\nCloses #1815.\n\n## Verification\n\n- Confirmed `curl -I -L https://mattgathu.dev/2017/08/29/writing-cli-app-rust.html` fails with `Could not resolve host: mattgathu.dev`.\n- Confirmed the broken URL no longer appears in `README.md`.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1819",
+    "createdAt": "2026-06-24T09:05:35Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "michaelsam94"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUwOGRhNTMwYWUzMjExYzE4YzBmZmJmOWEwNDYzNzVjYzAzMzQyMWY",
+            "message": "Remove broken Rust CLI tutorial link",
+            "committedDate": "2026-06-24T09:05:19Z",
+            "author": {
+              "name": "michaelsam94",
+              "user": {
+                "login": "michaelsam94"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7p-P2T",
+    "number": 1818,
+    "title": "Add NERV (Neural Experiments & Real-world Validation)",
+    "body": "## Description\r\n\r\nAdds **NERV (Neural Experiments & Real-world Validation)** as a Python entry to the Build Your Own X directory. \r\n\r\nThis project is an educational, end-to-end machine learning system intentionally split into two distinct operational layers to mirror real-world production engineering:\r\n<img width=\"1517\" height=\"848\" alt=\"Screenshot 2026-06-24 114844\" src=\"https://github.com/user-attachments/assets/23b0a573-96eb-499b-a7f4-214d6f84bebb\" />\r\n\r\n### 1. Training & Experimentation Layer\r\nFocused entirely on model development, data pipelining, and optimization within TensorFlow:\r\n* **Titanic & Iris Modules:** Practical implementations of binary and multiclass classification using Dense layers.\r\n* **Oculus Module:** A Computer Vision application utilizing Convolutional Neural Networks (CNNs) on the CIFAR-10 dataset.\r\n* **Yapper Module:** A Natural Language Processing (NLP) pipeline leveraging a Bidirectional LSTM model for sequence-based sentiment analysis.\r\n\r\n### 2. Application & Inference Layer\r\nDemonstrates how raw machine learning research is transitioned into a clean, practical software product:\r\n* Loads versioned `.keras` model artifacts dynamically.\r\n* Integrates the trained neural networks into a robust **Django application wrapper**.\r\n* Manages controlled runtime inference and serves predictions through an accessible user interface.\r\n\r\nThis submission provides an actionable blueprint for developers who want to understand both the mathematics of training neural networks and the systems architecture required to deploy them.\r\n\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1818",
+    "createdAt": "2026-06-24T06:20:48Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "aypy01"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVkZGNmYTliNTRjNmQ3ZGJiMmJkOTdhODM4ODA3ZTE3MjIwODNkYjY",
+            "message": "Add NERV project link to Python resources\n\nUpdate NERV entry to BYOX-style one-liner\r\n\r\n- Shortened description to match BYOX formatting\r\n- Focus on Python + project scope (Titanic, Iris, Oculus (CNN), Yapper NLP)\r\n- Removed extra explanation from previous version",
+            "committedDate": "2026-01-01T15:07:31Z",
+            "author": {
+              "name": "Aditya Yadav",
+              "user": {
+                "login": "aypy01"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU0N2M5ZTk2YTVlODkwYjkzYTJiNTZhN2MwODg1N2Q5OWI2NGIwNzY",
+            "message": "Update NERV project description in README",
+            "committedDate": "2026-06-24T06:07:54Z",
+            "author": {
+              "name": "Aditya Yadav",
+              "user": {
+                "login": "aypy01"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7p9my3",
+    "number": 1817,
+    "title": "Add TensorFlow Sandbox resource to README",
+    "body": "Adds the TensorFlow Sandbox repository as a Python entry in Build Your Own X.\r\n\r\nThis repo demonstrates stepwise ML projects:\r\n- Module 1: Basics - tensors, variables, reshape, preprocessing\r\n- Module 2: Classification - Titanic & Iris datasets\r\n- Module 3: CNNs - CIFAR-10, data augmentation, transfer learning\r\n- Module 4: Reinforcement Learning - FrozenLake Q-learning\r\n\r\nIncludes saved `.keras` models for evaluation or further experimentation. Focused on learning by building and understanding TensorFlow end-to-end.  \r\n\r\nThis entry showcases an end-to-end educational ML sandbox suitable for BYOX readers.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1817",
+    "createdAt": "2026-06-24T05:40:20Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "aypy01"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVjZGE0Nzc4MmVhMGRiYjJkNjE5MGZkYThhZGJjNWEzZjk0NmZkOWM",
+            "message": "Add TensorFlow Sandbox resource to README\n\nAdds the TensorFlow Sandbox repository as a Python entry in Build Your Own X.\r\n\r\nThis repo demonstrates stepwise ML projects:\r\n- Module 1: Basics - tensors, variables, reshape, preprocessing\r\n- Module 2: Classification - Titanic & Iris datasets\r\n- Module 3: CNNs - CIFAR-10, data augmentation, transfer learning\r\n- Module 4: Reinforcement Learning - FrozenLake Q-learning\r\n\r\nIncludes saved `.keras` models for evaluation or further experimentation. Focused on learning by building and understanding TensorFlow end-to-end.  \r\n\r\nThis entry showcases an end-to-end educational ML sandbox suitable for BYOX readers.",
+            "committedDate": "2026-01-04T06:34:29Z",
+            "author": {
+              "name": "Aditya Yadav",
+              "user": {
+                "login": "aypy01"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7o550M",
+    "number": 1812,
+    "title": "add Build Your Own PyTorch",
+    "body": "## Build Your Own PyTorch\r\n\r\nA project-based curriculum that teaches how modern deep learning frameworks work by rebuilding PyTorch from scratch. Starting with scalar backpropagation and reverse-mode automatic differentiation, learners progressively implement tensors, neural network layers, optimizers, CNNs, attention mechanisms, Transformers, Vision Transformers, and eventually a small but practical PyTorch-like framework.\r\n\r\nThe goal is to develop a deep understanding of autodiff, tensor operations, and neural network training by implementing every component manually rather than relying on existing libraries. Each chapter combines theory with hands-on projects, gradually transforming a simple computational graph into a complete deep learning framework.\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1812",
+    "createdAt": "2026-06-21T18:05:45Z",
+    "closedAt": "2026-06-25T14:41:09Z",
+    "merged": true,
+    "mergedAt": "2026-06-25T14:41:09Z",
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "roiamiel1"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFiM2NiNzQ3OWQ3ODJkMGU1MmVlMjNhM2YwNzY0NTgxNWIyMmQ2ODA",
+            "message": "add build add-build-deep-learning-from-scratch",
+            "committedDate": "2026-06-21T18:00:09Z",
+            "author": {
+              "name": "Roi Amiel",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDc1MGY3MDY2OWJjNTNjZDhkNGI2YzNiYmQwZmZhNTA3NzZlODIwZmU",
+            "message": "Update link for 'Build Deep Learning From Scratch'",
+            "committedDate": "2026-06-23T19:14:39Z",
+            "author": {
+              "name": "RoiAmiel",
+              "user": {
+                "login": "roiamiel1"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7oq4HA",
+    "number": 1811,
+    "title": "Add Python LLM Agent with RAG tutorial to Bot section [Resolves #1813]",
+    "body": "I would like to contribute a step-by-step tutorial that builds an LLM-powered Q&A agent/chatbot from scratch in Python.\r\n\r\nThe tutorial foregoes the use of any agent frameworks like LangChain as the core idea was to strip away the abstractions and show how tool calling, retrieval, and agent memory actually work under the hood.\r\n\r\nWhat the tutorial builds from scratch:\r\n- A keyword-based document store (RAG retrieval)\r\n- A lightweight prompt template engine\r\n- A custom tool-calling protocol using JSON\r\n- An agentic loop with conversation memory\r\n\r\nLanguage: Python \r\nCategory: Bot \r\nURL: https://parthivrmenon.github.io/posts/trivi-al.html\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1811",
+    "createdAt": "2026-06-20T12:33:13Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "parthivrmenon"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk0ODAyYmU1NjAzODNkZDE2MWI5ZDg0ZWJiNzdjZjdlYzVkMTRkOTk",
+            "message": "Add Python LLM Agent with RAG tutorial to Bot section",
+            "committedDate": "2026-06-20T12:19:06Z",
+            "author": {
+              "name": "parthivrmenon",
+              "user": {
+                "login": "parthivrmenon"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7odHw-",
+    "number": 1810,
+    "title": "Added: Implementation in pure Python of several technologies",
+    "body": "**Added: Implementation in pure Python of several technologies** describes code written exclusively using standard Python constructs and its built-in standard library, deliberately rejecting external binary frameworks, C-extensions, or heavy third-party wrappers (like `PyTorch`, `NumPy`, or `LangChain`).\r\n\r\n### What it Means in Practice:\r\n\r\n* **Zero Dependencies:** The code requires nothing more than a vanilla Python installation (`pip install` is completely bypassed).\r\n* **Readable Over Optimized:** Because it uses basic Python primitives (`dicts`, `lists`, `loops`) rather than compiled C or CUDA backends, the codebase acts as a clear algorithmic textbook. It prioritizes human-readable logic over raw execution speed.\r\n* **Transparent Architecture:** You can step directly through the logic using a standard debugger (`pdb`) all the way down to the metal, making it an ideal choice for educational, sandboxed, and first-principles learning.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1810",
+    "createdAt": "2026-06-19T16:51:15Z",
+    "closedAt": "2026-06-19T16:53:34Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 33,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "aminblm"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDlmZTI2YTU1MjYwZWQzOTg3ODRjY2MyNTI3OWM1NmRjMzk0MTcwODM",
+            "message": "Added: Implementation in pure Python of several technologies\n\n**Added: Implementation in pure Python of several technologies** describes code written exclusively using standard Python constructs and its built-in standard library, deliberately rejecting external binary frameworks, C-extensions, or heavy third-party wrappers (like `PyTorch`, `NumPy`, or `LangChain`).\r\n\r\n### What it Means in Practice:\r\n\r\n* **Zero Dependencies:** The code requires nothing more than a vanilla Python installation (`pip install` is completely bypassed).\r\n* **Readable Over Optimized:** Because it uses basic Python primitives (`dicts`, `lists`, `loops`) rather than compiled C or CUDA backends, the codebase acts as a clear algorithmic textbook. It prioritizes human-readable logic over raw execution speed.\r\n* **Transparent Architecture:** You can step directly through the logic using a standard debugger (`pdb`) all the way down to the metal, making it an ideal choice for educational, sandboxed, and first-principles learning.",
+            "committedDate": "2026-06-19T16:51:07Z",
+            "author": {
+              "name": "Amin Boulouma",
+              "user": {
+                "login": "aminblm"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7oGPIZ",
+    "number": 1809,
+    "title": "Update README.md",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1809",
+    "createdAt": "2026-06-18T19:29:30Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "maharshkewat"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ4NjBmMTMzYWQxNTNkMGIzZGVjNDRkNWY1NTA2YjAwMWQ0YTVmYmQ",
+            "message": "Update README.md",
+            "committedDate": "2025-01-17T05:28:17Z",
+            "author": {
+              "name": "maharsh01",
+              "user": {
+                "login": "maharshkewat"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7nVWlF",
+    "number": 1808,
+    "title": "fix: broken TOC anchor for AI Model and missing Distributed Systems entry",
+    "body": "Fixes #1750. Updates the TOC anchor for 'AI Model' to match the generated markdown header format, and inserts the missing 'Distributed Systems' entry into the TOC.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1808",
+    "createdAt": "2026-06-17T06:06:08Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Krshs90"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVhNjE0MzJjNzlmODJkZDEzYjI2NTMwNzNiZTVlZjg2N2EwMjMxMDY",
+            "message": "fix: broken TOC anchor for AI Model and missing Distributed Systems entry",
+            "committedDate": "2026-06-17T06:05:55Z",
+            "author": {
+              "name": "User",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7nSBhC",
+    "number": 1807,
+    "title": "docs: update graphics tutorial links",
+    "body": "## Summary\n- update the pbr-book link to HTTPS\n- update Computer Graphics from Scratch to the current HTTPS introduction URL\n\n## Verification\n- curl -I -L confirmed both updated URLs are reachable\n- git diff --check",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1807",
+    "createdAt": "2026-06-17T02:49:30Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 2,
+    "changedFiles": 1,
+    "author": {
+      "login": "2023Anita"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDBkZjc2YzYyZTFiNzFlNmFiMTJhODI4ZmYwYTcxYTU1OTlhM2MyYzA",
+            "message": "docs: update graphics tutorial links",
+            "committedDate": "2026-06-17T02:48:48Z",
+            "author": {
+              "name": "yinlixin",
+              "user": {
+                "login": "2023Anita"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7mLU4f",
+    "number": 1806,
+    "title": "feat: traducci\u00f3n al espa\u00f1ol del tutorial \"Escribe un Shell en C\"",
+    "body": "Traduce el tutorial de Stephen Brennan (brennan.io) a espa\u00f1ol.\r\n\r\n- Licencia original: CC BY-SA 4.0 \u2705\r\n- Atribuci\u00f3n incluida al inicio y al pie del documento\r\n- Link en README actualizado para apuntar al archivo local\r\n- Archivo: tutoriales/shell/escribe-un-shell-en-c.md",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1806",
+    "createdAt": "2026-06-14T03:46:32Z",
+    "closedAt": "2026-06-14T04:06:40Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 621,
+    "deletions": 504,
+    "changedFiles": 2,
+    "author": {
+      "login": "orellanaignaciod-stack"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDU4YTU0ZjNhYjBmODEyMDFjNThiZTFhYTNmODhiODcyNWQ1MTVhN2E",
+            "message": "feat: traducci\u00f3n inicial README + secci\u00f3n Shell con recursos en espa\u00f1ol",
+            "committedDate": "2026-06-14T03:26:07Z",
+            "author": {
+              "name": "Diego Orellana",
+              "user": {
+                "login": "orellanaignaciod-stack"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNhYjI1ZDJhY2I0ZTdlNmZiYmFkOGIxM2NmNmYxNGQ0MzJjYWY0MDA",
+            "message": "feat: traducci\u00f3n al espa\u00f1ol del tutorial 'Escribe un Shell en C' (Brennan, CC BY-SA 4.0)",
+            "committedDate": "2026-06-14T03:43:52Z",
+            "author": {
+              "name": "Diego Orellana",
+              "user": {
+                "login": "orellanaignaciod-stack"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7lFckO",
+    "number": 1804,
+    "title": "docs: added Table of Contents with 35 entries",
+    "body": "## Description\nadded Table of Contents with 35 entries\n\nThis change improves documentation quality without altering any content meaning or functionality.\n\n## Type of change\n- [x] Documentation improvement\n\n## Checklist\n- [x] I have read the CONTRIBUTING guide\n- [x] My changes follow the existing style and formatting\n- [x] I have verified the changes render correctly",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1804",
+    "createdAt": "2026-06-10T23:30:36Z",
+    "closedAt": "2026-06-11T10:04:50Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 39,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "mulkymalikuldhrs"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDJjYWU3YjFjMDc0MmNhNzA2MzgxZjY2MjBlNDJlZDllOThjYjgyYmE",
+            "message": "docs: added Table of Contents with 35 entries",
+            "committedDate": "2026-06-10T23:30:32Z",
+            "author": {
+              "name": "Mulky Malikul Adhr",
+              "user": {
+                "login": "mulkymalikuldhrs"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7k7aEo",
+    "number": 1803,
+    "title": "Added Build your own malware! and also added wgpu to 3D renderers topic.",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1803",
+    "createdAt": "2026-06-10T15:50:20Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 11,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "xvkzl"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU4NjFjNTUyOWI5OTA4ZGU1NGIxOWU4OTUyNzZiMzBiZDVhMGQxOGE",
+            "message": "Update README.md",
+            "committedDate": "2026-06-10T15:49:12Z",
+            "author": {
+              "name": "xmpk!",
+              "user": {
+                "login": "xvkzl"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7khWdL",
+    "number": 1802,
+    "title": "Add: Build Your Own Search Engine (Python, inverted index + TF-IDF)",
+    "body": "### Main programming language\nPython\n\n### Tutorial title\nBuild Your Own Search Engine (inverted index + TF-IDF)\n\n### Tutorial URL\nhttps://github.com/Osamaali313/build-your-own-search-engine\n\n### Category\n* [x] Search Engine\n\n---\n\nA step-by-step tutorial that builds a working full-text search engine **from\nscratch**, using the **Python standard library only** (no `nltk`, `whoosh`,\n`numpy`, or any third-party package \u2014 it does not glue libraries together).\n\nIt builds, one focused module at a time:\n\n1. a **tokenizer** (normalize text \u2192 terms),\n2. an **inverted index** (term \u2192 postings with term frequencies),\n3. **boolean queries** (`AND` / `OR` / `NOT` via a tiny recursive-descent\n   evaluator), and\n4. **TF-IDF ranking** (`idf = log(N/df)`, documents scored by \u03a3 tf\u00b7idf),\n\nwired behind a small CLI that indexes a folder of `.txt` files.\n\nThe README is a guided walkthrough (each step explains the idea and shows the\ncode), the repo has runnable sample documents, and every module is covered by a\n20-test `unittest` suite (`python -m unittest discover -s tests`).\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1802",
+    "createdAt": "2026-06-09T19:08:09Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Osamaali313"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDczODA1NDY5ODNlMmQ1NmVhYjUwOTIzYzRkZGE5MTA1MWIxZjA3YTg",
+            "message": "Add Python \"Build Your Own Search Engine\" tutorial\n\nAdds a from-scratch, dependency-free (stdlib only) Python tutorial under\nthe Search Engine category. It builds a tokenizer, inverted index, boolean\nqueries (AND/OR/NOT), and TF-IDF ranking step by step, with a guided README,\nfocused modules, and a 20-test suite.",
+            "committedDate": "2026-06-09T19:07:27Z",
+            "author": {
+              "name": "Syed Osama Ali Shah",
+              "user": {
+                "login": "Osamaali313"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABCe8YEQ",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\n> [!NOTE]\n> Copilot was unable to run its full agentic suite in this review.\n\nAdds an additional Python learning resource link for building a search engine to the README\u2019s curated list.\n\n**Changes:**\n- Added a new Python resource: \u201cBuild Your Own Search Engine (inverted index + TF-IDF)\u201d.\n\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-06-09T19:08:24Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM7JpyWD",
+                "body": "This adds a GitHub repository as a learning resource. If this list is intended to prioritize articles/videos (as many neighboring entries do), consider adding a brief qualifier like \u201crepo\u201d/\u201ccode\u201d (similar to the existing \u201c[video]\u201d tag) for consistency and to set expectations for readers.",
+                "path": "README.md",
+                "position": 4,
+                "createdAt": "2026-06-09T19:08:24Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7kgqmA",
+    "number": 1801,
+    "title": "fix: update dead 'How X Window Managers Work' link to author's live site",
+    "body": "## What\n\nThe **C++ \u2013 _How X Window Managers work and how to write one_** entry pointed at\n`https://seasonofcode.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i.html`,\nwhich is no longer reachable (the `seasonofcode.com` domain is dead).\n\nThe author moved the article to their current site. This updates the link to the\nlive canonical URL:\n\n`https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/`\n\n## Verification\n\n- Old URL: dead (connection fails / redirects to a 404).\n- New URL: returns HTTP 200. All three parts of the series are live on\n  `jichu4n.com` (part-i, part-ii, part-iii) \u2014 same author, same content.\n\nOne-line change; no entries added or removed.\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1801",
+    "createdAt": "2026-06-09T18:39:36Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Osamaali313"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk3OGVmOTU3Y2IzMTdkYzFiMzU4ODI2NTQ1YWE3NGEzYmQ2YzgxMjI",
+            "message": "fix: update dead \"How X Window Managers Work\" link to author's live site\n\nseasonofcode.com is no longer reachable, so the C++ \"How X Window\nManagers work and how to write one\" entry pointed at a dead URL. The\narticle moved to the same author's current site at jichu4n.com. Point the\nentry to the live canonical URL.",
+            "committedDate": "2026-06-09T18:38:43Z",
+            "author": {
+              "name": "Syed Osama Ali Shah",
+              "user": {
+                "login": "Osamaali313"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABCexLeQ",
+          "state": "COMMENTED",
+          "body": "## Pull request overview\n\n> [!NOTE]\n> Copilot was unable to run its full agentic suite in this review.\n\nUpdates a broken/outdated reference in the project README to keep learning resources current.\n\n**Changes:**\n- Replaced the \u201cHow X Window Managers work and how to write one\u201d link with an updated URL.\n\n\n\n\n\n\n---\n\n\ud83d\udca1 <a href=\"/codecrafters-io/build-your-own-x/new/master?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+          "createdAt": "2026-06-09T18:39:52Z",
+          "author": {
+            "login": "copilot-pull-request-reviewer"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7ke8qL",
+    "number": 1800,
+    "title": "Add AI Agent category",
+    "body": "## Summary\r\n\r\nAdds a new AI Agent category to the Build Your Own X collection.\r\n\r\n## Changes\r\n\r\n* Added AI Agent section to the table of contents\r\n* Added resources covering:\r\n\r\n  * RAG systems\r\n  * OpenAI Agents SDK\r\n  * Multi-agent systems with AutoGen\r\n\r\n## Motivation\r\n\r\nAI agents have become an important area for developers building autonomous and tool-using systems. This category helps learners discover resources for understanding and implementing agent architectures from scratch.\r\n\r\n## Checklist\r\n\r\n* [x] Added educational resources\r\n* [x] Followed existing README formatting\r\n* [x] Checked for duplicate entries\r\n",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1800",
+    "createdAt": "2026-06-09T17:21:17Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 4,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Ehtasham-Yasin"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFiNzFmMmYzNTA1NTUzMjdkNjY3ZDc3OTVkN2RiYjQ3NDFlNWY1MGQ",
+            "message": "Add AI Agent category",
+            "committedDate": "2026-06-09T17:20:08Z",
+            "author": {
+              "name": "Ehtasham-Yasin",
+              "user": {
+                "login": "Ehtasham-Yasin"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7jl3KX",
+    "number": 1799,
+    "title": "Added a discord.py tutorial, and made some small changes.",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1799",
+    "createdAt": "2026-06-07T08:25:02Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 9,
+    "deletions": 4,
+    "changedFiles": 1,
+    "author": {
+      "login": "isquintessential"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDEwMDhkZmE3OTAzZjNkOWViMjE4NGU2ZjAwNjZlN2ZmN2I0NDQyZGY",
+            "message": "Update README.md",
+            "committedDate": "2026-06-07T08:06:48Z",
+            "author": {
+              "name": "isquintessential",
+              "user": {
+                "login": "isquintessential"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdkOWYzZDY2ZTQyOWRlYTM5N2Q3ZDdlM2UxZjY4NTVmOTdmOGMxMjY",
+            "message": "Update README.md",
+            "committedDate": "2026-06-07T08:22:27Z",
+            "author": {
+              "name": "isquintessential",
+              "user": {
+                "login": "isquintessential"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFmMTI1MTRlZDQ3NDNhNmM3MDEwZWM5Nzk2NGZkN2Q5NjQyMWE5NDg",
+            "message": "Added 3 more tutorials",
+            "committedDate": "2026-06-08T14:32:08Z",
+            "author": {
+              "name": "isquintessential",
+              "user": {
+                "login": "isquintessential"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDU3OTc1ZThmMWIxYTI1MDMyOTcxZGVmMTI4M2RjMDg3ODAyYmMxNDU",
+            "message": "Added one more tutorial.",
+            "committedDate": "2026-06-08T14:33:21Z",
+            "author": {
+              "name": "isquintessential",
+              "user": {
+                "login": "isquintessential"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7jad8S",
+    "number": 1798,
+    "title": "Add VESC and SimpleFOC resources for building an ESC",
+    "body": "## Summary\r\n\r\nThis PR adds resources related to building an Electronic Speed Controller (ESC), addressing issue #1786.\r\n\r\n## Added\r\n\r\n- VESC \u2014 open-source ESC firmware and hardware platform for BLDC motor control.\r\n- SimpleFOC \u2014 field-oriented control library supporting ESP32 and BLDC motors.\r\n\r\n## Motivation\r\n\r\nIssue #1786 requested resources for building a VESC-like ESC using ESP32. These projects provide well-established references for BLDC motor control and FOC implementation.\r\n\r\nCloses #1786",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1798",
+    "createdAt": "2026-06-06T11:19:06Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "anupddas"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDRhMDEzZDk3YjBiNDQ4ZDg5MTA2YmM3M2ZhMDBkYWU4MTcwNTllZjA",
+            "message": "Add resources for VESC and SimpleFOC in README\n\nAdd open-source ESC resources in response to #1786",
+            "committedDate": "2026-06-06T11:17:53Z",
+            "author": {
+              "name": "Anup Das",
+              "user": {
+                "login": "anupddas"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7hslD1",
+    "number": 1793,
+    "title": "Update canonical GitHub resource links",
+    "body": "## Summary\n- Update six GitHub resource links that now redirect to canonical repositories\n- Keep the existing titles and descriptions unchanged\n\n## Verification\n- `git diff --check`\n- Confirmed each previous GitHub URL redirects to the updated destination\n- Confirmed each updated GitHub URL returns `200` directly",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1793",
+    "createdAt": "2026-06-02T08:09:33Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 6,
+    "deletions": 6,
+    "changedFiles": 1,
+    "author": {
+      "login": "lonelyhty"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDY3MWM1MTVkNzQ2NjdkNWM5OTM2YmY5NDE4MjJkZjU5MTg1M2ZjY2U",
+            "message": "Update canonical GitHub resource links",
+            "committedDate": "2026-06-02T08:09:12Z",
+            "author": {
+              "name": "lonelyhty",
+              "user": {
+                "login": "lonelyhty"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABCMo1kw",
+          "state": "APPROVED",
+          "body": "Looks good overall.\nThanks @lonelyhty ",
+          "createdAt": "2026-06-06T11:00:24Z",
+          "author": {
+            "login": "anupddas"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7hYDYT",
+    "number": 1792,
+    "title": "Add WebRTC Nuts and Bolts tutorial",
+    "body": "## Summary\n- Add the WebRTC Nuts and Bolts Go tutorial to the Network Stack section.\n\n## Context\n- Closes #738.\n- The tutorial walks through a WebRTC flow with Go backend code and supporting documentation.\n\n## Validation\n- Verified the linked GitHub repository returns HTTP 200.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1792",
+    "createdAt": "2026-06-01T13:16:13Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "lonelyhty"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDViMTk1MmY1YTkzNGRhMzM4NDU4ZjgwZTFkNTEyOWUyOGNmMTFiYTI",
+            "message": "Add WebRTC Nuts and Bolts tutorial",
+            "committedDate": "2026-06-01T13:30:51Z",
+            "author": {
+              "name": "lonelyhty",
+              "user": {
+                "login": "lonelyhty"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABCMo4UQ",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-06-06T11:01:16Z",
+          "author": {
+            "login": "anupddas"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7hW65w",
+    "number": 1790,
+    "title": "Update CSS search engine resource title",
+    "body": "This replaces the broken Algolia Stories link for `CSS: A search engine in CSS` with Algolia's current engineering article about the same CSS search demo.\n\nThe old `stories.algolia.com` URL is reported as broken in #1580. The new URL returns HTTP 200 and points to an official Algolia page.\n\nCloses #1580.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1790",
+    "createdAt": "2026-06-01T12:22:10Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "StaryMoon"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNiMzU0MzQwMGMyMzc0YjcwOTE0YTM5ZWU3MDVhMGM4YWNhMmI3NDE",
+            "message": "Fix broken CSS search engine link",
+            "committedDate": "2026-06-01T12:21:58Z",
+            "author": {
+              "name": "StaryMoon",
+              "user": {
+                "login": "StaryMoon"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM8AAAABBtd1Xw",
+          "state": "COMMENTED",
+          "body": "I verified that the replacement URL returns `200`, but it lands on Algolia\u2019s article titled \"How we built the real demo for our fake CSS API client\" rather than the original resource named in this list entry, \"A search engine in CSS\". That makes this change more than a broken-link repair: it swaps the linked tutorial/article for a different post. Could you either point this entry at the moved/canonical URL for the original \"A search engine in CSS\" article, or update the list text so it matches the new destination?",
+          "createdAt": "2026-06-02T12:47:45Z",
+          "author": {
+            "login": "ded-furby"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  }
+]

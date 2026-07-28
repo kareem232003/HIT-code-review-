@@ -1,0 +1,1321 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM6SaFLn",
+    "number": 1416,
+    "title": "Merge pull request #1 from codecrafters-io/master",
+    "body": ".",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1416",
+    "createdAt": "2025-04-13T23:19:35Z",
+    "closedAt": "2025-04-14T15:07:16Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 0,
+    "changedFiles": 0,
+    "author": {
+      "login": "Ravien777"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhjZGI5OTRhNjU5Yjk4OWYxMjljYjFjY2ViNzI1ZjU2NjM0YzM4ZjI",
+            "message": "Merge pull request #1 from codecrafters-io/master\n\n.",
+            "committedDate": "2025-04-13T23:19:01Z",
+            "author": {
+              "name": "Ravien Sewpal",
+              "user": {
+                "login": "Ravien777"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6SS--Q",
+    "number": 1414,
+    "title": "Add a new tutorial for zig.",
+    "body": "Added: [How to Build Your Own CLI App in Zig from Scratch](https://rebuild-x.github.io/docs/#/./zig/terminal/cli)\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Expanded resources by adding a new tutorial entry titled \"Zig: _Build Your Own CLI App in Zig from Scratch_.\" This guide provides step-by-step instructions for building a command-line tool using Zig.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1414",
+    "createdAt": "2025-04-11T18:01:29Z",
+    "closedAt": "2025-04-11T19:13:28Z",
+    "merged": true,
+    "mergedAt": "2025-04-11T19:13:28Z",
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "maysara-elshewehy"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ2Y2U3NjA1ZjBkOTYxYmU5YmE3N2UyNjFlMDQ0MmRjZmNhMzI0OWM",
+            "message": "Add a new tutorial link for zig.",
+            "committedDate": "2025-04-11T18:00:24Z",
+            "author": {
+              "name": "Maysara",
+              "user": {
+                "login": "maysara-elshewehy"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6klCWq",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`126-126`: **Update Emphasis Formatting for Consistency**\n\nThe new Zig tutorial entry currently uses underscores for emphasis (e.g., `_Build Your Own CLI App in Zig from Scratch_`) but markdownlint (MD049) expects asterisk-style emphasis. To maintain consistency with the rest of the README and adhere to the style guidelines, consider updating the emphasis to use asterisks instead. For example:\n\n```diff\n-* [**Zig**: _Build Your Own CLI App in Zig from Scratch_](https://rebuild-x.github.io/docs/#/./zig/terminal/cli)\n+* [**Zig**: *Build Your Own CLI App in Zig from Scratch*](https://rebuild-x.github.io/docs/#/./zig/terminal/cli)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n126-126: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n126-126: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and d6ce7605f0d961be9ba77e261e0442dcfca3249c.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n126-126: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n126-126: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-04-11T18:04:13Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6R7YX7",
+    "number": 1412,
+    "title": "Add demo tutorial",
+    "body": "This may be niche and may only pertain to [demoscene](http://en.wikipedia.org/wiki/Demoscene) enthusiasts, but still.\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n\t- Added a new \"Build your Own Demo\" section.\n\t- Introduced a curated tutorial link for creating a concise C++ demo.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1412",
+    "createdAt": "2025-04-09T10:53:20Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 5,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Gargaj"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDY1MGFiNWE4ZGMxMzA2YWMyZjU2YTNkZmFkMzEwMTFhMjYzOThjNWI",
+            "message": "add demo tutorial",
+            "committedDate": "2025-04-09T10:52:44Z",
+            "author": {
+              "name": "Gargaj",
+              "user": {
+                "login": "Gargaj"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6kGG3z",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`153-156`: **New \u201cBuild your own Demo\u201d Section Introduced**  \nThe new section with header `#### Build your own Demo` and the associated C++ tutorial link integrate well into the document. However, markdownlint has flagged an emphasis style warning on line 155: the tutorial description uses underscores for italics, while the expected style is asterisks. Consider replacing the underscores with asterisks for consistency with your project's Markdown conventions.  \n  \nApply the following diff to fix the emphasis style:\n\n```diff\n-* [**C++**: _How to start writing an actual demo in <400 lines_](https://gargaj.github.io/demos-for-dummies/)\n+* [**C++**: *How to start writing an actual demo in <400 lines*](https://gargaj.github.io/demos-for-dummies/)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n155-155: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n155-155: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 650ab5a8dc1306ac2f56a3dfad31011a26398c5b.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (2 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n155-155: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n155-155: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n<details>\n<summary>\ud83d\udd07 Additional comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary>\n\n`18-18`: **New Table of Contents Entry for \u201cDemo\u201d Added**  \nThe new \"Demo\" entry in the Table of Contents is a clear and useful addition. Just verify that the link (`#build-your-own-demo`) correctly points to the new section that is added later in the document.\n\n</details>\n\n</blockquote></details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-04-09T10:56:13Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6Rg3qa",
+    "number": 1406,
+    "title": "Patch 1",
+    "body": "\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Chores**\n  - Introduced an internal scaffold to streamline future enhancements.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1406",
+    "createdAt": "2025-04-05T19:31:19Z",
+    "closedAt": "2025-04-06T15:03:04Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 2,
+    "author": null,
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQzNzJkYTNiOGMxNTczMTc1MDI4OTJkZTcxZWYzZTA3NzNlMDgxYTI",
+            "message": "Rename README.md tousREADME/*ME",
+            "committedDate": "2025-03-07T00:13:23Z",
+            "author": {
+              "name": "Itsaston",
+              "user": null
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGRjYTNlYTllMzRmZWNlY2FkODg2Yzc0ZTg3ODBiNjk5OWQ4YTc0MzE",
+            "message": "Create Astom",
+            "committedDate": "2025-04-05T19:31:06Z",
+            "author": {
+              "name": "Itsaston",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6jnPSq",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>Astom (1)</summary><blockquote>\n\n`1-2`: **Empty File Notice: Clarify the Purpose of 'Astom'**\n\nThe new file is currently empty and does not define any functionality. If this is intended as a placeholder or stub for future content, please add a descriptive comment or TODO note indicating its purpose. Otherwise, consider removing the file to avoid cluttering the codebase.\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and dca3ea9e34fececad886c74e8780b6999d8a7431.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `Astom` (1 hunks)\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-04-05T19:32:19Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6Q5F17",
+    "number": 1403,
+    "title": "Removed broken link",
+    "body": "\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n\t- Updated the blockchain resource list by removing an outdated reference, streamlining the available resources for users.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1403",
+    "createdAt": "2025-04-01T08:14:58Z",
+    "closedAt": "2026-02-21T09:34:50Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:50Z",
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "RyanB28"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDIyNzA3YWEzYjYwMTU2NzIzNWE2YjVmMmZjMzg4MjkzOGQ1NzA2OTc",
+            "message": "Removed broken link",
+            "committedDate": "2025-04-01T08:14:39Z",
+            "author": {
+              "name": "Ryan B",
+              "user": {
+                "login": "RyanB28"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6QsFV2",
+    "number": 1400,
+    "title": "Update README.md",
+    "body": "Master AI Agents\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Expanded the resource list by adding a new Python tutorial, \"Master AI Agents,\" which includes a link to an external course on AI agents. This update provides users with an additional learning resource in the field of machine learning.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1400",
+    "createdAt": "2025-03-30T09:53:18Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "yajatgrover9"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGIzODdmMzY1YzY0YjJiYzJjN2Y2ZGRkMWIyNGIxZjEyNTI0ZWMyZWM",
+            "message": "Update README.md",
+            "committedDate": "2025-03-30T09:52:45Z",
+            "author": {
+              "name": "yajat",
+              "user": {
+                "login": "yajatgrover9"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6il7YQ",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (2)</summary><blockquote>\n\n<details>\n<summary>README.md (2)</summary><blockquote>\n\n`466-466`: **Formatting Consistency Issue:**  \nThe new entry for _Master AI Agents_ is missing the closing underscore. For consistency with other Python tutorial entries (e.g., \"* [**Python**: _A 3D Modeller_](http://aosabook.org/en/500L/a-3d-modeller.html)\"), please update the entry text to include the trailing underscore.  \nExample diff:  \n```diff\n-* [**Python**: _Master AI Agents](https://huggingface.co/learn/agents-course/en/unit0/introduction)\n+* [**Python**: _Master AI Agents_](https://huggingface.co/learn/agents-course/en/unit0/introduction)\n```\n\n---\n\n`466-466`: **Categorization Clarity:**  \nThe AI summary indicates that this new entry is part of the Python tutorials, but its placement under the \"Uncategorized\" section might be confusing. Please confirm whether _Master AI Agents_ should be re-categorized under the appropriate Tutorials section to maintain consistency with the rest of the guide links.\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and b387f365c64b2bc2c7f6ddd1b24b1f12524ec2ec.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-30T09:55:32Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6QpxL6",
+    "number": 1398,
+    "title": "\"Java voxel game\" video unavalible  anymore",
+    "body": "![image](https://github.com/user-attachments/assets/187721f1-915a-45db-8079-24a535acd042)\r\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n\t- Removed an outdated resource link from the \"Build your own Voxel Engine\" section in the documentation.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1398",
+    "createdAt": "2025-03-29T11:34:57Z",
+    "closedAt": "2026-02-21T09:34:54Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:54Z",
+    "additions": 0,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "NikoPit"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGU5ZmE2ZTU0M2I2ODlmNmVmZTA0ZWUwOTUzNmM0ZjU5M2RkYWU3ZmM",
+            "message": "\"Build your own voxel engine\" video unavalible  anymore",
+            "committedDate": "2025-03-29T11:34:36Z",
+            "author": {
+              "name": "NikoPit",
+              "user": {
+                "login": "NikoPit"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM7p8Qh5",
+          "state": "COMMENTED",
+          "body": "H",
+          "createdAt": "2026-03-10T19:32:10Z",
+          "author": {
+            "login": "rnx03"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6QjEMq",
+    "number": 1396,
+    "title": "add a new operating system tutorial",
+    "body": "add a new operating system tutorial\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Expanded the resource list by adding \"C: Operating System in 1,000 Lines\" to the Operating System development section.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1396",
+    "createdAt": "2025-03-28T11:52:40Z",
+    "closedAt": "2025-03-28T13:35:04Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "sudonam"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDVjMTc4YTVmNWI5YjE4MGMzZWM3YTU0MGExZDAwMWI5MmE2YjM4MzQ",
+            "message": "add os-in-1k",
+            "committedDate": "2025-03-28T11:50:09Z",
+            "author": {
+              "name": "seudonam",
+              "user": {
+                "login": "sudonam"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6icIYJ",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`261-261`: **New OS Tutorial Resource Entry & Markdown Emphasis Consistency**  \nThe new resource for **C**: _Operating System in 1,000 Lines_ is a great addition to the \"Build your own Operating System\" section. To comply with markdownlint (MD049) and maintain consistency with the rest of the file, consider using asterisks for emphasis instead of underscores. For example:\n\n```diff\n-* [**C**: _Operating System in 1,000 Lines_](https://operating-system-in-1000-lines.vercel.app/)\n+* [**C**: *Operating System in 1,000 Lines*](https://operating-system-in-1000-lines.vercel.app/)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n261-261: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n261-261: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 5c178a5f5b9b180c3ec7a540a1d001b92a6b3834.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n261-261: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n261-261: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-28T11:55:00Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6QJmNM",
+    "number": 1395,
+    "title": "2D game development in Java",
+    "body": "I found this gem on Youtube after searching again and again, this video list helped me a lot to understand basic 2D game features and of course after this video serious helped me to try my own 2D game. so I think it's better to share this with the community as guys like me would be take advantage of this.\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Added a new tutorial entry titled \"How to Make a 2D Game in Java,\" including a link to a YouTube playlist to expand game development resources.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1395",
+    "createdAt": "2025-03-26T06:14:14Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Mavros-Lykos"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDU4NjZhNGZkYmVmMGQwMWViNTQyYzAzNTU1MWYwMjQ3YmI2MzI2NWM",
+            "message": "2D game development in Java\n\nI found this gem on Youtube after searching again and again, this video list helped me a lot to understand basic 2D game features and of course after this video serious it helped me to try my own 2D game. so I think it's better to share this with the community as me like guys would be take advantage of this.",
+            "committedDate": "2025-03-26T06:08:31Z",
+            "author": {
+              "name": "wolf-at-alone",
+              "user": {
+                "login": "Mavros-Lykos"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6h4xkl",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`206-206`: **Resource Entry Consistency and Markdown Emphasis**  \nThe new entry for _How to Make a 2D Game in Java_ is a useful addition that clearly aligns with the PR's objective of expanding Java game development resources. However, the markdown lint warnings (MD049) indicate that emphasis should use asterisks rather than underscores. To maintain consistent styling across the document, please update the emphasis formatting on this line.\n\n```diff\n-* [**Java**: _How to Make a 2D Game in Java_](https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq) [video]\n+* [**Java**: *How to Make a 2D Game in Java*](https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq) [video]\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n206-206: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n206-206: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 5866a4fdbef0d01eb542c035551f0247bb63265c.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n206-206: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n206-206: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-26T06:19:40Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6PurA-",
+    "number": 1393,
+    "title": "Update README. to add sync engine blog post",
+    "body": "Add this article: https://greenvitriol.com/posts/sync-engine-for-everyone\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Added a new Node.js tutorial resource titled \"Build a Synchronization Engine with Node.js and Y.js\" to enhance learning options for building synchronization engines.\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1393",
+    "createdAt": "2025-03-22T17:47:39Z",
+    "closedAt": "2026-02-21T09:34:12Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:12Z",
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "cristiano-belloni"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGYzNzI4MjhjYjMyMjhiMTUzNTkyOGM5ZTI1ZGM4NTc4N2I4ZWViNGM",
+            "message": "Update README. to add sync engine blog post",
+            "committedDate": "2025-03-22T17:47:08Z",
+            "author": {
+              "name": "Cristiano Belloni",
+              "user": {
+                "login": "cristiano-belloni"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDIzZThhNDU0OTgzMTc0Y2Y0YzY4MDdmMDc0OWJlZWVjYzhkYzRmZmI",
+            "message": "Typo",
+            "committedDate": "2025-03-22T22:29:16Z",
+            "author": {
+              "name": "Cristiano Belloni",
+              "user": {
+                "login": "cristiano-belloni"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6hanM3",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`452-452`: **Entry Title Inconsistency and Markdown Formatting Issue**\n\nThe new Node.js entry is added with the text:\n\n```\n* [**Node.js**: _Build a Synchronization Engine with Node.js_and Y.js](https://greenvitriol.com/posts/sync-engine-for-everyone)\n```\n\nThere are two points to address:\n1. **Markdown Formatting**: The underscore in \u201cNode.js_and Y.js\u201d may cause unintended italicization. It likely should be a space (e.g., \"Node.js and Y.js\") to ensure proper rendering.\n2. **Title Consistency**: The PR objectives mention the blog post is titled \u201cSync Engine for Everyone,\u201d while the entry text reads \u201cBuild a Synchronization Engine with Node.js and Y.js.\u201d Please verify if the entry title should exactly match the blog post title or if the current phrasing is intentional.\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and f372828cb3228b1535928c9e25dc85787b8eeb4c.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-22T17:50:48Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM6hbpxX",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (2)</summary><blockquote>\n\n<details>\n<summary>README.md (2)</summary><blockquote>\n\n`452-452`: **New Sync Engine Entry Added**\n\nThe new entry for the Node.js section is correctly added and points to the intended URL. Please verify that the title now aligns with your messaging\u2014the blog post is titled \u201cSync Engine for Everyone,\u201d while the entry currently reads \u201cBuild a Synchronization Engine with Node.js and Y.js.\u201d If consistency is desired, consider updating the title accordingly.\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n---\n\n`452-452`: **Markdown Emphasis Style Recommendation**\n\nThe static analysis tool flagged an emphasis style issue on this line (MD049). Currently, the entry uses underscores for emphasis (e.g., _Build a Synchronization Engine with Node.js and Y.js_). To align with the markdown style guidelines that prefer asterisk-based emphasis, please consider changing the underscores to asterisks.\n\n\nBelow is a suggested diff:\n```diff\n-* [**Node.js**: _Build a Synchronization Engine with Node.js and Y.js_](https://greenvitriol.com/posts/sync-engine-for-everyone)\n+* [**Node.js**: *Build a Synchronization Engine with Node.js and Y.js*](https://greenvitriol.com/posts/sync-engine-for-everyone)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro (Legacy)**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between f372828cb3228b1535928c9e25dc85787b8eeb4c and 23e8a454983174cf4c6807f0749beeecc8dc4ffb.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n452-452: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-22T22:31:31Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6O21el",
+    "number": 1389,
+    "title": "Update README.md",
+    "body": "https://github.com/POORNESH-V/ShortLinker-A-Simple-URL-Shortener\r\n\r\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\r\n\r\n## Summary by CodeRabbit\r\n\r\n- **Documentation**\r\n\t- Expanded the tutorials section with a new resource on creating a URL shortener using C++, offering guidance for users interested in web development and C++ projects.\r\n\r\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1389",
+    "createdAt": "2025-03-17T05:28:35Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "POORNESH-V"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGNiYmRlNWU0OTNhYzc1OWJiODJkODA5ZGEyMjQ0Nzk4MmUyNTZkNjE",
+            "message": "Update README.md",
+            "committedDate": "2025-03-17T05:27:46Z",
+            "author": {
+              "name": "Poornesh V",
+              "user": {
+                "login": "POORNESH-V"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6gSUBS",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`473-473`: **New Tutorial Link Addition Looks Great**  \nThe new entry for the C++ URL shortener tutorial is a valuable addition to the Tutorials section. To further enhance clarity for users, consider adding a brief description after the link that outlines what the tutorial covers or its learning objectives. This extra context can help readers quickly determine if it meets their needs.\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and cbbde5e493ac759bb82d809da22447982e256d61.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-17T05:30:23Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM6g7Mk0",
+          "state": "CHANGES_REQUESTED",
+          "body": "yo ",
+          "createdAt": "2025-03-19T19:20:56Z",
+          "author": {
+            "login": "WardVandewyngaerde"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6Oc0Hp",
+    "number": 1385,
+    "title": "Added Build Your Own Kafka",
+    "body": "Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Added a new tutorial subsection in the Tutorials area to highlight distributed systems. This update features a Java guide that offers step-by-step instructions for building a Kafka-like system, expanding the available learning resources for users interested in distributed system architectures.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1385",
+    "createdAt": "2025-03-13T06:09:46Z",
+    "closedAt": "2026-02-21T09:34:16Z",
+    "merged": true,
+    "mergedAt": "2026-02-21T09:34:16Z",
+    "additions": 3,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "buildthingsuseful"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDM2MzI2MWJlNWZiZGIyYzkwYjNjNzc4MGUxZDlhMTE0ZmVmYzc3NTM",
+            "message": "Added Build Your Own Kafka",
+            "committedDate": "2025-03-13T06:09:04Z",
+            "author": {
+              "name": "Raghav",
+              "user": {
+                "login": "buildthingsuseful"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6fx5O6",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (2)</summary><blockquote>\n\n<details>\n<summary>README.md (2)</summary><blockquote>\n\n`41-41`: **Adjust Heading Level for Consistency**  \nThe heading \"#### Build your own `Distributed Systems`\" is four levels deep, which is too steep given that the parent heading \"## Tutorials\" is at level two. To ensure proper hierarchical progression, change this heading to level three (i.e., use \"###\").  \n\n\n```diff\n-#### Build your own `Distributed Systems`\n+### Build your own `Distributed Systems`\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n41-41: Heading levels should only increment by one level at a time\nExpected: h3; Actual: h4\n\n(MD001, heading-increment)\n\n</details>\n\n</details>\n\n---\n\n`42-42`: **Standardize Emphasis Style**  \nMarkdownlint expects the use of asterisks for emphasis instead of underscores. Please update the italic formatting in the tutorial entry by replacing underscores with asterisks.  \n\n\n```diff\n-* [**Java**: _Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide_](https://github.com/buildthingsuseful/build-your-own-kafka)\n+* [**Java**: *Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide*](https://github.com/buildthingsuseful/build-your-own-kafka)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n42-42: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n42-42: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 363261be5fbdb2c90b3c7780e1d9a114fefc7753.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n41-41: Heading levels should only increment by one level at a time\nExpected: h3; Actual: h4\n\n(MD001, heading-increment)\n\n---\n\n42-42: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n42-42: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-13T06:12:03Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6OEMng",
+    "number": 1383,
+    "title": "Add tutorial: Build Your Own Git With PHP",
+    "body": "A step-by-step guide to implementing a simplified version of Git\u2019s core features like commits and managing directory structures in PHP.\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n\t- Expanded the resources by introducing a PHP guide for building Git, offering users access to an additional learning tool and broadening the range of programming languages represented.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1383",
+    "createdAt": "2025-03-10T23:05:16Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Omar-Ahmed-Elshiekh"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGM4YmZiMTVjOGUyNGU1MzE0NGY3ZTQzNTcwMzM3MjExMmYyZTUxMTM",
+            "message": "Add tutorial: Build Your Own Git With PHP",
+            "committedDate": "2025-03-10T22:50:33Z",
+            "author": {
+              "name": "Omar-Ahmed-Elshiekh",
+              "user": {
+                "login": "Omar-Ahmed-Elshiekh"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6fSTV5",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`232-233`: **Use Consistent Emphasis Markers for Markdown Formatting**\n\nThe newly added PHP resource entry currently uses underscores for italic emphasis (`_Build & Learn Git with PHP_`), but the project's markdown guidelines (as flagged by static analysis MD049) require asterisk-based emphasis. To ensure consistency, please update the entry to use asterisks.\n\n```diff\n-* [**PHP**: _Build & Learn Git with PHP_](https://omar-ahmed-elshiekh.github.io/git-php-doc-website/)\n+* [**PHP**: *Build & Learn Git with PHP*](https://omar-ahmed-elshiekh.github.io/git-php-doc-website/)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n232-232: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n232-232: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and c8bfb15c8e24e53144f7e435703372112f2e5113.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n232-232: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n232-232: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-10T23:07:33Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6N60uO",
+    "number": 1381,
+    "title": "fix: update README.md small typo",
+    "body": "\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Improved tutorial description wording for enhanced clarity.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1381",
+    "createdAt": "2025-03-10T01:31:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "s-amiour"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY0YmZmYzE2MjViY2M5NDdkODJjMjVkMjJmZmFhNTk1YTU5MGI4ZjE",
+            "message": "fix: update README.md small typo",
+            "committedDate": "2025-03-10T01:31:33Z",
+            "author": {
+              "name": "Sultan Amiour",
+              "user": {
+                "login": "s-amiour"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6fHy1y",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`472-472`: **Typo Correction Verified:**  \nThe change from \"Learns\" to \"Learn\" correctly fixes the grammatical error in the tutorial description for the TypeScript resource.  \n\n\n**Nitpick - Emphasis Style Consistency:**  \nThe static analysis hints note that underscores (`_`) are used for emphasis on this line instead of asterisks (`*`), which is the recommended style (MD049). Consider updating the emphasis to maintain consistency with the style guidelines. For example, change:\n\n```diff\n-* [**TypeScript**: _Tiny Package Manager: Learn how npm or Yarn works_](https://github.com/g-plane/tiny-package-manager)\n+* [**TypeScript**: *Tiny Package Manager: Learn how npm or Yarn works*](https://github.com/g-plane/tiny-package-manager)\n```\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n472-472: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n472-472: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and f4bffc1625bcc947d82c25d22ffaa595a590b8f1.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n472-472: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n472-472: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-10T01:34:10Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6NtTcc",
+    "number": 1379,
+    "title": "Rename README.md tousREADME/*ME",
+    "body": "[](url)",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1379",
+    "createdAt": "2025-03-07T00:13:37Z",
+    "closedAt": "2025-03-07T00:13:43Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 0,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": null,
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQzNzJkYTNiOGMxNTczMTc1MDI4OTJkZTcxZWYzZTA3NzNlMDgxYTI",
+            "message": "Rename README.md tousREADME/*ME",
+            "committedDate": "2025-03-07T00:13:23Z",
+            "author": {
+              "name": "Itsaston",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6NMm3l",
+    "number": 1375,
+    "title": "New content: Blockchain Fundamentals and Integrated Node Service",
+    "body": "### Main programming language\r\nTypescript/Javascript\r\n\r\n### Tutorial title\r\nBlockchain Fundamentals and Integrated Node Service\r\n\r\n### Tutorial URL\r\nhttps://blog.victorbona.dev/blog/blockchain-fundamentals-and-integrated-node-service\r\n\r\n### Category\r\nBlockchain / Cryptocurrency\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n  - Expanded the blockchain resources by adding a new tutorial entry titled \"Blockchain Fundamentals and Integrated Node Service,\" complete with a direct link to an in-depth blog post for those interested in the foundational aspects of blockchain technology.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1375",
+    "createdAt": "2025-03-03T19:11:15Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "vicotrbb"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDc1ZTk2NzE0M2FkMDg3Y2U2ZWI2NGNkMDk5Y2U5OTcwNWI1YTkwYTM",
+            "message": "New content: Blockchain Fundamentals and Integrated Node Service\n\nAdds a new list content under the `Blockchain` technology.",
+            "committedDate": "2025-03-03T19:08:17Z",
+            "author": {
+              "name": "Victor Bona",
+              "user": {
+                "login": "vicotrbb"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6eQJEb",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>\ud83e\uddf9 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>README.md (1)</summary><blockquote>\n\n`95-95`: **Emphasis Style Consistency:**  \nThe Markdownlint hint indicates the guideline to use asterisks for emphasis rather than underscores. In this new entry, the resource title is wrapped as `_Blockchain Fundamentals and Integrated Node Service_`. For consistency with the rest of the document and to satisfy Markdownlint (MD049), consider changing the underscores to asterisks (i.e. `*Blockchain Fundamentals and Integrated Node Service*`).\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n95-95: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n95-95: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 75e967143ad087ce6eb64cd099ce99705b5a90a3.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n95-95: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n---\n\n95-95: Emphasis style\nExpected: asterisk; Actual: underscore\n\n(MD049, emphasis-style)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-03-03T19:13:40Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6Ma67R",
+    "number": 1372,
+    "title": "Create MyX",
+    "body": "\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Chores**\n\t- Introduced an internal placeholder file to support future enhancements.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1372",
+    "createdAt": "2025-02-25T07:57:09Z",
+    "closedAt": "2025-03-04T12:23:22Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "MachidonMihai"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDgwNjllNWNlMjg1YWYzOGRiZWZjZGVmY2VlYjM5NGNmM2RmZTMxOWI",
+            "message": "Create MyX",
+            "committedDate": "2025-02-25T07:57:01Z",
+            "author": {
+              "name": "MachidonMihai",
+              "user": {
+                "login": "MachidonMihai"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6J-YSS",
+    "number": 1325,
+    "title": "Update README.md",
+    "body": "changes\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Documentation**\n\t- Updated the table of contents by changing the link text for the database section from \"Database\" to \"Databases\" for improved clarity.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1325",
+    "createdAt": "2025-02-04T11:09:30Z",
+    "closedAt": "2025-03-04T12:22:31Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Parag479"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDJkYTg0OGMyYmI1MmZkNThhZjQ0ZDBlNDg0MzU2NDIzM2NjNGU2ZjU",
+            "message": "Update README.md\n\nchanges",
+            "committedDate": "2025-02-04T11:09:07Z",
+            "author": {
+              "name": "Parag dubey",
+              "user": {
+                "login": "Parag479"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6ahlp3",
+          "state": "COMMENTED",
+          "body": "**Actionable comments posted: 1**\n\n<details>\n<summary>\ud83d\udcdc Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n<details>\n<summary>\ud83d\udce5 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 7b7d32b81907004aa3f2b79c8cb266f64bc1f43d and 2da848c2bb52fd58af44d0e4843564233cc4e6f5.\n\n</details>\n\n<details>\n<summary>\ud83d\udcd2 Files selected for processing (1)</summary>\n\n* `README.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Additional context used</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n<details>\n<summary>README.md</summary>\n\n17-17: Link fragments should be valid\nnull\n\n(MD051, link-fragments)\n\n</details>\n\n</details>\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+          "createdAt": "2025-02-04T11:11:33Z",
+          "author": {
+            "login": "coderabbitai"
+          },
+          "comments": {
+            "nodes": [
+              {
+                "id": "PRRC_kwDOB-mdhM5zsOIH",
+                "body": "_:bulb: Codebase verification_\n\n**Inconsistent Link Anchor and Link Text in README.md**\n\n- The list item currently uses `* [Database](#build-your-own-databases)` which suggests a plural reference.\n- However, the corresponding header in the file is `#### Build your own \\`Database\\`` (singular), meaning that the auto-generated anchor would likely be `#build-your-own-database` rather than `#build-your-own-databases`.\n- To satisfy markdownlint MD051 and maintain consistency, either update the header to use the plural form (i.e., change it to \"Build your own Databases\") or adjust the link's anchor and text to match the current header (e.g., `* [Database](#build-your-own-database)`).\n\n\n\n<details>\n<summary>\ud83d\udd17 Analysis chain</summary>\n\n**Link Text Consistency and Anchor Verification**\n\nThe AI summary indicates that the \"Database\" link should be renamed to \"Databases\" and the anchor updated accordingly. In the current diff, the anchor has been updated to `#build-your-own-databases`, but the link text remains as \"Database\". For consistency, consider updating the link text to \"Databases\".\n\nFor example, you might apply the following diff:\n\n```diff\n-* [Database](#build-your-own-databases)\n+* [Databases](#build-your-own-databases)\n```\n\nAdditionally, please verify that the anchor `#build-your-own-databases` correctly corresponds to the relevant section header in the document (to satisfy markdownlint MD051 regarding valid link fragments).\n\n\n\n</details>\n\n<details>\n<summary>\ud83c\udfc1 Scripts executed</summary>\n\nThe following scripts were executed for the analysis:\n\nError: No shell scripts or web queries found\n\n---\n\nScript:\n\n```shell\n#!/bin/bash\n# Check if README.md contains a section header that corresponds to the anchor #build-your-own-databases.\n# Markdown headers are case-insensitive and spaces are typically replaced by hyphens.\n# We'll search for headers that contain \"Build\" and \"Databases\" in some form.\n\necho \"Searching for a header corresponding to the 'build-your-own-databases' anchor in README.md:\"\ngrep -i -E '^(#+)\\s+.*build.*databases' README.md || echo \"No matching header found.\"\n```\n\nLength of output: 311\n\n---\n\nScript:\n\n```shell\n#!/bin/bash\n# List all headers in README.md to review if there's a section corresponding to the anchor #build-your-own-databases.\necho \"Listing all headers in README.md:\"\ngrep '^#' README.md || echo \"No headers found.\"\n```\n\nLength of output: 1172\n\n</details>\n\n<details>\n<summary>\ud83e\uddf0 Tools</summary>\n\n<details>\n<summary>\ud83e\ude9b markdownlint-cli2 (0.17.2)</summary>\n\n17-17: Link fragments should be valid\nnull\n\n(MD051, link-fragments)\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit -->",
+                "path": "README.md",
+                "position": 5,
+                "createdAt": "2025-02-04T11:11:34Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6HwfC5",
+    "number": 1318,
+    "title": "Adding the Search Engine Resource",
+    "body": "### Main programming language\r\nGoLang\r\n\r\n### Tutorial title\r\nBuilding a Web Search Engine in Go with Elasticsearch\r\n\r\n### Tutorial URL\r\nhttps://medium.com/@ravikishan63392/building-a-web-search-engine-in-go-with-elasticsearch-d56a21fe0556\r\n\r\n### Category\r\n* [ ] 3D Renderer\r\n* [ ] Augmented Reality\r\n* [ ] BitTorrent Client\r\n* [ ] Blockchain / Cryptocurrency\r\n* [ ] Bot\r\n* [ ] Command-Line Tool\r\n* [ ] Database\r\n* [ ] Docker\r\n* [ ] Emulator / Virtual Machine\r\n* [ ] Front-end Framework / Library\r\n* [ ] Game\r\n* [ ] Git\r\n* [ ] Network Stack\r\n* [ ] Neural Network\r\n* [ ] Operating System\r\n* [ ] Physics Engine\r\n* [ ] Programming Language\r\n* [ ] Regex Engine\r\n* [x] Search Engine\r\n* [ ] Shell\r\n* [ ] Template Engine\r\n* [ ] Visual Recognition System\r\n* [ ] Voxel Engine\r\n* [ ] Web Search Engine\r\n* [ ] Web Server\r\n* [ ] Uncategorized",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1318",
+    "createdAt": "2025-01-14T19:22:43Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "GodAsap"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ3MzE3OWNkMjI3ZGE2NWIwNzM5NDZjMTZlNjQwYzliYjkyYWQxNmQ",
+            "message": "Adding the Search Engine Resource\n\n### Main programming language\r\nGoLang\r\n\r\n### Tutorial title\r\nBuilding a Web Search Engine in Go with Elasticsearch\r\n\r\n### Tutorial URL\r\nhttps://medium.com/@ravikishan63392/building-a-web-search-engine-in-go-with-elasticsearch-d56a21fe0556\r\n\r\n### Category\r\n* [ ] 3D Renderer\r\n* [ ] Augmented Reality\r\n* [ ] BitTorrent Client\r\n* [ ] Blockchain / Cryptocurrency\r\n* [ ] Bot\r\n* [ ] Command-Line Tool\r\n* [ ] Database\r\n* [ ] Docker\r\n* [ ] Emulator / Virtual Machine\r\n* [ ] Front-end Framework / Library\r\n* [ ] Game\r\n* [ ] Git\r\n* [ ] Network Stack\r\n* [ ] Neural Network\r\n* [ ] Operating System\r\n* [ ] Physics Engine\r\n* [ ] Programming Language\r\n* [ ] Regex Engine\r\n* [ x] Search Engine\r\n* [ ] Shell\r\n* [ ] Template Engine\r\n* [ ] Visual Recognition System\r\n* [ ] Voxel Engine\r\n* [ ] Web Search Engine\r\n* [ ] Web Server\r\n* [ ] Uncategorized",
+            "committedDate": "2025-01-14T19:19:54Z",
+            "author": {
+              "name": "GodAsap",
+              "user": {
+                "login": "GodAsap"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6aSoT0",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-02-02T15:08:50Z",
+          "author": {
+            "login": "itsfuad"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM6bs0ie",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-02-12T14:56:38Z",
+          "author": {
+            "login": "LezardSC"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6Gzk03",
+    "number": 1311,
+    "title": "Update README.md",
+    "body": "",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1311",
+    "createdAt": "2025-01-06T10:24:49Z",
+    "closedAt": "2025-01-06T12:27:15Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Ananya-Addisu"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDk1MGNjZWRmZGNjODZjZjZkYmI0NDdiMTY0ZThmMmQyMWE1OTQ0OTc",
+            "message": "Update README.md",
+            "committedDate": "2025-01-06T10:24:28Z",
+            "author": {
+              "name": "Ananya Addisu",
+              "user": {
+                "login": "Ananya-Addisu"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6GeRZR",
+    "number": 1308,
+    "title": "Fix Python Reddit Bot link",
+    "body": "Fix one of the links of python Reddit bot in the bots section",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1308",
+    "createdAt": "2024-12-31T04:58:11Z",
+    "closedAt": "2025-01-06T16:30:47Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "Ishan-Karpe"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE3NTJhZGU4NTViZjRiMjY1NWZjMDI4M2JmNjNhZDk3YTU5MjZkNGM",
+            "message": "Update README.md\n\nFix one of the links of python Reddit bot in the bots section",
+            "committedDate": "2024-12-31T04:57:36Z",
+            "author": {
+              "name": "Ishan Karpe",
+              "user": {
+                "login": "Ishan-Karpe"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6GXS8a",
+    "number": 1307,
+    "title": "add creating WebSocket server from scratch, using only the RFC doc",
+    "body": "Adding building  WebSocket server from scratch, using only the RFC documents. I know that there is already a WebSocket tutorial, but this adds value for the following reasons:\r\n\r\n1. Its in JS, while the existing tutorial is in Ruby\r\n2. Follows the RFC doc much more closely, providing references\r\n3. A lot more elaborate, with diagrams and references\r\n4. Supports closing hanshakes, ping and pong frames, which the current tutorial does not",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1307",
+    "createdAt": "2024-12-28T19:01:55Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "AhanShankar"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGFiYzBkMThkNzQzMTA5YjAzM2FhMWQ4OGI3OTFjOWZjMDM1NWM0ZjQ",
+            "message": "add creating websocket server from scratch in JS",
+            "committedDate": "2024-12-28T18:53:55Z",
+            "author": {
+              "name": "AhanShankar",
+              "user": {
+                "login": "AhanShankar"
+              }
+            }
+          }
+        },
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGFiMzNjOTA1MGYyNzQyYTIyYzM3Njg3ZDAwZjQyY2YyMWQ5ZjBkNjY",
+            "message": "fix formatting",
+            "committedDate": "2024-12-28T19:03:13Z",
+            "author": {
+              "name": "AhanShankar",
+              "user": {
+                "login": "AhanShankar"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6dHsWL",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-02-24T05:34:05Z",
+          "author": {
+            "login": "Randomass73"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6GVfhF",
+    "number": 1306,
+    "title": "Change unacurate url",
+    "body": "Modify the url to create a reddit bot by adding a /blog/ because the older one was pointing towards a 404 page",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1306",
+    "createdAt": "2024-12-27T22:15:04Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "mathferm"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDc0NjMwOTM1ODBlMjg3MjQzY2E0ZjQxMmFlNzI3NjllNmMzZDk5NGQ",
+            "message": "Change unacurate url\n\nModify the url to create a reddit bot by adding a /blog/ because the older one was pointing towards a 404 page",
+            "committedDate": "2024-12-27T22:14:39Z",
+            "author": {
+              "name": "mathferm",
+              "user": {
+                "login": "mathferm"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6fm72r",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-03-12T09:56:08Z",
+          "author": {
+            "login": "SanchikaaaM"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6FCTdW",
+    "number": 1300,
+    "title": "docs: adds link to guide to build a TypeScript in memory LRU Cache",
+    "body": "this guide includes an implementation as a npm package and GitHub repository in TypeScript with tests and linter",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1300",
+    "createdAt": "2024-12-12T15:28:50Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "Armando284"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDEwMmFmMzNiM2ZkODYzMjIwNzU2OGY5ZTBhNTkyNjhjZjFiYWExODI",
+            "message": "docs: adds link to guide to build LRU Cache\n\nthis guide includes an implementation as a npm package and GitHub repository in TypeScript with tests and linter",
+            "committedDate": "2024-12-12T15:27:03Z",
+            "author": {
+              "name": "Armando",
+              "user": {
+                "login": "Armando284"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM6EHUMp",
+    "number": 1293,
+    "title": "Update README.md",
+    "body": "Re-create should not have a hyphen",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1293",
+    "createdAt": "2024-12-05T01:45:54Z",
+    "closedAt": "2025-01-23T00:33:38Z",
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 1,
+    "changedFiles": 1,
+    "author": {
+      "login": "bryankeating10"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGRjNmU0MjI3YjAwNTMyODdiOTZiNTA1ZTA4ODgwYWEwNjJiMDdkNWI",
+            "message": "Update README.md",
+            "committedDate": "2024-12-05T01:45:21Z",
+            "author": {
+              "name": "Bryan Keating",
+              "user": {
+                "login": "bryankeating10"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "id": "PRR_kwDOB-mdhM6WcuAk",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2024-12-27T14:19:02Z",
+          "author": {
+            "login": "wahyusa83"
+          },
+          "comments": {
+            "nodes": []
+          }
+        },
+        {
+          "id": "PRR_kwDOB-mdhM6ZEl9G",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2025-01-22T19:40:09Z",
+          "author": {
+            "login": "NJbuildsC0de"
+          },
+          "comments": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  }
+]

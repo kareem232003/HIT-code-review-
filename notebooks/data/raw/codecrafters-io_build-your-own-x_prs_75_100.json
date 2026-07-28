@@ -1,0 +1,952 @@
+[
+  {
+    "id": "PR_kwDOB-mdhM7zkClJ",
+    "number": 1891,
+    "title": "add: NES Emulator in Rust to Emulator / Virtual Machine",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #649.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1891",
+    "createdAt": "2026-07-19T15:39:40Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDAyNDViNzA3ODViMzhkYzk0Y2YxMjZlZmQ4NjRjMWI5MTZiMTM1ZjE",
+            "message": "add: NES Emulator in Rust to Emulator / Virtual Machine",
+            "committedDate": "2026-07-19T15:39:39Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkChI",
+    "number": 1890,
+    "title": "add: A from-scratch tour of Bitcoin in Python (Karpathy) to Blockchain",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #641.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1890",
+    "createdAt": "2026-07-19T15:39:34Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQyNmY1YTcwYzdiNGQ5YWMwNmM4NWFhNjE5MWQ3NjE2YWU1NzMyOGQ",
+            "message": "add: A from-scratch tour of Bitcoin in Python (Karpathy) to Blockchain",
+            "committedDate": "2026-07-19T15:39:33Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zkCeC",
+    "number": 1889,
+    "title": "add: Tiny Raycaster (ssloy, C++) to 3D Renderer",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #569.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is appended at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1889",
+    "createdAt": "2026-07-19T15:39:30Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNiN2EyZGUxOTVkY2Q1YmQ2NzcwZmFjZTBlODYwZGE1YjZmNDA3OWI",
+            "message": "add: Tiny Raycaster (ssloy, C++) to 3D Renderer",
+            "committedDate": "2026-07-19T15:39:29Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj1Rw",
+    "number": 1888,
+    "title": "add: Zig posts (LewisGaul) to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #909.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1888",
+    "createdAt": "2026-07-19T15:19:53Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDkyMzUxNTA2ODllOWFmMWRjNmZjOWIyMTMyMjVlODk2ZjFmM2Y0OGE",
+            "message": "add: Zig posts (LewisGaul) to Uncategorized",
+            "committedDate": "2026-07-19T15:19:52Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj1ON",
+    "number": 1887,
+    "title": "add: compilerXpress webserver-compiler (Node) to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1018.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1887",
+    "createdAt": "2026-07-19T15:19:48Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGUxMDZkZTI3NGZmMGNjNWQ4Y2NkNmU3ODU2YzYyNGIwNzY0Zjg3ZWI",
+            "message": "add: compilerXpress webserver-compiler (Node) to Uncategorized",
+            "committedDate": "2026-07-19T15:19:47Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj1Kr",
+    "number": 1886,
+    "title": "add: HTTPS Proxy Server in C++ to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1312.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1886",
+    "createdAt": "2026-07-19T15:19:43Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNmNWYxODA0OWU3MDRkMjIxNDk4MmQ0YjlhODAxOTY3ODhmNDY1Nzg",
+            "message": "add: HTTPS Proxy Server in C++ to Uncategorized",
+            "committedDate": "2026-07-19T15:19:42Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj1G-",
+    "number": 1885,
+    "title": "add: miniature-GPT (Build your own GPT, Python) to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #760.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1885",
+    "createdAt": "2026-07-19T15:19:38Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDNiMWVmNjZkNGQ2ZGY1YTA5MzU5MTRmZWU5ODhmNmE3ZTE1MTRiMzk",
+            "message": "add: miniature-GPT (Build your own GPT, Python) to Uncategorized",
+            "committedDate": "2026-07-19T15:19:37Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj1DJ",
+    "number": 1884,
+    "title": "add: Own-IPFS-Service to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1450.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1884",
+    "createdAt": "2026-07-19T15:19:32Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQyOTgwNjFiMjc5YjIyOGY0NTdiODdlNzdkNDU0Nzg1NDM3N2JiZmQ",
+            "message": "add: Own-IPFS-Service to Uncategorized",
+            "committedDate": "2026-07-19T15:19:31Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj0_V",
+    "number": 1883,
+    "title": "add: Zero-Knowledge file sharing (FileShot) to Uncategorized",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1679 / #1680.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1883",
+    "createdAt": "2026-07-19T15:19:27Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGZlMWY0NjUwMTFiODk5ZjFjNzIxZWJiZTU1ZTBlNDhlZWJkNWVkZTQ",
+            "message": "add: Zero-Knowledge file sharing (FileShot) to Uncategorized",
+            "committedDate": "2026-07-19T15:19:26Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj07q",
+    "number": 1882,
+    "title": "add: yaccgo (Build your Own yacc, Go) to Programming Language",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #685.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1882",
+    "createdAt": "2026-07-19T15:19:22Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDZiNmIwNGNhN2JmMzVkN2FlZGJiZjM5YmYzNTg5ZDc1OWJiZmRmNjg",
+            "message": "add: yaccgo (Build your Own yacc, Go) to Programming Language",
+            "committedDate": "2026-07-19T15:19:20Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj04H",
+    "number": 1881,
+    "title": "add: shell-tutorial (UNIX shell in C) to Shell",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #708.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1881",
+    "createdAt": "2026-07-19T15:19:17Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDg1NGM5ODlkNGQ1MmI2MmU4NWUzNmQ3YjgzMjhiY2ZhZDRiZWZkZTU",
+            "message": "add: shell-tutorial (UNIX shell in C) to Shell",
+            "committedDate": "2026-07-19T15:19:15Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj008",
+    "number": 1880,
+    "title": "add: WebRTC Nuts and Bolts (Go) to Network Stack",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #738.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1880",
+    "createdAt": "2026-07-19T15:19:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGM5NmNlYTJlNGIwMjAyZjIyMjI2ZjQyODBkMThhYzYwMjUyMWJmNDI",
+            "message": "add: WebRTC Nuts and Bolts (Go) to Network Stack",
+            "committedDate": "2026-07-19T15:19:11Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj0xO",
+    "number": 1879,
+    "title": "add: SQLToy (SQL DB in JS) to Database",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #779.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1879",
+    "createdAt": "2026-07-19T15:19:07Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDFiOGZmNTk5YWM4ZDg3ZjViNjBlZjRjZGE3NGRjODgxNmU3MWMzODc",
+            "message": "add: SQLToy (SQL DB in JS) to Database",
+            "committedDate": "2026-07-19T15:19:06Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj0uI",
+    "number": 1878,
+    "title": "add: Java Web Server to Web Server",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #642.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1878",
+    "createdAt": "2026-07-19T15:19:02Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDQzZmQ1ZjRmY2JkNmQ0NmMwNGNkZWZkMTE4ZTMzYWY0NDEwMjQ2NTI",
+            "message": "add: Java Web Server to Web Server",
+            "committedDate": "2026-07-19T15:19:01Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj0qk",
+    "number": 1877,
+    "title": "add: EaZyGrad deep learning library to Neural Network",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1719.\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1877",
+    "createdAt": "2026-07-19T15:18:57Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhjMGM1MTRlNDNjMzU1MGQ0MWM5MTJiNDgxMTQyN2Q2OTEyNjdmNjk",
+            "message": "add: EaZyGrad deep learning library to Neural Network",
+            "committedDate": "2026-07-19T15:18:55Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zj0mf",
+    "number": 1876,
+    "title": "add: minbpe (Karpathy GPT tokenizer) to AI Model",
+    "body": "Adds a curated tutorial entry per issue request.\n\nCloses #1765 (tokenizer half; RAG substring overlaps existing langchain entry, left to avoid dup).\n\nEntry follows the README `* *[Lang]* _Title_` convention and is inserted at the end of the appropriate section. Link verified reachable. Maintainer can modify.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1876",
+    "createdAt": "2026-07-19T15:18:51Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 2,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDhlNGYwMjczNTEwZTcwN2ZkYzY4YzkwM2YzZjg0NmM2NmM0NmNlZjY",
+            "message": "add: minbpe (Karpathy GPT tokenizer) to AI Model",
+            "committedDate": "2026-07-19T15:18:49Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjtmQ",
+    "number": 1875,
+    "title": "fix: add missing Distributed Systems entry to TOC",
+    "body": "Adds the missing **Distributed Systems** entry to the README table of contents (closes #1750, addresses #1755).\n\nThe `#### Build your own \\`Distributed Systems\\`` section exists in the body but was absent from the top TOC, so readers couldn't jump to it. The anchor `#build-your-own-distributed-systems` matches GitHub's slug for that heading exactly. Inserted in section order (after 3D Renderer, before AI Model).",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1875",
+    "createdAt": "2026-07-19T15:08:23Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGRhMzA3MDM2OTljN2FlN2MxYWQ4NDM4YjUwMDg5MWUxMjBlYWE4NzU",
+            "message": "fix: add missing Distributed Systems entry to README table of contents",
+            "committedDate": "2026-07-19T15:08:21Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjr6S",
+    "number": 1874,
+    "title": "add: Neural Network from scratch in C++, NN&DL, and Haskell NN",
+    "body": "Adds three from-scratch Neural Network tutorials to the `Neural Network` section:\n\n1. **C++** \u2014 Neural Network from scratch in C++ (issue #1170). Repo reachable (HTTP 200).\n2. **Various** \u2014 Michael Nielsen's *Neural Networks and Deep Learning* (issue #866), the classic free book. Page reachable (HTTP 200).\n3. **Haskell** \u2014 Practical Dependent Types in Haskell: Type-Safe Neural Networks (issue #781). Page reachable (HTTP 200).\n\nAll three are guided, library-light builds teaching NN internals. Added after the existing NN entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1874",
+    "createdAt": "2026-07-19T15:05:50Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 3,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDdjNTExNTIwZjUwYzAzNDJmZThkZjNhYTMxNDVlZDNjYTVjYWYxYWQ",
+            "message": "add: Neural Network from scratch in C++, NN&DL, and Haskell NN",
+            "committedDate": "2026-07-19T15:05:49Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjqeL",
+    "number": 1873,
+    "title": "fix: update 6 dead/broken README links",
+    "body": "Consolidated fix for 6 dead/broken links found by re-auditing the current README (2026-07-19):\n\n1. **Roguelike (JS Game)** \u2014 `gamedevelopment.tutsplus.com` rebranded to `code.tutsplus.com` (live).\n2. **Custom Physics Engine (C++)** \u2014 same `gamedevelopment.tutsplus.com` \u2192 `code.tutsplus.com` rebrand (live).\n3. **Template Engine (Ruby)** \u2014 `bits.citrusbyte.com` domain dead (expired SSL); replaced with Wayback snapshot (200).\n4. **How X Window Managers Work (C++)** \u2014 `seasonofcode.com` domain dead; author moved it to live `jichu4n.com` (200).\n5. **BYTEPATH (Lua)** \u2014 `github.com/SSYGEN/blog/issues/30` 404 (repo gone); replaced with Wayback snapshot (200).\n6. **Build your own Git plugin (Python)** \u2014 `joshburns-xyz.vercel.app` 404; replaced with Wayback snapshot (200).\n\nEach replacement URL was verified reachable (HTTP 200) before submission. Closes the link-rot surfaced in issues #1787/#1781 (tutsplus), #1687 (citrusbyte), #1801 (seasonofcode).",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1873",
+    "createdAt": "2026-07-19T15:03:44Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 6,
+    "deletions": 6,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDlhZjMyNjA3NGIwMWY2ZTlkNzk1ZjU3MDkyMmIyNTZlM2Q3MGViMTU",
+            "message": "fix: update 6 dead/broken README links (tutsplus rebrand, citrusbyte, seasonofcode, SSYGEN, joshburns)",
+            "committedDate": "2026-07-19T15:03:43Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjaC5",
+    "number": 1872,
+    "title": "add: Python C compiler to LLVM (ecco) (Programming Language)",
+    "body": "Adds a from-scratch C compiler (Python \u2192 LLVM) tutorial to the `Programming Language` section (issue #882).\n\nWhy it fits: a guided, library-light compiler build \u2014 distinct from the existing C interprets-C entry. It re-implements DoctorWkt/acwj's approach in approachable Python and targets LLVM for safer/faster binaries. Repo reachable (HTTP 200). Added at the end of the Programming Language section.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1872",
+    "createdAt": "2026-07-19T14:39:12Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDE0NDAxMTQzMmRkNmQwYTk5MTgwYWI1MGJmYTM4NDYwNTI3YWEwMTc",
+            "message": "add: Python C compiler to LLVM (ecco) (Programming Language)",
+            "committedDate": "2026-07-19T14:39:11Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjYnf",
+    "number": 1871,
+    "title": "add: Build a Lua interpreter in Rust (Programming Language)",
+    "body": "Adds a from-scratch Lua interpreter tutorial (Rust) to the `Programming Language` section (issue #920).\n\nWhy it fits: a guided, library-light build of a language interpreter from scratch. Page reachable (HTTP 200). Added after the existing Rust Programming Language entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1871",
+    "createdAt": "2026-07-19T14:37:06Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGVmOTA4ZDRmM2U3N2IyMzQ4ZDdmNThkNzkxZWMwMWJjYzkyZWZiOTk",
+            "message": "add: Build a Lua interpreter in Rust (Programming Language)",
+            "committedDate": "2026-07-19T14:37:05Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjXHs",
+    "number": 1870,
+    "title": "add: How to create a Matrix bot (Bot)",
+    "body": "Adds a from-scratch Matrix bot tutorial (Go) to the `Bot` section (issue #607).\n\nWhy it fits: a guided build of a chat bot from scratch (no bot framework glue). The linked walkthrough uses Go. Page reachable (HTTP 200). Added after the existing Bot entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1870",
+    "createdAt": "2026-07-19T14:34:48Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGExYzU2ODRhMmE0ZGI0MThhMTgzZjFkODRmNTQ3ZGIxNjM5OTA5MGY",
+            "message": "add: How to create a Matrix bot (Bot)",
+            "committedDate": "2026-07-19T14:34:46Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjWSn",
+    "number": 1869,
+    "title": "add: Verlet physics engine in JavaScript (Physics Engine)",
+    "body": "Adds a from-scratch Verlet physics engine tutorial (JavaScript) to the `Physics Engine` section (issue #454).\n\nWhy it fits: a guided, library-free build of a real-time physics integrator \u2014 no engine glue. Page reachable (HTTP 200). Added after the existing JavaScript Physics Engine entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1869",
+    "createdAt": "2026-07-19T14:33:33Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKDUzZGQyYzFkZjRhYjdiN2MzNGQ0ZmMxNGRlNDk1MTAzM2ViZTZhMTI",
+            "message": "add: Verlet physics engine in JavaScript (Physics Engine)",
+            "committedDate": "2026-07-19T14:33:31Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjU8y",
+    "number": 1868,
+    "title": "add: Build your own Tor hidden service (Web Server)",
+    "body": "Adds a from-scratch Tor hidden service tutorial (PHP) to the `Web Server` section (issue #1704).\n\nWhy it fits: a guided, library-light build of a hidden service \u2014 a server reachable over Tor \u2014 which belongs under Web Server (the submitter's 3D Renderer checkbox was a mis-tag). Repo reachable (HTTP 200). Added after the existing Web Server entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1868",
+    "createdAt": "2026-07-19T14:31:35Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGY1NzRhNGE3NmM2N2QwY2MwNDlkNjM1M2I0OTU5MGY5ZTBhOGFiMmU",
+            "message": "add: Build your own Tor hidden service (Web Server)",
+            "committedDate": "2026-07-19T14:31:34Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "PR_kwDOB-mdhM7zjUbB",
+    "number": 1867,
+    "title": "add: Ethernet frame analyzer in Python (Network Stack)",
+    "body": "Adds a from-scratch Ethernet frame analyzer (Python, raw sockets at the Data Link Layer) to the `Network Stack` section (issue #1604).\n\nWhy it fits: a guided, library-free build that teaches low-level frame capture and OSI Layer 2 parsing directly. Repo reachable (HTTP 200). Added after the existing Network Stack entries.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x/pull/1867",
+    "createdAt": "2026-07-19T14:30:48Z",
+    "closedAt": null,
+    "merged": false,
+    "mergedAt": null,
+    "additions": 1,
+    "deletions": 0,
+    "changedFiles": 1,
+    "author": {
+      "login": "dsitmilis"
+    },
+    "labels": {
+      "nodes": []
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "id": "C_kwDOB-mdhNoAKGQ4Y2Y1NTBlMThmNGYxNjAxZGNlMmVjZWE2NDQwYjNhNzk5NTZiZjA",
+            "message": "add: Ethernet frame analyzer in Python (Network Stack)",
+            "committedDate": "2026-07-19T14:30:46Z",
+            "author": {
+              "name": "dompak",
+              "user": null
+            }
+          }
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": []
+    }
+  }
+]
