@@ -124,7 +124,7 @@ class PromptBuilder:
             "Respond ONLY with a valid JSON object matching the following structure:\n"
             "{\n"
             '  "prediction": "MERGED" or "REJECTED",\n'
-            '  "confidence": 0.0 to 1.0,\n'
+            '  "confidence": float between 0.05 and 0.95 representing your continuous probability certainty of this prediction,\n'
             '  "reasoning": "Detailed technical explanation for your prediction",\n'
             '  "generated_comment": "Constructive code review suggestion for the author"\n'
             "}\n"

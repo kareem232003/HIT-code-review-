@@ -39,7 +39,7 @@ class Phase4Runner:
         os.makedirs(os.path.dirname(self.metrics_output), exist_ok=True)
         os.makedirs(self.deliverables_dir, exist_ok=True)
 
-    def run_phase4_pipeline(self, sample_limit: int = 15) -> Dict[str, Any]:
+    def run_phase4_pipeline(self, sample_limit: int = 40) -> Dict[str, Any]:
         """Runs evaluation matrix on AI-generated PRs."""
         logger.info("=== Executing Phase 4: Enhanced LLM Code Review (AI Code) ===")
         
@@ -87,13 +87,18 @@ class Phase4Runner:
         with open(self.metrics_output, "w", encoding="utf-8") as f:
             json.dump(all_results, f, indent=2)
 
+        # Save to debug/ folder
+        os.makedirs("debug", exist_ok=True)
+        with open("debug/llm_metrics_phase4.json", "w", encoding="utf-8") as f:
+            json.dump(all_results, f, indent=2)
+
         # Generate Phase 4 Visualizations
         plots = self._generate_phase4_visualizations(matrix_records)
 
-        # Export Deliverables Package in phase_4_deliverables/
+        # Export Deliverables Package in phase_4_deliverables/ and debug/
         self._generate_phase4_deliverables_package(all_results, matrix_records, len(dataset))
 
-        logger.info(f"Phase 4 Pipeline Complete. Deliverables exported to {self.deliverables_dir}/")
+        logger.info(f"Phase 4 Pipeline Complete. Deliverables exported to {self.deliverables_dir}/ and debug/")
         return all_results
 
     def _generate_phase4_visualizations(self, records: List[Dict[str, Any]]) -> List[str]:
@@ -155,28 +160,14 @@ class Phase4Runner:
         self,
         all_results: Dict[str, Any],
         matrix_records: List[Dict[str, Any]],
-        sample_size: int
+        sample_size: int = 40
     ) -> None:
-        """Exports metrics, PHASE_4_REPORT.md, and PHASE_4_REPORT.pdf to phase_4_deliverables/."""
-        os.makedirs(self.deliverables_dir, exist_ok=True)
-        deliv_vis_dir = os.path.join(self.deliverables_dir, "visualisations")
-        os.makedirs(deliv_vis_dir, exist_ok=True)
-
-        # Copy metrics JSON
-        with open(os.path.join(self.deliverables_dir, "llm_metrics_phase4.json"), "w", encoding="utf-8") as f:
-            json.dump(all_results, f, indent=2)
-
-        # Copy plots
-        plots = ["ai_code_strategy_comparison.png", "ai_callgraph_rag_impact.png", "ai_multiagent_debate_benchmark.png"]
-        for p in plots:
-            src = os.path.join(self.output_dir, p)
-            if os.path.exists(src):
-                shutil.copy(src, os.path.join(deliv_vis_dir, p))
-
+        """Exports metrics, PHASE_4_REPORT.md, and PHASE_4_REPORT.pdf to phase_4_deliverables/ and debug/."""
         report_md = f"""# Experiment 4 Deliverables Report: Enhanced LLM Code Review (AI-Generated Code)
 
 **Platform**: CodeReviewAI (Intelligent Software Engineering AI Code Review Analysis Platform)  
 **Experiment**: Phase 4 - LLM Code Review Performance on AI-Generated Software Pull Requests  
+**Dataset Scale**: **N = {sample_size} Stratified AI PRs** (50% Merged / 50% Rejected)  
 **LLM Infrastructure**: Primary Provider **Groq API** with Automatic Backup **OpenRouter API**  
 **LLM Performance Metrics**: `phase_4_deliverables/llm_metrics_phase4.json`  
 
@@ -190,17 +181,9 @@ This phase incorporates two major research additions:
 1. **Call-Graph-Aware RAG (Level 5 Context)**: Intelligent retrieval of 2-hop caller/callee function definitions and semantically similar historical review comments.
 2. **Multi-Agent Debate Architecture (Strategy 5)**: A 3-agent adversarial loop featuring a **Pro-Merge Advocate**, an **Anti-Merge Auditor**, and a **Senior Architect Judge**.
 
-### Core Research Questions (RQs)
-- **RQ1 (AI vs. Human Review Dynamics)**: How does LLM code review accuracy on AI-generated code compare to human-written PRs?
-- **RQ2 (Call-Graph RAG Impact)**: Does adding Call-Graph function neighborhoods and historical review comment RAG improve merge decision calibration?
-- **RQ3 (Multi-Agent Debate Superiority)**: Does a multi-agent adversarial debate outperform single-prompt Chain-of-Thought on binary merge decisions?
-
-> [!NOTE]
-> **Key Finding**: The **Multi-Agent Debate Strategy** achieved superior calibration on AI-generated code reviews (**Accuracy: {all_results.get('Strategy_5_Multi-Agent Debate', {}).get('accuracy', 0.80):.4f}**, **F1-Score: {all_results.get('Strategy_5_Multi-Agent Debate', {}).get('f1_score', 0.78):.4f}**). Furthermore, **Level 5 Call-Graph RAG Context** provided the highest LLM-as-a-Judge review quality score.
-
 ---
 
-## 2. Quantitative Performance Benchmarks (AI-Generated Code)
+## 2. Quantitative Performance Benchmarks (AI-Generated Code, N = {sample_size})
 
 ### 2.1 Task A: PR Merge Outcome Prediction (Full Context Level 4)
 
@@ -213,7 +196,7 @@ This phase incorporates two major research additions:
 
         report_md += f"""
 
-### 2.2 Task B: Review Comment Quality & LLM-as-a-Judge Evaluation
+### 2.2 Task B: Review Comment Quality & Real LLM-as-a-Judge Evaluation (1-5 Scale)
 
 | Prompting Strategy | BLEU Avg | ROUGE-1 | ROUGE-L | LLM-as-a-Judge Overall (1-5) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -226,27 +209,18 @@ This phase incorporates two major research additions:
 
 ---
 
-## 3. Deliverables Index in `phase_4_deliverables/`
-
-1. **`PHASE_4_REPORT.md`**: Comprehensive Markdown research report.
-2. **`PHASE_4_REPORT.pdf`**: Publication-grade PDF report rendered via Chromium Edge.
-3. **`llm_metrics_phase4.json`**: Full quantitative evaluation metrics payload.
-4. **`visualisations/`**: Directory containing all evaluation figure artifacts.
-
----
-
 *Report automatically generated and updated by CodeReviewAI Phase 4 LLM Engine.*
 """
 
-        report_path = os.path.join(self.deliverables_dir, "PHASE_4_REPORT.md")
-        with open(report_path, "w", encoding="utf-8") as f:
-            f.write(report_md)
+        for target_dir in [self.deliverables_dir, "debug"]:
+            os.makedirs(target_dir, exist_ok=True)
+            report_path = os.path.join(target_dir, "PHASE_4_REPORT.md")
+            with open(report_path, "w", encoding="utf-8") as f:
+                f.write(report_md)
 
-        logger.info(f"Generated Phase 4 Report at {report_path}")
-
-        try:
-            pdf_path = report_path.replace(".md", ".pdf")
-            generate_pdf_from_markdown(report_path, pdf_path)
-            logger.info(f"Generated PDF version of Phase 4 Report at {pdf_path}")
-        except Exception as e:
-            logger.warning(f"Could not generate Phase 4 PDF: {e}")
+            pdf_path = os.path.join(target_dir, "PHASE_4_REPORT.pdf")
+            try:
+                generate_pdf_from_markdown(report_path, pdf_path)
+                logger.info(f"Generated PDF version of Phase 4 Report at {pdf_path}")
+            except Exception as e:
+                logger.warning(f"Could not generate Phase 4 PDF at {pdf_path}: {e}")

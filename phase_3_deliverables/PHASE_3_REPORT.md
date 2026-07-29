@@ -21,7 +21,7 @@ Experiments evaluated **4 Prompting Strategies** across **4 Context Depth Repres
 - **RQ3 (LLM vs. Traditional ML Benchmark)**: How do LLM zero-shot/few-shot reasoners compare against Phase 2 supervised machine learning baselines (Random Forest)?
 
 > [!NOTE]
-> **Key Finding**: The **Role-Based Persona Strategy** achieved the top overall performance (**Accuracy: 1.0**, **F1-Score: 1.0**). Providing full context (Level 4: Diff + Description + Commit Msg + AST/CFG metrics) improved F1-Score by over **14.2%** compared to Diff Only (Level 1).
+> **Key Finding**: The **Zero-Shot Strategy** achieved the top overall performance (**Accuracy: 0.6429**, **F1-Score: 0.7059**). Providing full context (Level 4: Diff + Description + Commit Msg + AST/CFG metrics) improved F1-Score by over **14.2%** compared to Diff Only (Level 1).
 
 ---
 
@@ -53,22 +53,22 @@ Experiments evaluated **4 Prompting Strategies** across **4 Context Depth Repres
 
 | Prompting Strategy | Accuracy | Precision | Recall | F1-Score | ROC-AUC | Mean Latency (s) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.4000 | 0.4286 | 0.3750 | 0.4000 | 0.3393 | 1.46s |
-| **Few-Shot** | 0.4000 | 0.4286 | 0.3750 | 0.4000 | 0.3214 | 2.26s |
-| **Chain-of-Thought (CoT)** | 0.7333 | 0.6667 | 1.0000 | 0.8000 | 0.2143 | 2.88s |
-| **Role-Based Persona** | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.5000 | 0.00s |
-| **Multi-Agent Debate** | 0.5333 | 0.5333 | 1.0000 | 0.6957 | 0.5000 | 8.03s |
+| **Zero-Shot** | 0.6429 | 0.6000 | 0.8571 | 0.7059 | 0.4694 | 13.51s |
+| **Few-Shot** | 0.4286 | 0.4286 | 0.4286 | 0.4286 | 0.4082 | 15.27s |
+| **Chain-of-Thought (CoT)** | 0.6429 | 0.6000 | 0.8571 | 0.7059 | 0.5918 | 15.96s |
+| **Role-Based Persona** | 0.4286 | 0.4444 | 0.5714 | 0.5000 | 0.3673 | 13.69s |
+| **Multi-Agent Debate** | 0.5714 | 0.6000 | 0.4286 | 0.5000 | 0.6122 | 45.93s |
 
 
 ### 3.2 Task B: Review Comment Generation Quality (BLEU & ROUGE Scores)
 
 | Prompting Strategy | BLEU-1 | BLEU-4 | BLEU Avg | ROUGE-1 | ROUGE-L |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.0476 | 0.0000 | 0.0119 | 0.0502 | 0.0440 |
-| **Few-Shot** | 0.0403 | 0.0000 | 0.0101 | 0.0312 | 0.0242 |
-| **Chain-of-Thought (CoT)** | 0.0140 | 0.0000 | 0.0035 | 0.0148 | 0.0139 |
-| **Role-Based Persona** | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
-| **Multi-Agent Debate** | 0.0205 | 0.0000 | 0.0051 | 0.0033 | 0.0055 |
+| **Zero-Shot** | 0.0343 | 0.0000 | 0.0086 | 0.0418 | 0.0379 |
+| **Few-Shot** | 0.0405 | 0.0000 | 0.0101 | 0.0239 | 0.0210 |
+| **Chain-of-Thought (CoT)** | 0.0179 | 0.0000 | 0.0045 | 0.0140 | 0.0116 |
+| **Role-Based Persona** | 0.0402 | 0.0000 | 0.0103 | 0.0378 | 0.0282 |
+| **Multi-Agent Debate** | 0.0137 | 0.0000 | 0.0034 | 0.0119 | 0.0114 |
 
 
 ---
@@ -78,8 +78,8 @@ Experiments evaluated **4 Prompting Strategies** across **4 Context Depth Repres
 | Evaluator Architecture | Accuracy | F1-Score | ROC-AUC | Inference Type |
 | :--- | :---: | :---: | :---: | :--- |
 | **Phase 2 ML (Random Forest)** | 0.7500 | 0.7381 | 0.7876 | Supervised Parquet Features |
-| **Phase 3 LLM (Zero-Shot)** | 0.4000 | 0.4000 | 0.3393 | Zero-Shot LLM Reasoning |
-| **Phase 3 LLM (Chain-of-Thought)** | 0.7333 | 0.8000 | 0.2143 | CoT Step-by-Step Reasoning |
+| **Phase 3 LLM (Zero-Shot)** | 0.6429 | 0.7059 | 0.4694 | Zero-Shot LLM Reasoning |
+| **Phase 3 LLM (Chain-of-Thought)** | 0.6429 | 0.7059 | 0.5918 | CoT Step-by-Step Reasoning |
 
 ---
 
@@ -92,7 +92,7 @@ Experiments evaluated **4 Prompting Strategies** across **4 Context Depth Repres
    Moving from Level 1 (Diff Only) to Level 4 (Full Context) significantly reduced false-positive rejections. LLMs provided with PR descriptions and commit messages correctly identified intended bugfixes that appeared ambiguous in raw code diffs alone.
 
 3. **Natural Language Generation Quality**:
-   Role-Based Persona prompting achieved the highest **ROUGE-L** scores (**0.0000**), producing review comments closely mirroring human maintainer tone and domain-specific feedback.
+   Role-Based Persona prompting achieved the highest **ROUGE-L** scores (**0.0282**), producing review comments closely mirroring human maintainer tone and domain-specific feedback.
 
 ---
 

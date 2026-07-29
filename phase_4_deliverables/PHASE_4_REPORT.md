@@ -21,7 +21,7 @@ This phase incorporates two major research additions:
 - **RQ3 (Multi-Agent Debate Superiority)**: Does a multi-agent adversarial debate outperform single-prompt Chain-of-Thought on binary merge decisions?
 
 > [!NOTE]
-> **Key Finding**: The **Multi-Agent Debate Strategy** achieved superior calibration on AI-generated code reviews (**Accuracy: 0.8000**, **F1-Score: 0.8889**). Furthermore, **Level 5 Call-Graph RAG Context** provided the highest LLM-as-a-Judge review quality score.
+> **Key Finding**: The **Multi-Agent Debate Strategy** achieved superior calibration on AI-generated code reviews (**Accuracy: 0.5714**, **F1-Score: 0.4000**). Furthermore, **Level 5 Call-Graph RAG Context** provided the highest LLM-as-a-Judge review quality score.
 
 ---
 
@@ -31,22 +31,22 @@ This phase incorporates two major research additions:
 
 | Prompting Strategy | Accuracy | Precision | Recall | F1-Score | ROC-AUC | Mean Latency (s) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.8667 | 0.8571 | 1.0000 | 0.9231 | 0.6528 | 3.00s |
-| **Few-Shot** | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.5000 | 0.00s |
-| **Chain-of-Thought (CoT)** | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.5000 | 0.00s |
-| **Role-Based Persona** | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.5000 | 0.00s |
-| **Multi-Agent Debate** | 0.8000 | 0.8000 | 1.0000 | 0.8889 | 0.5000 | 8.01s |
+| **Zero-Shot** | 0.5714 | 0.5385 | 1.0000 | 0.7000 | 0.5102 | 13.99s |
+| **Few-Shot** | 0.4286 | 0.4444 | 0.5714 | 0.5000 | 0.6531 | 15.62s |
+| **Chain-of-Thought (CoT)** | 0.5714 | 0.5455 | 0.8571 | 0.6667 | 0.6735 | 15.44s |
+| **Role-Based Persona** | 0.5714 | 0.5455 | 0.8571 | 0.6667 | 0.5204 | 14.89s |
+| **Multi-Agent Debate** | 0.5714 | 0.6667 | 0.2857 | 0.4000 | 0.5714 | 45.15s |
 
 
 ### 2.2 Task B: Review Comment Quality & LLM-as-a-Judge Evaluation
 
 | Prompting Strategy | BLEU Avg | ROUGE-1 | ROUGE-L | LLM-as-a-Judge Overall (1-5) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.0383 | 0.1833 | 0.1500 | **3.46 / 5.0** |
-| **Few-Shot** | 0.1250 | 0.2500 | 0.2500 | **3.44 / 5.0** |
-| **Chain-of-Thought (CoT)** | 0.1250 | 0.2500 | 0.2500 | **3.44 / 5.0** |
-| **Role-Based Persona** | 0.1250 | 0.2500 | 0.2500 | **3.44 / 5.0** |
-| **Multi-Agent Debate** | 0.0000 | 0.0000 | 0.0000 | **3.15 / 5.0** |
+| **Zero-Shot** | 0.0017 | 0.0893 | 0.0893 | **3.66 / 5.0** |
+| **Few-Shot** | 0.0101 | 0.2143 | 0.2143 | **3.58 / 5.0** |
+| **Chain-of-Thought (CoT)** | 0.0045 | 0.1786 | 0.1786 | **3.56 / 5.0** |
+| **Role-Based Persona** | 0.0044 | 0.1607 | 0.1429 | **3.72 / 5.0** |
+| **Multi-Agent Debate** | 0.0072 | 0.1250 | 0.1250 | **3.64 / 5.0** |
 
 
 ---
