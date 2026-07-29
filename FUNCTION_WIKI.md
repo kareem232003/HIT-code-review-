@@ -137,14 +137,71 @@ This document catalogs all core functions in `CodeReviewAI`. Every major functio
 
 ---
 
+## Feature Extraction
+
+### `compute_ast_features`
+- **Location**: `src/features/extraction.py`
+- **Purpose**: Parses Python code diff snippets using `ast` / `tree-sitter` fallback to extract total node count and maximum AST tree depth.
+- **Parameters**:
+  - `code_snippet` (`str`): Python code string.
+- **Return Values**: `Dict[str, int]` containing `ast_node_count` and `ast_depth`.
+- **Dependencies**: `ast`.
+- **Example Usage**:
+  ```python
+  stats = compute_ast_features("def add(a, b):\n return a + b\n")
+  ```
+
+### `compute_cfg_features`
+- **Location**: `src/features/extraction.py`
+- **Purpose**: Constructs a Control Flow Graph (CFG) using `networkx` to calculate nodes, edges, and cyclomatic graph complexity.
+- **Parameters**:
+  - `code_snippet` (`str`): Code snippet string.
+- **Return Values**: `Dict[str, int]` containing `cfg_node_count`, `cfg_edge_count`, `cfg_complexity`.
+- **Dependencies**: `networkx`.
+
+### `build_feature_dataframe`
+- **Location**: `src/features/extraction.py`
+- **Purpose**: Transforms raw PR records into a 19-dimensional tabular DataFrame with AST, CFG, modification, textual, and indicator features.
+- **Parameters**:
+  - `pr_records` (`List[Dict[str, Any]]`): List of pull request record dictionaries.
+- **Return Values**: `pd.DataFrame`.
+
+---
+
+## ML Trainer & Pipeline
+
+### `run_training_pipeline`
+- **Location**: `src/phase2_ml/trainer.py`
+- **Purpose**: Loads feature vectors, filters human-written PRs, trains Random Forest, SVM, and Logistic Regression models, evaluates baseline performance metrics (Accuracy, Precision, Recall, F1, ROC-AUC), computes explainability rankings, generates 5 statistical plots, and exports the complete deliverables package to `phase_2_deliverables/`.
+- **Parameters**:
+  - `filter_human_only` (`bool`): Whether to filter out AI-generated PRs (default `True`).
+- **Return Values**: `Dict[str, Any]` metrics evaluation dictionary.
+
+---
+
 ## ML Explainer
 
 ### `get_global_feature_importance`
 - **Location**: `src/explainability/ml_explainer.py`
-- **Purpose**: Calculates feature importance percentages for Random Forest models and returns a ranked dataframe.
+- **Purpose**: Calculates Random Forest Gini feature importances and returns a ranked dataframe with percentage weights.
 - **Parameters**: None.
 - **Return Values**: `pd.DataFrame` containing `feature`, `importance`, `percentage`.
 - **Dependencies**: `scikit-learn`, `pandas`.
+
+### `explain_pr_prediction`
+- **Location**: `src/explainability/ml_explainer.py`
+- **Purpose**: Provides local instance transparency explanation for a single PR feature vector, identifying top positive and penalizing driving features.
+- **Parameters**:
+  - `pr_features` (`Dict[str, float]`): Single PR feature dictionary.
+- **Return Values**: `Dict[str, Any]` containing `prediction`, `merge_probability`, `top_driving_feature`, `top_positive_features`, `top_negative_features`, `feature_contributions`, `transparency_notes`.
+
+### `generate_local_explanation_plot`
+- **Location**: `src/explainability/ml_explainer.py`
+- **Purpose**: Renders and saves a horizontal waterfall feature impact plot for a single PR instance.
+- **Parameters**:
+  - `pr_features` (`Dict[str, float]`): PR feature dictionary.
+  - `output_path` (`str`): Target PNG file path.
+- **Return Values**: `str` file path.
 
 ---
 
@@ -155,3 +212,4 @@ This document catalogs all core functions in `CodeReviewAI`. Every major functio
 - **Purpose**: Audits an LLM completion payload for token counts, response latency, provider failover status, and decision extraction.
 - **Parameters**: `llm_response_record` (`Dict[str, Any]`): LLM response dictionary.
 - **Return Values**: `Dict[str, Any]` audit dictionary.
+

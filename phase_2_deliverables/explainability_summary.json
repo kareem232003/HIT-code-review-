@@ -1,0 +1,172 @@
+[
+  {
+    "prediction": "NOT MERGED",
+    "merge_probability": 0.44,
+    "reject_probability": 0.56,
+    "top_driving_feature": "body_char_len",
+    "top_positive_features": [
+      "body_char_len",
+      "title_char_len",
+      "body_word_len"
+    ],
+    "top_negative_features": [],
+    "feature_contributions": {
+      "ast_node_count": 0.0,
+      "ast_depth": 0.0,
+      "cfg_node_count": 0.0,
+      "cfg_edge_count": 0.0,
+      "cfg_complexity": 0.0,
+      "additions": 0.2736,
+      "deletions": 0.0815,
+      "changed_files": 0.0576,
+      "total_changes": 0.3582,
+      "deletion_ratio": 0.0256,
+      "title_char_len": 7.2872,
+      "body_char_len": 29.3283,
+      "commit_msg_char_len": 0.0,
+      "title_word_len": 0.5496,
+      "body_word_len": 3.5183,
+      "commit_msg_word_len": 0.0,
+      "has_fix": 0.03,
+      "has_test": 0.0,
+      "has_refactor": 0.0
+    },
+    "transparency_notes": "PR Merge Status predicted as NOT MERGED (Probability: 44.0%). Primary driving feature is 'body_char_len'. Key positive influencers: body_char_len, title_char_len, body_word_len. Key penalizing influencers: None."
+  },
+  {
+    "prediction": "MERGED",
+    "merge_probability": 0.75,
+    "reject_probability": 0.25,
+    "top_driving_feature": "body_char_len",
+    "top_positive_features": [
+      "body_char_len",
+      "body_word_len",
+      "title_char_len"
+    ],
+    "top_negative_features": [],
+    "feature_contributions": {
+      "ast_node_count": 0.0,
+      "ast_depth": 0.0,
+      "cfg_node_count": 0.0,
+      "cfg_edge_count": 0.0,
+      "cfg_complexity": 0.0,
+      "additions": 3.1923,
+      "deletions": 1.2224,
+      "changed_files": 0.1153,
+      "total_changes": 4.4772,
+      "deletion_ratio": 0.0377,
+      "title_char_len": 5.6252,
+      "body_char_len": 97.9994,
+      "commit_msg_char_len": 0.0,
+      "title_word_len": 0.3926,
+      "body_word_len": 13.5102,
+      "commit_msg_word_len": 0.0,
+      "has_fix": 0.0,
+      "has_test": 0.0,
+      "has_refactor": 0.0
+    },
+    "transparency_notes": "PR Merge Status predicted as MERGED (Probability: 75.0%). Primary driving feature is 'body_char_len'. Key positive influencers: body_char_len, body_word_len, title_char_len. Key penalizing influencers: None."
+  },
+  {
+    "prediction": "MERGED",
+    "merge_probability": 0.72,
+    "reject_probability": 0.28,
+    "top_driving_feature": "total_changes",
+    "top_positive_features": [
+      "total_changes",
+      "additions",
+      "body_char_len"
+    ],
+    "top_negative_features": [],
+    "feature_contributions": {
+      "ast_node_count": 0.0,
+      "ast_depth": 0.0,
+      "cfg_node_count": 0.0,
+      "cfg_edge_count": 0.0,
+      "cfg_complexity": 0.0,
+      "additions": 12.678,
+      "deletions": 2.6077,
+      "changed_files": 0.1729,
+      "total_changes": 15.3121,
+      "deletion_ratio": 0.0238,
+      "title_char_len": 3.4519,
+      "body_char_len": 11.4452,
+      "commit_msg_char_len": 0.0,
+      "title_word_len": 0.3141,
+      "body_word_len": 0.9851,
+      "commit_msg_word_len": 0.0,
+      "has_fix": 0.0,
+      "has_test": 0.0222,
+      "has_refactor": 0.0
+    },
+    "transparency_notes": "PR Merge Status predicted as MERGED (Probability: 72.0%). Primary driving feature is 'total_changes'. Key positive influencers: total_changes, additions, body_char_len. Key penalizing influencers: None."
+  },
+  {
+    "prediction": "NOT MERGED",
+    "merge_probability": 0.12,
+    "reject_probability": 0.88,
+    "top_driving_feature": "body_char_len",
+    "top_positive_features": [
+      "body_char_len",
+      "body_word_len",
+      "title_char_len"
+    ],
+    "top_negative_features": [],
+    "feature_contributions": {
+      "ast_node_count": 0.0,
+      "ast_depth": 0.0,
+      "cfg_node_count": 0.0,
+      "cfg_edge_count": 0.0,
+      "cfg_complexity": 0.0,
+      "additions": 6.2022,
+      "deletions": 0.8149,
+      "changed_files": 0.1153,
+      "total_changes": 6.9845,
+      "deletion_ratio": 0.0162,
+      "title_char_len": 8.9492,
+      "body_char_len": 274.5415,
+      "commit_msg_char_len": 0.0,
+      "title_word_len": 0.9422,
+      "body_word_len": 33.7755,
+      "commit_msg_word_len": 0.0,
+      "has_fix": 0.03,
+      "has_test": 0.0222,
+      "has_refactor": 0.0
+    },
+    "transparency_notes": "PR Merge Status predicted as NOT MERGED (Probability: 12.0%). Primary driving feature is 'body_char_len'. Key positive influencers: body_char_len, body_word_len, title_char_len. Key penalizing influencers: None."
+  },
+  {
+    "prediction": "NOT MERGED",
+    "merge_probability": 0.3,
+    "reject_probability": 0.7,
+    "top_driving_feature": "body_char_len",
+    "top_positive_features": [
+      "body_char_len",
+      "title_char_len",
+      "body_word_len"
+    ],
+    "top_negative_features": [],
+    "feature_contributions": {
+      "ast_node_count": 0.0,
+      "ast_depth": 0.0,
+      "cfg_node_count": 0.0,
+      "cfg_edge_count": 0.0,
+      "cfg_complexity": 0.0,
+      "additions": 0.1824,
+      "deletions": 0.163,
+      "changed_files": 0.0576,
+      "total_changes": 0.3582,
+      "deletion_ratio": 0.0512,
+      "title_char_len": 7.9265,
+      "body_char_len": 25.6086,
+      "commit_msg_char_len": 0.0,
+      "title_word_len": 0.7066,
+      "body_word_len": 2.111,
+      "commit_msg_word_len": 0.0,
+      "has_fix": 0.03,
+      "has_test": 0.0,
+      "has_refactor": 0.0
+    },
+    "transparency_notes": "PR Merge Status predicted as NOT MERGED (Probability: 30.0%). Primary driving feature is 'body_char_len'. Key positive influencers: body_char_len, title_char_len, body_word_len. Key penalizing influencers: None."
+  }
+]

@@ -52,7 +52,9 @@ def run_phase_1():
     df = analyzer.load_dataset()
     stats = analyzer.compute_summary_statistics(df)
     plots = analyzer.generate_eda_plots(df)
-    logger.info(f"Phase 1 Complete. Summary stats: {stats}. Generated plots: {plots}")
+    report_path = analyzer.generate_phase1_report(df, stats)
+    logger.info(f"Phase 1 Complete. Report generated at {report_path}. Summary stats: {stats}. Generated plots: {plots}")
+
 
 
 def run_phase_2():
@@ -82,22 +84,20 @@ def run_phase_2():
 
 def run_phase_3():
     logger.info("=== Executing Phase 3: LLM Code Review (Human Code) ===")
-    from src.llm.llm_manager import LLMManager
-    llm = LLMManager()
-    prompt = "Predict if a human-written PR with title 'Fix crash' and 5 additions will be merged."
-    res = llm.generate_completion(prompt=prompt, experiment_id="phase3_human")
-    logger.info(f"Phase 3 LLM Completion Provider: {res.get('provider')}")
-    logger.info("Phase 3 Complete.")
+    from src.phase3_llm.runner import Phase3Runner
+    runner = Phase3Runner()
+    results = runner.run_phase3_pipeline()
+    logger.info(f"Phase 3 Complete. LLM evaluation matrix complete.")
+
 
 
 def run_phase_4():
     logger.info("=== Executing Phase 4: Enhanced LLM Code Review (AI Code) ===")
-    from src.llm.llm_manager import LLMManager
-    llm = LLMManager()
-    prompt = "Review AI-generated code change under full repository context."
-    res = llm.generate_completion(prompt=prompt, experiment_id="phase4_ai")
-    logger.info(f"Phase 4 LLM Completion Provider: {res.get('provider')}")
-    logger.info("Phase 4 Complete.")
+    from src.phase4_ai.runner import Phase4Runner
+    runner = Phase4Runner()
+    results = runner.run_phase4_pipeline()
+    logger.info(f"Phase 4 Complete. AI code review evaluation matrix complete.")
+
 
 
 def main():

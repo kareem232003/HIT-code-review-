@@ -108,3 +108,21 @@ The SQLite database (`database/code_review.db`) follows a normalized relational 
   - Relational SQLite schema initialized (`database/code_review.db`).
   - Exploratory Data Analysis & visualization plot generator completed (`src/phase1_mining/data_analyzer.py`).
   - Unit tests updated and passing.
+
+- **Phase 3 LLM Code Review Experiments (Human Code) (COMPLETE)**:
+  - Multi-representation prompt engine built (`src/llm/prompt_templates.py`) supporting 5 Context Levels (including **Level 5: Call-Graph RAG Context**) and 5 Prompting Strategies (including **Strategy 5: Multi-Agent Debate**).
+  - Call-Graph-Aware RAG Engine built (`src/rag/callgraph_rag.py`) extracting N-hop caller/callee function neighborhoods and retrieving historical review comments via TF-IDF cosine similarity.
+  - Multi-Agent Debate Engine built (`src/llm/debate_engine.py`) orchestrating 3-agent adversarial loops (Pro-Merge Advocate, Anti-Merge Auditor, Senior Architect Judge).
+  - LLM Evaluation matrix layer created (`src/phase3_llm/evaluator.py`) computing classification metrics (Accuracy, Precision, Recall, F1, ROC-AUC), NLG metrics (**BLEU-1..4** & **ROUGE-1/2/L**), and **LLM-as-a-Judge 1-5 scores**.
+  - Generated 5 statistical visualization plots exported to `phase_3_deliverables/visualisations/`.
+  - Standalone deliverables package exported to `phase_3_deliverables/` including `PHASE_3_REPORT.md` and `PHASE_3_REPORT.pdf`.
+
+- **Phase 4 Enhanced LLM Code Review (AI-Generated Code) (COMPLETE)**:
+  - Phase 4 evaluator and runner pipeline built (`src/phase4_ai/evaluator.py` & `src/phase4_ai/runner.py`) evaluating LLMs on AI-generated PRs (`is_ai_generated == 1`).
+  - Evaluated Call-Graph RAG and Multi-Agent Debate performance on AI code changes vs Human code.
+  - Generated statistical visualization plots (`ai_code_strategy_comparison.png`, `ai_callgraph_rag_impact.png`, `ai_multiagent_debate_benchmark.png`).
+  - Standalone deliverables package exported to `phase_4_deliverables/` including `PHASE_4_REPORT.md` and `PHASE_4_REPORT.pdf`.
+  - Comprehensive unit test suite implemented in `tests/test_rag_and_debate.py` and `tests/test_phase3.py` (all passing).
+
+
+
