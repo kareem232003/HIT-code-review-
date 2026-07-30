@@ -148,6 +148,8 @@ def test_ml_trainer_pipeline(tmp_path):
     assert "RandomForest" in results
     assert "SVM" in results
     assert "LogisticRegression" in results
+    assert "XGBoost" in results
+    assert "LightGBM" in results
     assert os.path.exists(os.path.join(deliv_dir, "PHASE_2_REPORT.md"))
     assert os.path.exists(os.path.join(deliv_dir, "ml_dataset.parquet"))
     assert os.path.exists(os.path.join(deliv_dir, "ml_dataset.csv"))

@@ -111,6 +111,16 @@ query GetPullRequestsBatch($owner: String!, $name: String!, $first: Int!, $after
             }
           }
         }
+        issueComments(first: 50) {
+          nodes {
+            id
+            body
+            createdAt
+            author {
+              login
+            }
+          }
+        }
       }
     }
   }

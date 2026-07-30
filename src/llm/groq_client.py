@@ -86,7 +86,14 @@ class GroqClient:
                 time.sleep(remaining)
             GroqClient._last_call_time = time.time()
 
-    def generate(self, prompt: str, system_role: Optional[str] = None, model: Optional[str] = None) -> Dict[str, Any]:
+    def generate(
+        self,
+        prompt: str,
+        system_role: Optional[str] = None,
+        model: Optional[str] = None,
+        temperature: float = 0.2,
+        top_p: float = 0.9
+    ) -> Dict[str, Any]:
         """Generates completion using Groq API. Pacing + timeout here; retry/backoff handled by the SDK."""
         if not self.client:
             raise RuntimeError("Groq client is not initialized or GROQ_API_KEY is missing.")
@@ -99,16 +106,32 @@ class GroqClient:
 
         self._wait_for_slot()
         start_time = time.time()
-        # If this raises (429 exhausted, timeout, or any other error) after the
-        # SDK's own internal retries, we let it propagate - LLMManager decides
-        # what to do about a genuine, fully-exhausted failure (fail over to
-        # OpenRouter, or report it honestly if that fails too).
-        response = self.client.chat.completions.create(
-            messages=messages,
-            model=model_name,
-            temperature=0.2,
-            max_tokens=self.max_tokens,
-        )
+        
+        for attempt in range(2):
+            try:
+                response = self.client.chat.completions.create(
+                    messages=messages,
+                    model=model_name,
+                    temperature=temperature,
+                    top_p=top_p,
+                    max_tokens=self.max_tokens,
+                )
+                break
+            except Exception as e:
+                err_str = str(e)
+                if "429" in err_str and attempt == 0:
+                    if "tokens per day" in err_str or "TPD" in err_str:
+                        logger.warning(f"Groq Daily TPD Quota Reached (500K Tokens/Day). Raising immediately without delay.")
+                        raise e
+                    import re
+                    match = re.search(r"Please try again in (\d+\.?\d*)s", err_str)
+                    wait_sec = float(match.group(1)) if match else 5.0
+                    wait_sec = min(wait_sec + 1.0, 15.0)
+                    logger.warning(f"Groq 429 RPM Rate Limit encountered. Waiting {wait_sec:.1f}s...")
+                    time.sleep(wait_sec)
+                else:
+                    raise e
+
         latency = time.time() - start_time
 
         output_text = response.choices[0].message.content

@@ -9,8 +9,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-from typing import Dict, Any, List, Optional
-from sklearn.ensemble import RandomForestClassifier
+from typing import Dict, Any, List, Optional, Union
 
 logger = logging.getLogger(__name__)
 
@@ -18,7 +17,7 @@ logger = logging.getLogger(__name__)
 class MLExplainer:
     """Explainer engine for Phase 2 Machine Learning models providing global and local explainability."""
 
-    def __init__(self, model: RandomForestClassifier, feature_names: List[str]):
+    def __init__(self, model: Any, feature_names: List[str]):
         self.model = model
         self.feature_names = feature_names
 

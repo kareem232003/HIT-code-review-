@@ -1,97 +1,197 @@
 [
   {
+    "feature": "deletion_ratio",
+    "importance": 0.07157552611572605,
+    "percentage": 7.157552604415052
+  },
+  {
     "feature": "body_char_len",
-    "importance": 0.1086708280704403,
-    "percentage": 10.86708279617695
+    "importance": 0.05704731461111664,
+    "percentage": 5.704731455406932
+  },
+  {
+    "feature": "repo_pr_ordinal_rank",
+    "importance": 0.05414351428589447,
+    "percentage": 5.414351423175096
+  },
+  {
+    "feature": "log_body_char_len",
+    "importance": 0.04609158736072059,
+    "percentage": 4.6091587314629
   },
   {
     "feature": "body_word_len",
-    "importance": 0.10410673958378669,
-    "percentage": 10.410673947967997
-  },
-  {
-    "feature": "deletion_ratio",
-    "importance": 0.0880202697014832,
-    "percentage": 8.802026961346295
+    "importance": 0.042343648730732056,
+    "percentage": 4.23436486883884
   },
   {
     "feature": "title_char_len",
-    "importance": 0.0785521499193349,
-    "percentage": 7.855214984078277
+    "importance": 0.04077786134147377,
+    "percentage": 4.07778613006959
+  },
+  {
+    "feature": "commit_to_body_ratio",
+    "importance": 0.03997798525624109,
+    "percentage": 3.9977985216263106
+  },
+  {
+    "feature": "doc_to_code_ratio",
+    "importance": 0.03899627355703957,
+    "percentage": 3.8996273518043294
   },
   {
     "feature": "commit_msg_char_len",
-    "importance": 0.0676403987779728,
-    "percentage": 6.764039871033241
-  },
-  {
-    "feature": "commit_msg_word_len",
-    "importance": 0.060036158125563684,
-    "percentage": 6.003615806552753
-  },
-  {
-    "feature": "deletions",
-    "importance": 0.05658543132344669,
-    "percentage": 5.658543126686126
-  },
-  {
-    "feature": "total_changes",
-    "importance": 0.053716760861080924,
-    "percentage": 5.3716760807364174
-  },
-  {
-    "feature": "ast_node_count",
-    "importance": 0.05221713368882337,
-    "percentage": 5.2217133636606246
-  },
-  {
-    "feature": "additions",
-    "importance": 0.05161086687816735,
-    "percentage": 5.1610866826556485
-  },
-  {
-    "feature": "cfg_complexity",
-    "importance": 0.04576504561622569,
-    "percentage": 4.576504557046065
-  },
-  {
-    "feature": "cfg_node_count",
-    "importance": 0.0453833634589721,
-    "percentage": 4.538336341358875
+    "importance": 0.03898183656086217,
+    "percentage": 3.898183652188033
   },
   {
     "feature": "title_word_len",
-    "importance": 0.0440762553560131,
-    "percentage": 4.407625531193685
+    "importance": 0.03864418383849221,
+    "percentage": 3.864418379984803
+  },
+  {
+    "feature": "commit_msg_word_len",
+    "importance": 0.03770782892598123,
+    "percentage": 3.77078288882734
+  },
+  {
+    "feature": "log_commit_msg_char_len",
+    "importance": 0.036821245475242605,
+    "percentage": 3.6821245438421357
+  },
+  {
+    "feature": "ast_density",
+    "importance": 0.031763004148215715,
+    "percentage": 3.1763004116452707
+  },
+  {
+    "feature": "cfg_density",
+    "importance": 0.030435923312913882,
+    "percentage": 3.043592328247796
+  },
+  {
+    "feature": "cfg_complexity",
+    "importance": 0.02537429696040688,
+    "percentage": 2.537429693503258
+  },
+  {
+    "feature": "log_additions",
+    "importance": 0.023870495500982834,
+    "percentage": 2.387049547711234
+  },
+  {
+    "feature": "deletions",
+    "importance": 0.023670268466544193,
+    "percentage": 2.367026844287392
+  },
+  {
+    "feature": "ast_node_count",
+    "importance": 0.023382943178887346,
+    "percentage": 2.33829431555044
+  },
+  {
+    "feature": "log_ast_node_count",
+    "importance": 0.022220736025397172,
+    "percentage": 2.222073600317643
+  },
+  {
+    "feature": "log_deletions",
+    "importance": 0.021722628662010603,
+    "percentage": 2.1722628640287973
+  },
+  {
+    "feature": "avg_change_per_file",
+    "importance": 0.02151586518704296,
+    "percentage": 2.1515865165527095
+  },
+  {
+    "feature": "additions",
+    "importance": 0.020128114645754622,
+    "percentage": 2.0128114625626505
   },
   {
     "feature": "cfg_edge_count",
-    "importance": 0.04106481084258958,
-    "percentage": 4.106481080152478
+    "importance": 0.019974643242211897,
+    "percentage": 1.9974643222237254
   },
   {
-    "feature": "changed_files",
-    "importance": 0.032203721714073215,
-    "percentage": 3.2203721681869495
+    "feature": "log_cfg_edge_count",
+    "importance": 0.018756905940639404,
+    "percentage": 1.8756905921882499
   },
   {
-    "feature": "ast_depth",
-    "importance": 0.023941594356704187,
-    "percentage": 2.3941594332762595
+    "feature": "fix_deletion_interaction",
+    "importance": 0.01842292429788661,
+    "percentage": 1.8422924279463686
   },
   {
-    "feature": "has_fix",
-    "importance": 0.02096262780296982,
-    "percentage": 2.0962627782007197
+    "feature": "total_changes",
+    "importance": 0.01766764229951777,
+    "percentage": 1.7667642281850124
+  },
+  {
+    "feature": "log_cfg_node_count",
+    "importance": 0.015505996488395917,
+    "percentage": 1.550599647288992
+  },
+  {
+    "feature": "cfg_node_count",
+    "importance": 0.015149723131714454,
+    "percentage": 1.5149723116564728
+  },
+  {
+    "feature": "log_total_changes",
+    "importance": 0.014932613618861867,
+    "percentage": 1.4932613603929252
+  },
+  {
+    "feature": "repo_MDEwOlJlcG9zaXRvcnkyMDkwNDQzNw==",
+    "importance": 0.013173275629002652,
+    "percentage": 1.3173275615829376
   },
   {
     "feature": "has_test",
-    "importance": 0.01893089635804149,
-    "percentage": 1.8930896339110597
+    "importance": 0.012384768048840929,
+    "percentage": 1.238476803645616
+  },
+  {
+    "feature": "changed_files",
+    "importance": 0.011864381580192106,
+    "percentage": 1.1864381568327724
+  },
+  {
+    "feature": "ast_depth",
+    "importance": 0.011699022718916614,
+    "percentage": 1.169902270721759
+  },
+  {
+    "feature": "has_fix",
+    "importance": 0.010932216533043077,
+    "percentage": 1.093221652211086
+  },
+  {
+    "feature": "repo_MDEwOlJlcG9zaXRvcnk1MTUyMjg1",
+    "importance": 0.010303280083006723,
+    "percentage": 1.0303280072703442
+  },
+  {
+    "feature": "repo_MDEwOlJlcG9zaXRvcnkxMDI3MDI1MA==",
+    "importance": 0.009896181094557971,
+    "percentage": 0.989618108466179
+  },
+  {
+    "feature": "repo_MDEwOlJlcG9zaXRvcnkxOTY3MDE2MTk=",
+    "importance": 0.00536807043126283,
+    "percentage": 0.536807042589476
+  },
+  {
+    "feature": "repo_MDEwOlJlcG9zaXRvcnkxNjA5MTkxMTk=",
+    "importance": 0.003789853862804843,
+    "percentage": 0.3789853859014989
   },
   {
     "feature": "has_refactor",
-    "importance": 0.006514947564310848,
-    "percentage": 0.6514947557795902
+    "importance": 0.002985418851465763,
+    "percentage": 0.2985418848480344
   }
 ]

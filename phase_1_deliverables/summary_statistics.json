@@ -4,58 +4,14 @@
   "unmerged_prs": 755,
   "merge_rate_percent": 49.67,
   "avg_additions": 926.32,
+  "median_additions": 24.0,
   "avg_deletions": 79.72,
+  "median_deletions": 3.0,
   "avg_changed_files": 6.99,
+  "median_changed_files": 2.0,
   "avg_comments": 0.58,
   "median_resolution_hours_merged": 7.71,
-  "median_resolution_hours_unmerged": 0.0,
-  "ai_generated_prs_count": 623,
-  "ai_reviewed_prs_count": 53,
-  "repository_breakdown": [
-    {
-      "repo_name": "square/okhttp",
-      "total_prs": 300,
-      "merged_prs": 208,
-      "avg_additions": 81.3,
-      "avg_deletions": 28.18,
-      "ai_generated_prs": 156,
-      "ai_reviewed_prs": 0
-    },
-    {
-      "repo_name": "facebook/react",
-      "total_prs": 300,
-      "merged_prs": 91,
-      "avg_additions": 248.74,
-      "avg_deletions": 104.69,
-      "ai_generated_prs": 136,
-      "ai_reviewed_prs": 6
-    },
-    {
-      "repo_name": "fastapi/fastapi",
-      "total_prs": 300,
-      "merged_prs": 175,
-      "avg_additions": 160.32,
-      "avg_deletions": 47.0,
-      "ai_generated_prs": 128,
-      "ai_reviewed_prs": 10
-    },
-    {
-      "repo_name": "tauri-apps/tauri",
-      "total_prs": 300,
-      "merged_prs": 163,
-      "avg_additions": 661.22,
-      "avg_deletions": 188.11,
-      "ai_generated_prs": 101,
-      "ai_reviewed_prs": 3
-    },
-    {
-      "repo_name": "gin-gonic/gin",
-      "total_prs": 300,
-      "merged_prs": 108,
-      "avg_additions": 3480.03,
-      "avg_deletions": 30.64,
-      "ai_generated_prs": 102,
-      "ai_reviewed_prs": 34
-    }
-  ]
+  "median_resolution_hours_unmerged": 10.7,
+  "ai_generated_prs_count": 137,
+  "ai_reviewed_prs_count": 51
 }

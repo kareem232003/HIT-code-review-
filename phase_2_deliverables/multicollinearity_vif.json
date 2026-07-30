@@ -1,0 +1,197 @@
+{
+  "vif": [
+    {
+      "feature": "log_cfg_edge_count",
+      "VIF": 543.92
+    },
+    {
+      "feature": "log_cfg_node_count",
+      "VIF": 368.5
+    },
+    {
+      "feature": "log_ast_node_count",
+      "VIF": 141.76
+    },
+    {
+      "feature": "cfg_edge_count",
+      "VIF": 100.0
+    },
+    {
+      "feature": "total_changes",
+      "VIF": 100.0
+    },
+    {
+      "feature": "cfg_node_count",
+      "VIF": 100.0
+    },
+    {
+      "feature": "deletions",
+      "VIF": 100.0
+    },
+    {
+      "feature": "additions",
+      "VIF": 100.0
+    },
+    {
+      "feature": "cfg_complexity",
+      "VIF": 100.0
+    },
+    {
+      "feature": "log_additions",
+      "VIF": 81.71
+    },
+    {
+      "feature": "log_total_changes",
+      "VIF": 73.12
+    },
+    {
+      "feature": "commit_msg_word_len",
+      "VIF": 69.93
+    },
+    {
+      "feature": "commit_msg_char_len",
+      "VIF": 67.48
+    },
+    {
+      "feature": "body_char_len",
+      "VIF": 13.59
+    },
+    {
+      "feature": "ast_node_count",
+      "VIF": 13.21
+    },
+    {
+      "feature": "body_word_len",
+      "VIF": 12.42
+    },
+    {
+      "feature": "deletion_ratio",
+      "VIF": 9.94
+    },
+    {
+      "feature": "ast_density",
+      "VIF": 7.55
+    },
+    {
+      "feature": "log_deletions",
+      "VIF": 6.44
+    },
+    {
+      "feature": "cfg_density",
+      "VIF": 6.26
+    },
+    {
+      "feature": "changed_files",
+      "VIF": 6.09
+    },
+    {
+      "feature": "fix_deletion_interaction",
+      "VIF": 3.68
+    },
+    {
+      "feature": "doc_to_code_ratio",
+      "VIF": 3.52
+    },
+    {
+      "feature": "title_char_len",
+      "VIF": 2.85
+    },
+    {
+      "feature": "has_fix",
+      "VIF": 2.85
+    },
+    {
+      "feature": "title_word_len",
+      "VIF": 2.71
+    },
+    {
+      "feature": "avg_change_per_file",
+      "VIF": 2.37
+    },
+    {
+      "feature": "log_body_char_len",
+      "VIF": 2.35
+    },
+    {
+      "feature": "log_commit_msg_char_len",
+      "VIF": 1.98
+    },
+    {
+      "feature": "commit_to_body_ratio",
+      "VIF": 1.93
+    },
+    {
+      "feature": "ast_depth",
+      "VIF": 1.87
+    },
+    {
+      "feature": "has_test",
+      "VIF": 1.53
+    },
+    {
+      "feature": "has_refactor",
+      "VIF": 1.13
+    },
+    {
+      "feature": "repo_pr_ordinal_rank",
+      "VIF": 1.06
+    }
+  ],
+  "high_correlation_pairs": [
+    {
+      "feature_1": "ast_node_count",
+      "feature_2": "cfg_node_count",
+      "correlation": 0.9341
+    },
+    {
+      "feature_1": "ast_node_count",
+      "feature_2": "cfg_edge_count",
+      "correlation": 0.942
+    },
+    {
+      "feature_1": "cfg_node_count",
+      "feature_2": "cfg_edge_count",
+      "correlation": 0.9983
+    },
+    {
+      "feature_1": "additions",
+      "feature_2": "total_changes",
+      "correlation": 0.9618
+    },
+    {
+      "feature_1": "changed_files",
+      "feature_2": "total_changes",
+      "correlation": 0.8574
+    },
+    {
+      "feature_1": "body_char_len",
+      "feature_2": "body_word_len",
+      "correlation": 0.948
+    },
+    {
+      "feature_1": "commit_msg_char_len",
+      "feature_2": "commit_msg_word_len",
+      "correlation": 0.9888
+    },
+    {
+      "feature_1": "log_additions",
+      "feature_2": "log_total_changes",
+      "correlation": 0.9711
+    },
+    {
+      "feature_1": "log_ast_node_count",
+      "feature_2": "log_cfg_node_count",
+      "correlation": 0.9724
+    },
+    {
+      "feature_1": "log_ast_node_count",
+      "feature_2": "log_cfg_edge_count",
+      "correlation": 0.9836
+    },
+    {
+      "feature_1": "log_cfg_node_count",
+      "feature_2": "log_cfg_edge_count",
+      "correlation": 0.9958
+    }
+  ]
+}

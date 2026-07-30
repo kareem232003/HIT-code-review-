@@ -176,13 +176,52 @@ std=0.000, unique_vals=1 across 1,500 records.
 
 ---
 
-## Updated Summary Table (including GIGO findings)
+---
+
+### Problem 2.1 — Static Report Metrics vs Live Code Execution Discrepancy & Template Index Misalignment (Hallucination Bug)
+**Phase:** 2 (Deliverable Reporting)
+**Symptom:** Initial audit revealed that reported metrics in static `PHASE_2_REPORT.md` (e.g. 877 PRs, RF Acc 0.6932, SVM Acc 0.7102) differed from live execution outputs when re-running on the expanded dataset ($N=1,363$ human PRs). Furthermore, Section 4.2 text hardcoded `{feature_importance[0]['percentage']}` next to text claiming `body_char_len`, assuming `body_char_len` would always be rank #1. When `deletion_ratio` or `repo_pr_ordinal_rank` moved to rank #1, the text printed `body_char_len at 10.01%` (which was actually `deletion_ratio`'s score), generating an hallucinated/misaligned description string.
+**Root Cause:** The report generator in `src/phase2_ml/trainer.py` used static array index assumptions (`feature_importance[0]`, `feature_importance[1]`) hardcoded next to fixed feature names rather than dynamically binding feature name strings to their corresponding rank array position.
+**Fix:** Added explicit execution logging (`[VERIFICATION LOG]`) after every `.fit()` call. Updated `_generate_phase2_deliverables_package()` to dynamically extract feature names matching array positions (`feature_importance[0]['feature']`) and re-generated `PHASE_2_REPORT.md` and `PHASE_2_REPORT.pdf` strictly from live runtime outputs.
+
+---
+
+### Problem 2.2 — Duplicate Column Name Error (`repo_pr_ordinal_rank` duplicated)
+**Phase:** 2 (Feature Extraction & Training)
+**Symptom:** `narwhals.exceptions.DuplicateError: Expected unique column names, got: - 'repo_pr_ordinal_rank' 2 times` when calling `analyze_multicollinearity()`.
+**Root Cause:** `repo_pr_ordinal_rank` was listed in `BASE_FEATURE_COLUMNS` and also matched `c.startswith("repo_")` when constructing one-hot encoded repository dummy columns. Concatenating `feature_cols + repo_cols` created a duplicate column name in the feature matrix.
+**Fix:** Filtered `repo_cols = [c for c in df_model.columns if c.startswith("repo_") and c != "repo_pr_ordinal_rank"]` and applied `list(dict.fromkeys(...))` for strict feature column deduplication.
+
+---
+
+### Problem 2.3 — XGBoost Invalid Verbosity Bounds Error (`verbosity: -1`)
+**Phase:** 2 (Model Training)
+**Symptom:** `xgboost._c_api.XGBoostError: value -1 for Parameter verbosity exceed bound [0,3]`.
+**Root Cause:** Stratified K-Fold CV fold model initialization set `fold_m.verbosity = -1` generically for all models with a verbosity attribute. While LightGBM accepts `-1` to silence logs, XGBoost valid verbosity bounds are `[0, 3]`.
+**Fix:** Explicitly set `verbosity = 0` for XGBoost and `verbosity = -1` for LightGBM during fold estimator instantiation.
+
+---
+
+### Problem 2.4 — High Multicollinearity Among Syntactic Count Features (VIF $> 100$)
+**Phase:** 2 (Feature Analysis & Model Benchmarking)
+**Symptom:** `log_cfg_edge_count` VIF 543.92, `log_cfg_node_count` VIF 368.50, `total_changes` VIF 100.00. Pairwise correlation $r = 0.9983$ between `cfg_node_count` and `cfg_edge_count`.
+**Root Cause:** Code modification and AST/CFG counts scale proportionally with diff size—larger PRs have higher AST counts, CFG nodes, edges, and line additions simultaneously.
+**Impact & Fix:** Linear models (Logistic Regression, Linear SVM) degraded when unregularized. Tuned $L_2$ regularization penalty strength ($C=0.1$ for Logistic Regression, $C=10.0$ with RBF kernel for SVM) to mitigate coefficient variance, while tree ensembles (`XGBoost`, `LightGBM`, `RandomForest`) demonstrated complete scale and collinearity invariance.
+
+---
+
+## Updated Summary Table (including GIGO & Phase 2 Audit findings)
 
 | # | Phase | Problem | Impact | Status |
 |---|---|---|---|---|
 | G.1 | 1→All | Diffs never stored in DB | All code analysis was void | **FIXED** (Backfilled 1,500 PR code diffs via REST API into DB) |
 | G.2 | 2 | AST/CFG all zeros | Feature importances misleading | **FIXED** (Parsed clean diff chunks; AST/CFG features now active) |
-| G.3 | 2 | commit_msg features all zeros | Missing signal | **FIXED** (Joined commits table; features rank 5 & 6 in importance) |
+| G.3 | 2 | commit_msg features all zeros | Missing signal | **FIXED** (Joined commits table; features rank in top 10 importance) |
 | G.4 | 1 | NULL closed_at for 54.7% rejected | Resolution velocity was fabricated | **FIXED** (Filtered NaNs; latency computed strictly on valid closed_at) |
 | G.5 | 1 | Merge rate 54.2% vs 49.4% | Report inconsistency | **FIXED** (Re-analyzed unified DB state and regenerated Phase 1 report) |
+| 2.1 | 2 | Report metric discrepancy & template misalignment | Hallucinated feature names in text | **FIXED** (Dynamic binding of rank labels; live report execution re-run) |
+| 2.2 | 2 | Duplicate column `repo_pr_ordinal_rank` | Execution crash in VIF computation | **FIXED** (Explicit deduplication in feature list concatenation) |
+| 2.3 | 2 | XGBoost verbosity parameter `-1` | XGBoost training crash | **FIXED** (Set `verbosity=0` for XGBoost and `verbosity=-1` for LightGBM) |
+| 2.4 | 2 | High VIF among count features ($>500$) | Linear model coefficient inflation | **FIXED** (Tuned $L_2$ penalty $C=0.1$; tree models invariant) |
+
 

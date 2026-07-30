@@ -88,8 +88,24 @@ def compute_cfg_features(diff_code: str) -> Dict[str, int]:
 
 def build_feature_dataframe(pr_records: List[Dict[str, Any]]) -> pd.DataFrame:
     """Builds a standardized feature matrix from collected PR records."""
+    df_temp = pd.DataFrame(pr_records)
+    
+    # Calculate repo-level ordinal timeline rank
+    if "repository_id" in df_temp.columns and "id" in df_temp.columns:
+        if "created_at" in df_temp.columns:
+            df_temp = df_temp.sort_values(by=["repository_id", "created_at", "id"]).reset_index(drop=True)
+        else:
+            df_temp = df_temp.sort_values(by=["repository_id", "id"]).reset_index(drop=True)
+        
+        df_temp["repo_pr_ordinal_rank"] = df_temp.groupby("repository_id").cumcount() + 1
+        repo_counts = df_temp.groupby("repository_id")["repo_pr_ordinal_rank"].transform("max")
+        df_temp["repo_pr_ordinal_rank"] = (df_temp["repo_pr_ordinal_rank"] / (repo_counts + 1e-9)).round(4)
+    else:
+        df_temp["repo_pr_ordinal_rank"] = 0.5
+
+    pr_records_sorted = df_temp.to_dict(orient="records")
     rows = []
-    for pr in pr_records:
+    for pr in pr_records_sorted:
         title_raw = pr.get("title") or ""
         body_raw = pr.get("body") or ""
         commit_msg_raw = pr.get("commit_message") or ""
@@ -108,15 +124,38 @@ def build_feature_dataframe(pr_records: List[Dict[str, Any]]) -> pd.DataFrame:
         total_changes = additions + deletions
         deletion_ratio = round(deletions / (total_changes + 1.0), 4)
 
+        title_char_len = len(title_clean)
+        body_char_len = len(body_clean)
+        commit_msg_char_len = len(commit_msg)
+
         combined_text_lower = (title_clean + " " + body_clean).lower()
         has_fix = 1 if "fix" in combined_text_lower or "bug" in combined_text_lower else 0
         has_test = 1 if "test" in combined_text_lower or "spec" in combined_text_lower else 0
         has_refactor = 1 if "refactor" in combined_text_lower or "clean" in combined_text_lower else 0
 
+        # Engineered features with zero-division guards
+        avg_change_per_file = round(total_changes / (changed_files + 1.0), 4)
+        doc_to_code_ratio = round((title_char_len + body_char_len) / (total_changes + 1.0), 4)
+        commit_to_body_ratio = round(commit_msg_char_len / (body_char_len + 1.0), 4)
+        ast_density = round(ast_stats["ast_node_count"] / (total_changes + 1.0), 4)
+        cfg_density = round(cfg_stats["cfg_node_count"] / (total_changes + 1.0), 4)
+        fix_deletion_interaction = round(has_fix * deletion_ratio, 4)
+
+        # Log1p transforms for skewed features
+        log_additions = round(float(np.log1p(additions)), 4)
+        log_deletions = round(float(np.log1p(deletions)), 4)
+        log_total_changes = round(float(np.log1p(total_changes)), 4)
+        log_ast_node_count = round(float(np.log1p(ast_stats["ast_node_count"])), 4)
+        log_cfg_node_count = round(float(np.log1p(cfg_stats["cfg_node_count"])), 4)
+        log_cfg_edge_count = round(float(np.log1p(cfg_stats["cfg_edge_count"])), 4)
+        log_body_char_len = round(float(np.log1p(body_char_len)), 4)
+        log_commit_msg_char_len = round(float(np.log1p(commit_msg_char_len)), 4)
+
         row = {
             "pr_id": pr.get("id"),
             "repository_id": pr.get("repository_id"),
             "merged": int(pr.get("merged") or False),
+            "repo_pr_ordinal_rank": pr.get("repo_pr_ordinal_rank", 0.5),
             # Structural Features
             "ast_node_count": ast_stats["ast_node_count"],
             "ast_depth": ast_stats["ast_depth"],
@@ -130,15 +169,31 @@ def build_feature_dataframe(pr_records: List[Dict[str, Any]]) -> pd.DataFrame:
             "total_changes": total_changes,
             "deletion_ratio": deletion_ratio,
             # Textual Features
-            "title_char_len": len(title_clean),
-            "body_char_len": len(body_clean),
-            "commit_msg_char_len": len(commit_msg),
+            "title_char_len": title_char_len,
+            "body_char_len": body_char_len,
+            "commit_msg_char_len": commit_msg_char_len,
             "title_word_len": len(title_clean.split()),
             "body_word_len": len(body_clean.split()),
             "commit_msg_word_len": len(commit_msg.split()),
             "has_fix": has_fix,
             "has_test": has_test,
             "has_refactor": has_refactor,
+            # Engineered Features
+            "avg_change_per_file": avg_change_per_file,
+            "doc_to_code_ratio": doc_to_code_ratio,
+            "commit_to_body_ratio": commit_to_body_ratio,
+            "ast_density": ast_density,
+            "cfg_density": cfg_density,
+            "fix_deletion_interaction": fix_deletion_interaction,
+            # Log1p Skew Transformations
+            "log_additions": log_additions,
+            "log_deletions": log_deletions,
+            "log_total_changes": log_total_changes,
+            "log_ast_node_count": log_ast_node_count,
+            "log_cfg_node_count": log_cfg_node_count,
+            "log_cfg_edge_count": log_cfg_edge_count,
+            "log_body_char_len": log_body_char_len,
+            "log_commit_msg_char_len": log_commit_msg_char_len,
             # Metadata Flags
             "is_ai_generated": int(pr.get("is_ai_generated") or False),
             "is_ai_reviewed": int(pr.get("is_ai_reviewed") or False),
@@ -159,12 +214,13 @@ def extract_features_from_db(db_path: str = "database/code_review.db") -> pd.Dat
     df_pr = pd.read_sql_query("""
         SELECT 
             pr.id, pr.repository_id, pr.merged, pr.title, pr.body, pr.diff_code,
-            pr.additions, pr.deletions, pr.changed_files,
+            pr.additions, pr.deletions, pr.changed_files, pr.created_at,
             pr.is_ai_generated, pr.is_ai_reviewed,
             COALESCE(GROUP_CONCAT(c.message, ' '), '') as commit_message
         FROM pull_requests pr
         LEFT JOIN commits c ON pr.id = c.pr_id
         GROUP BY pr.id
+        ORDER BY pr.repository_id, pr.created_at ASC, pr.id ASC
     """, conn)
     conn.close()
 

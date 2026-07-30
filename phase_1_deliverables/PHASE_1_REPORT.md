@@ -53,8 +53,8 @@ The candidate discovery system filtered out non-code and curation repositories t
   - **Median Resolution Velocity (Merged)**: **7.71** hours
   - **Median Resolution Velocity (Rejected)**: **10.7** hours
 - **AI Code Detection**:
-  - **AI / Bot-Assisted PRs**: **623** (41.53%)
-  - **AI-Reviewed PRs**: **53** (3.53%)
+  - **AI / Bot-Assisted PRs**: **137** (9.13%)
+  - **AI-Reviewed PRs**: **51** (3.40%)
 
 ---
 

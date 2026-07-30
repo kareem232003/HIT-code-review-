@@ -55,11 +55,15 @@ class DataAnalyzer:
         # Clip negative latencies due to timestamp jitter, but do NOT fill missing closed_at with 0
         df_prs.loc[df_prs["resolution_hours"].notna(), "resolution_hours"] = df_prs["resolution_hours"].clip(lower=0)
 
-        logger.info(f"Loaded {len(df_prs)} pull request records for EDA.")
+        # Export dataset to CSV in deliverables
+        csv_out = "phase_1_deliverables/pull_requests_dataset.csv"
+        os.makedirs(os.path.dirname(csv_out), exist_ok=True)
+        df_prs.to_csv(csv_out, index=False)
+        logger.info(f"Loaded {len(df_prs)} pull request records and exported to {csv_out}.")
         return df_prs
 
     def compute_summary_statistics(self, df: pd.DataFrame) -> Dict[str, Any]:
-        """Calculates quantitative statistics for Phase 1 analysis."""
+        """Calculates quantitative statistics for Phase 1 analysis, including median stats for outlier robustness."""
         total_prs = len(df)
         merged_prs = int(df["merged"].sum()) if "merged" in df else 0
         unmerged_prs = total_prs - merged_prs
@@ -80,8 +84,11 @@ class DataAnalyzer:
             "unmerged_prs": unmerged_prs,
             "merge_rate_percent": round(merge_rate, 2),
             "avg_additions": round(float(df["additions"].mean()), 2) if total_prs > 0 else 0.0,
+            "median_additions": round(float(df["additions"].median()), 2) if total_prs > 0 else 0.0,
             "avg_deletions": round(float(df["deletions"].mean()), 2) if total_prs > 0 else 0.0,
+            "median_deletions": round(float(df["deletions"].median()), 2) if total_prs > 0 else 0.0,
             "avg_changed_files": round(float(df["changed_files"].mean()), 2) if total_prs > 0 else 0.0,
+            "median_changed_files": round(float(df["changed_files"].median()), 2) if total_prs > 0 else 0.0,
             "avg_comments": round(float(df["comment_count"].mean()), 2) if total_prs > 0 else 0.0,
             "median_resolution_hours_merged": round(avg_resolution_merged, 2),
             "median_resolution_hours_unmerged": round(avg_resolution_unmerged, 2),
@@ -89,7 +96,14 @@ class DataAnalyzer:
             "ai_reviewed_prs_count": ai_reviewed_prs,
         }
 
-        logger.info(f"Phase 1 Summary Stats: {stats}")
+        # Save summary statistics JSON
+        import json
+        stats_file = "phase_1_deliverables/summary_statistics.json"
+        os.makedirs(os.path.dirname(stats_file), exist_ok=True)
+        with open(stats_file, "w", encoding="utf-8") as f:
+            json.dump(stats, f, indent=2)
+
+        logger.info(f"Phase 1 Summary Stats saved to {stats_file}: {stats}")
         return stats
 
     def generate_eda_plots(self, df: pd.DataFrame) -> List[str]:
