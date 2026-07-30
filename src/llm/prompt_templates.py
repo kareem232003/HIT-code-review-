@@ -26,7 +26,8 @@ class PromptBuilder:
     @staticmethod
     def build_context_payload(pr: Dict[str, Any], context_level: int) -> str:
         """Formats the input context text corresponding to Level 1, 2, 3, or 4."""
-        diff_code = pr.get("diff_code") or pr.get("diff") or pr.get("code_snippet") or "# [No Code Diff Provided]"
+        diff_code = (pr.get("diff_code") or pr.get("patch") or
+                     pr.get("diff") or pr.get("code_snippet") or "# [No Code Diff Provided]")
         title = pr.get("title") or "No Title"
         body = pr.get("body") or "No Description"
         commit_msg = pr.get("commit_message") or "No Commit Message"
@@ -94,18 +95,24 @@ class PromptBuilder:
         if strategy == 2:
             few_shot_examples = (
                 "### IN-CONTEXT EXAMPLES FOR REFERENCE:\n"
-                "Example 1:\n"
-                "Diff: + def add(a, b): return a + b\n"
-                "PR Description: Fix addition helper\n"
+                "Example 1 (MERGED):\n"
+                "Title: Fix NullPointerException in UserService.getById()\n"
+                "Diff: - return userRepo.findById(id); + return userRepo.findById(id).orElseThrow(() -> new EntityNotFoundException(id));\n"
                 "Decision: MERGED\n"
-                "Reasoning: Clean targeted bugfix with description.\n"
-                "Review Comment: Good implementation. Concise and clear.\n\n"
-                "Example 2:\n"
-                "Diff: 2,000 line refactor without docs\n"
-                "PR Description: Refactor all core modules\n"
+                "Reasoning: Targeted single-line fix with correct exception handling. Small scope, clear intent, no side-effects.\n"
+                "Review Comment: Good defensive fix. Consider adding a unit test for the not-found case.\n\n"
+                "Example 2 (REJECTED):\n"
+                "Title: Refactor entire authentication module\n"
+                "Diff: 800+ lines changed across 12 files, no tests added\n"
                 "Decision: REJECTED\n"
-                "Reasoning: Massive un-reviewed architectural change without documentation or unit tests.\n"
-                "Review Comment: Please split this massive PR into smaller feature units with test coverage.\n\n"
+                "Reasoning: Massive scope with no test coverage or documentation. High regression risk without incremental review.\n"
+                "Review Comment: Please split into smaller PRs per feature. Add unit tests before merging auth changes.\n\n"
+                "Example 3 (MERGED):\n"
+                "Title: Add retry logic to HTTP client with exponential backoff\n"
+                "Diff: + for attempt in range(max_retries): + time.sleep(2 ** attempt) + response = requests.get(url)\n"
+                "Decision: MERGED\n"
+                "Reasoning: Well-scoped reliability improvement with standard backoff pattern. Low risk, clear benefit.\n"
+                "Review Comment: Solid implementation. Add a jitter term to avoid thundering herd under load.\n\n"
             )
 
         cot_instruction = ""

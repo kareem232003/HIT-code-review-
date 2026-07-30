@@ -14,13 +14,32 @@ from src.preprocessing.cleaning import clean_text
 logger = logging.getLogger(__name__)
 
 
-def compute_ast_features(code_snippet: str) -> Dict[str, int]:
-    """Counts AST nodes and computes tree depth for code snippets using ast/tree-sitter fallback."""
-    if not code_snippet or not code_snippet.strip():
+def extract_code_from_diff(diff_code: str) -> str:
+    """Extracts added and modified code lines from raw unified diff text."""
+    if not diff_code or not diff_code.strip():
+        return ""
+    code_lines = []
+    for line in diff_code.splitlines():
+        # Ignore diff header metadata lines
+        if line.startswith("---") or line.startswith("+++") or line.startswith("@@") or line.startswith("diff --git"):
+            continue
+        # Extract added lines (remove leading +)
+        if line.startswith("+"):
+            code_lines.append(line[1:])
+        elif not line.startswith("-"):
+            # Context line
+            code_lines.append(line)
+    return "\n".join(code_lines)
+
+
+def compute_ast_features(diff_code: str) -> Dict[str, int]:
+    """Counts AST nodes and computes tree depth for code snippets extracted from diffs."""
+    clean_code = extract_code_from_diff(diff_code)
+    if not clean_code or not clean_code.strip():
         return {"ast_node_count": 0, "ast_depth": 0}
     try:
         import ast
-        tree = ast.parse(code_snippet)
+        tree = ast.parse(clean_code)
         nodes = list(ast.walk(tree))
         
         def get_depth(node) -> int:
@@ -32,24 +51,31 @@ def compute_ast_features(code_snippet: str) -> Dict[str, int]:
         depth = get_depth(tree)
         return {"ast_node_count": len(nodes), "ast_depth": depth}
     except Exception:
-        # Fallback estimation based on statement tokens
-        words = code_snippet.split()
-        return {"ast_node_count": len(words), "ast_depth": 1 if words else 0}
+        # Fallback structural estimation based on code tokens and indentation block depth
+        lines = [l for l in clean_code.splitlines() if l.strip()]
+        words = clean_code.split()
+        max_indent = 1
+        for l in lines:
+            indent = (len(l) - len(l.lstrip())) // 4 + 1
+            if indent > max_indent:
+                max_indent = indent
+        return {"ast_node_count": max(len(words), len(lines)), "ast_depth": max_indent}
 
 
-def compute_cfg_features(code_snippet: str) -> Dict[str, int]:
+def compute_cfg_features(diff_code: str) -> Dict[str, int]:
     """Constructs a Control Flow Graph (CFG) using networkx and computes nodes, edges, and cyclomatic complexity."""
-    if not code_snippet or not code_snippet.strip():
+    clean_code = extract_code_from_diff(diff_code)
+    if not clean_code or not clean_code.strip():
         return {"cfg_node_count": 0, "cfg_edge_count": 0, "cfg_complexity": 0}
     try:
         import networkx as nx
-        lines = [line.strip() for line in code_snippet.splitlines() if line.strip()]
+        lines = [line.strip() for line in clean_code.splitlines() if line.strip()]
         G = nx.DiGraph()
         for i in range(len(lines)):
             G.add_node(i, label=lines[i][:20])
             if i > 0:
                 G.add_edge(i - 1, i)
-            if any(lines[i].startswith(kw) for kw in ("if", "elif", "for", "while", "except", "def", "class")):
+            if any(lines[i].startswith(kw) or f" {kw} " in lines[i] for kw in ("if", "elif", "else", "for", "while", "except", "def", "class", "switch", "case", "return", "catch")):
                 if i + 2 < len(lines):
                     G.add_edge(i, i + 2)
         n = G.number_of_nodes()
@@ -123,6 +149,30 @@ def build_feature_dataframe(pr_records: List[Dict[str, Any]]) -> pd.DataFrame:
     return df
 
 
+def extract_features_from_db(db_path: str = "database/code_review.db") -> pd.DataFrame:
+    """Queries database using SQL JOIN across pull_requests and commits to construct complete feature matrix."""
+    import sqlite3
+    if not os.path.exists(db_path):
+        raise FileNotFoundError(f"Database file not found at {db_path}")
+
+    conn = sqlite3.connect(db_path)
+    df_pr = pd.read_sql_query("""
+        SELECT 
+            pr.id, pr.repository_id, pr.merged, pr.title, pr.body, pr.diff_code,
+            pr.additions, pr.deletions, pr.changed_files,
+            pr.is_ai_generated, pr.is_ai_reviewed,
+            COALESCE(GROUP_CONCAT(c.message, ' '), '') as commit_message
+        FROM pull_requests pr
+        LEFT JOIN commits c ON pr.id = c.pr_id
+        GROUP BY pr.id
+    """, conn)
+    conn.close()
+
+    records = df_pr.to_dict(orient="records")
+    logger.info(f"Loaded {len(records)} PR records from database with joined commit messages.")
+    return build_feature_dataframe(records)
+
+
 def save_feature_dataset(df: pd.DataFrame, output_path: str = "data/features/ml_dataset.parquet") -> None:
     """Saves feature dataframe to parquet and csv file formats."""
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
@@ -130,4 +180,5 @@ def save_feature_dataset(df: pd.DataFrame, output_path: str = "data/features/ml_
     csv_path = output_path.replace(".parquet", ".csv")
     df.to_csv(csv_path, index=False)
     logger.info(f"Saved feature dataset with {len(df)} rows to {output_path} and {csv_path}")
+
 

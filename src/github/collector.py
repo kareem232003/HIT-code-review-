@@ -242,6 +242,10 @@ class GitHubCollector:
                         has_ai_reviewer = True
                         break
 
+                # Fetch raw code diff via REST API
+                from src.github.backfill_diffs import fetch_pr_diff
+                diff_code_text = fetch_pr_diff(owner, name, pr_node["number"])
+
                 pr_item = PullRequest(
                     id=pr_node["id"],
                     repository_id=repo_obj["id"],
@@ -258,7 +262,8 @@ class GitHubCollector:
                     changed_files=pr_node.get("changedFiles", 0),
                     url=pr_node.get("url", ""),
                     is_ai_generated=is_ai_code,
-                    is_ai_reviewed=has_ai_reviewer
+                    is_ai_reviewed=has_ai_reviewer,
+                    diff_code=diff_code_text
                 )
                 prs_list.append(pr_item)
 

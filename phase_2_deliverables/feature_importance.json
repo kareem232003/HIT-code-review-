@@ -1,97 +1,97 @@
 [
   {
     "feature": "body_char_len",
-    "importance": 0.14306488589129648,
-    "percentage": 14.30648857482316
+    "importance": 0.1086708280704403,
+    "percentage": 10.86708279617695
   },
   {
     "feature": "body_word_len",
-    "importance": 0.14073123294438783,
-    "percentage": 14.07312328036566
+    "importance": 0.10410673958378669,
+    "percentage": 10.410673947967997
   },
   {
     "feature": "deletion_ratio",
-    "importance": 0.12810019888219687,
-    "percentage": 12.810019875409667
+    "importance": 0.0880202697014832,
+    "percentage": 8.802026961346295
   },
   {
     "feature": "title_char_len",
-    "importance": 0.12784636919423856,
-    "percentage": 12.784636906639218
-  },
-  {
-    "feature": "additions",
-    "importance": 0.09120853237912252,
-    "percentage": 9.120853228791399
-  },
-  {
-    "feature": "total_changes",
-    "importance": 0.08954438697241093,
-    "percentage": 8.954438688286654
-  },
-  {
-    "feature": "deletions",
-    "importance": 0.08149094281686559,
-    "percentage": 8.149094273537463
-  },
-  {
-    "feature": "title_word_len",
-    "importance": 0.0785135934691355,
-    "percentage": 7.85135933906219
-  },
-  {
-    "feature": "changed_files",
-    "importance": 0.0576310301839479,
-    "percentage": 5.763103012631687
-  },
-  {
-    "feature": "has_fix",
-    "importance": 0.030013580075076898,
-    "percentage": 3.0013580045063315
-  },
-  {
-    "feature": "has_test",
-    "importance": 0.02217894068100772,
-    "percentage": 2.2178940658828776
-  },
-  {
-    "feature": "has_refactor",
-    "importance": 0.009676306510313233,
-    "percentage": 0.9676306500636926
-  },
-  {
-    "feature": "cfg_node_count",
-    "importance": 0.0,
-    "percentage": 0.0
-  },
-  {
-    "feature": "ast_node_count",
-    "importance": 0.0,
-    "percentage": 0.0
-  },
-  {
-    "feature": "ast_depth",
-    "importance": 0.0,
-    "percentage": 0.0
-  },
-  {
-    "feature": "cfg_complexity",
-    "importance": 0.0,
-    "percentage": 0.0
-  },
-  {
-    "feature": "cfg_edge_count",
-    "importance": 0.0,
-    "percentage": 0.0
+    "importance": 0.0785521499193349,
+    "percentage": 7.855214984078277
   },
   {
     "feature": "commit_msg_char_len",
-    "importance": 0.0,
-    "percentage": 0.0
+    "importance": 0.0676403987779728,
+    "percentage": 6.764039871033241
   },
   {
     "feature": "commit_msg_word_len",
-    "importance": 0.0,
-    "percentage": 0.0
+    "importance": 0.060036158125563684,
+    "percentage": 6.003615806552753
+  },
+  {
+    "feature": "deletions",
+    "importance": 0.05658543132344669,
+    "percentage": 5.658543126686126
+  },
+  {
+    "feature": "total_changes",
+    "importance": 0.053716760861080924,
+    "percentage": 5.3716760807364174
+  },
+  {
+    "feature": "ast_node_count",
+    "importance": 0.05221713368882337,
+    "percentage": 5.2217133636606246
+  },
+  {
+    "feature": "additions",
+    "importance": 0.05161086687816735,
+    "percentage": 5.1610866826556485
+  },
+  {
+    "feature": "cfg_complexity",
+    "importance": 0.04576504561622569,
+    "percentage": 4.576504557046065
+  },
+  {
+    "feature": "cfg_node_count",
+    "importance": 0.0453833634589721,
+    "percentage": 4.538336341358875
+  },
+  {
+    "feature": "title_word_len",
+    "importance": 0.0440762553560131,
+    "percentage": 4.407625531193685
+  },
+  {
+    "feature": "cfg_edge_count",
+    "importance": 0.04106481084258958,
+    "percentage": 4.106481080152478
+  },
+  {
+    "feature": "changed_files",
+    "importance": 0.032203721714073215,
+    "percentage": 3.2203721681869495
+  },
+  {
+    "feature": "ast_depth",
+    "importance": 0.023941594356704187,
+    "percentage": 2.3941594332762595
+  },
+  {
+    "feature": "has_fix",
+    "importance": 0.02096262780296982,
+    "percentage": 2.0962627782007197
+  },
+  {
+    "feature": "has_test",
+    "importance": 0.01893089635804149,
+    "percentage": 1.8930896339110597
+  },
+  {
+    "feature": "has_refactor",
+    "importance": 0.006514947564310848,
+    "percentage": 0.6514947557795902
   }
 ]

@@ -31,17 +31,17 @@ class Phase4Evaluator(Phase3Evaluator):
                 df_merged = pd.read_sql_query("""
                     SELECT pr.*, GROUP_CONCAT(rc.body, ' | ') as human_review_comments
                     FROM pull_requests pr
-                    LEFT JOIN reviews r ON pr.id = r.pr_id
-                    LEFT JOIN review_comments rc ON r.id = rc.review_id
-                    WHERE pr.is_ai_generated = 1 AND pr.merged = 1
+                    JOIN reviews r ON pr.id = r.pr_id
+                    JOIN review_comments rc ON r.id = rc.review_id
+                    WHERE pr.is_ai_generated = 1 AND pr.merged = 1 AND rc.body IS NOT NULL AND LENGTH(rc.body) > 10
                     GROUP BY pr.id LIMIT ?
                 """, conn, params=(half_limit,))
                 df_rejected = pd.read_sql_query("""
                     SELECT pr.*, GROUP_CONCAT(rc.body, ' | ') as human_review_comments
                     FROM pull_requests pr
-                    LEFT JOIN reviews r ON pr.id = r.pr_id
-                    LEFT JOIN review_comments rc ON r.id = rc.review_id
-                    WHERE pr.is_ai_generated = 1 AND pr.merged = 0
+                    JOIN reviews r ON pr.id = r.pr_id
+                    JOIN review_comments rc ON r.id = rc.review_id
+                    WHERE pr.is_ai_generated = 1 AND pr.merged = 0 AND rc.body IS NOT NULL AND LENGTH(rc.body) > 10
                     GROUP BY pr.id LIMIT ?
                 """, conn, params=(half_limit,))
                 conn.close()

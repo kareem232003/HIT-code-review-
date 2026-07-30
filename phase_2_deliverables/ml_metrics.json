@@ -1,23 +1,23 @@
 {
   "RandomForest": {
-    "accuracy": 0.75,
-    "precision": 0.7654,
-    "recall": 0.7126,
-    "f1_score": 0.7381,
-    "roc_auc": 0.7876
+    "accuracy": 0.6932,
+    "precision": 0.6941,
+    "recall": 0.6782,
+    "f1_score": 0.686,
+    "roc_auc": 0.7783
   },
   "SVM": {
-    "accuracy": 0.7159,
-    "precision": 0.7681,
-    "recall": 0.6092,
-    "f1_score": 0.6795,
-    "roc_auc": 0.7868
+    "accuracy": 0.7102,
+    "precision": 0.7045,
+    "recall": 0.7126,
+    "f1_score": 0.7086,
+    "roc_auc": 0.7739
   },
   "LogisticRegression": {
-    "accuracy": 0.6591,
-    "precision": 0.6667,
-    "recall": 0.6207,
-    "f1_score": 0.6429,
-    "roc_auc": 0.7421
+    "accuracy": 0.6761,
+    "precision": 0.663,
+    "recall": 0.7011,
+    "f1_score": 0.6816,
+    "roc_auc": 0.7578
   }
 }

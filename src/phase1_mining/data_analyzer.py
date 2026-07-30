@@ -48,11 +48,12 @@ class DataAnalyzer:
         """, conn)
         conn.close()
 
-        # Compute resolution latency in hours
+        # Compute resolution latency in hours (only for PRs with valid closed_at timestamps)
         created_dt = pd.to_datetime(df_prs["created_at"], errors="coerce")
         closed_dt = pd.to_datetime(df_prs["closed_at"], errors="coerce")
         df_prs["resolution_hours"] = (closed_dt - created_dt).dt.total_seconds() / 3600.0
-        df_prs["resolution_hours"] = df_prs["resolution_hours"].fillna(0).clip(lower=0)
+        # Clip negative latencies due to timestamp jitter, but do NOT fill missing closed_at with 0
+        df_prs.loc[df_prs["resolution_hours"].notna(), "resolution_hours"] = df_prs["resolution_hours"].clip(lower=0)
 
         logger.info(f"Loaded {len(df_prs)} pull request records for EDA.")
         return df_prs
@@ -67,8 +68,11 @@ class DataAnalyzer:
         ai_generated_prs = int(df["is_ai_generated"].sum()) if "is_ai_generated" in df else 0
         ai_reviewed_prs = int(df["is_ai_reviewed"].sum()) if "is_ai_reviewed" in df else 0
 
-        avg_resolution_merged = float(df[df["merged"] == 1]["resolution_hours"].median()) if merged_prs > 0 else 0.0
-        avg_resolution_unmerged = float(df[df["merged"] == 0]["resolution_hours"].median()) if unmerged_prs > 0 else 0.0
+        valid_merged_latency = df[(df["merged"] == 1) & df["resolution_hours"].notna()]["resolution_hours"]
+        valid_unmerged_latency = df[(df["merged"] == 0) & df["resolution_hours"].notna()]["resolution_hours"]
+
+        avg_resolution_merged = float(valid_merged_latency.median()) if len(valid_merged_latency) > 0 else 0.0
+        avg_resolution_unmerged = float(valid_unmerged_latency.median()) if len(valid_unmerged_latency) > 0 else 0.0
 
         stats = {
             "total_pull_requests": total_prs,

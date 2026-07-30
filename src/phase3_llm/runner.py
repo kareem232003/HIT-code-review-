@@ -40,7 +40,7 @@ class Phase3Runner:
         os.makedirs(os.path.dirname(self.metrics_output), exist_ok=True)
         os.makedirs(self.deliverables_dir, exist_ok=True)
 
-    def run_phase3_pipeline(self, sample_limit: int = 15) -> Dict[str, Any]:
+    def run_phase3_pipeline(self, sample_limit: int = 20) -> Dict[str, Any]:
         """Runs evaluation loops across 4 Prompting Strategies and 4 Context Levels."""
         logger.info("=== Executing Phase 3: LLM Code Review Experiments (Human Code) ===")
         

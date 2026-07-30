@@ -46,6 +46,7 @@ class PullRequest:
     url: str
     is_ai_generated: bool = False
     is_ai_reviewed: bool = False
+    diff_code: Optional[str] = None
 
 
 @dataclass

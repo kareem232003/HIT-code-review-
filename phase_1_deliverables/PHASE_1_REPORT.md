@@ -51,7 +51,7 @@ The candidate discovery system filtered out non-code and curation repositories t
 - **Reviewer Dynamics**:
   - **Mean Review Comments**: **0.58** comments per PR
   - **Median Resolution Velocity (Merged)**: **7.71** hours
-  - **Median Resolution Velocity (Rejected)**: **0.0** hours
+  - **Median Resolution Velocity (Rejected)**: **10.7** hours
 - **AI Code Detection**:
   - **AI / Bot-Assisted PRs**: **623** (41.53%)
   - **AI-Reviewed PRs**: **53** (3.53%)

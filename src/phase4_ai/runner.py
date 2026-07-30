@@ -39,7 +39,7 @@ class Phase4Runner:
         os.makedirs(os.path.dirname(self.metrics_output), exist_ok=True)
         os.makedirs(self.deliverables_dir, exist_ok=True)
 
-    def run_phase4_pipeline(self, sample_limit: int = 40) -> Dict[str, Any]:
+    def run_phase4_pipeline(self, sample_limit: int = 20) -> Dict[str, Any]:
         """Runs evaluation matrix on AI-generated PRs."""
         logger.info("=== Executing Phase 4: Enhanced LLM Code Review (AI Code) ===")
         

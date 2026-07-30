@@ -56,6 +56,7 @@ class MultiAgentDebateEngine:
             experiment_id=f"debate_pro_{pr_id}"
         )
         pro_argument = pro_res.get("response_text", "Pro-Merge: Changes address key feature requirements.")
+        time.sleep(1.0)
 
         # Round 2: Anti-Merge Agent Argument
         anti_prompt = (
@@ -70,6 +71,7 @@ class MultiAgentDebateEngine:
             experiment_id=f"debate_anti_{pr_id}"
         )
         anti_argument = anti_res.get("response_text", "Anti-Merge: Missing test coverage and doc updates.")
+        time.sleep(1.0)
 
         # Round 3: Senior Architect Judge Verdict
         judge_prompt = (
@@ -97,7 +99,7 @@ class MultiAgentDebateEngine:
 
         # Parse Judge Decision
         pred_class = 0
-        confidence = 0.75
+        p_merged = 0.50
         reasoning = ""
         gen_comment = ""
 
@@ -106,28 +108,34 @@ class MultiAgentDebateEngine:
             if json_match:
                 payload = json.loads(json_match.group(0))
                 pred_str = str(payload.get("prediction", "")).upper()
-                confidence = float(payload.get("confidence", 0.75))
+                raw_conf = payload.get("confidence")
                 reasoning = payload.get("reasoning", "")
                 gen_comment = payload.get("generated_comment", "")
                 if "MERG" in pred_str:
                     pred_class = 1
+                    p_merged = float(raw_conf) if raw_conf is not None else 0.85
                 elif "REJECT" in pred_str or "CLOSE" in pred_str:
                     pred_class = 0
+                    if raw_conf is not None:
+                        c_val = float(raw_conf)
+                        p_merged = (1.0 - c_val) if c_val > 0.5 else c_val
+                    else:
+                        p_merged = 0.15
         except Exception:
             pass
 
         if not gen_comment:
-            # Clean fallback comment extraction stripping transcript headers
             clean_lines = [l for l in judge_text.splitlines() if not l.startswith("###") and not l.startswith("Round")]
             gen_comment = " ".join(clean_lines)[:250] or "Code changes reviewed under multi-agent debate. Approved with minor suggestions."
 
         if "MERG" in judge_text.upper() and pred_class == 0 and "REJECT" not in judge_text.upper():
             pred_class = 1
+            p_merged = 0.75
 
         return {
             "prediction": "MERGED" if pred_class == 1 else "REJECTED",
             "prediction_class": pred_class,
-            "confidence": confidence,
+            "confidence": round(p_merged, 4),
             "reasoning": reasoning or judge_text[:300],
             "generated_comment": gen_comment.strip(),
             "pro_argument": pro_argument[:400],

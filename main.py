@@ -35,17 +35,28 @@ def run_phase_1():
     from src.phase1_mining.data_analyzer import DataAnalyzer
 
     collector = GitHubCollector()
-    candidates_file = "data/repository_candidates.json"
-    if os.path.exists(candidates_file):
-        with open(candidates_file, "r", encoding="utf-8") as f:
-            candidates = json.load(f)
-        logger.info(f"Loaded {len(candidates)} candidate repositories from {candidates_file}.")
-    else:
-        candidates = collector.discover_repositories(min_stars=2000, min_prs=300, limit=5)
+    # Check if database is already populated
+    import sqlite3
+    conn = sqlite3.connect("database/code_review.db")
+    cursor = conn.cursor()
+    cursor.execute("SELECT COUNT(*) FROM pull_requests")
+    db_pr_count = cursor.fetchone()[0]
+    conn.close()
 
-    for repo in candidates:
-        logger.info(f"Collecting PRs for {repo['full_name']}...")
-        collector.collect_repository_prs(owner=repo['owner'], name=repo['name'], target_pr_count=300)
+    if db_pr_count < 1500:
+        candidates_file = "data/repository_candidates.json"
+        if os.path.exists(candidates_file):
+            with open(candidates_file, "r", encoding="utf-8") as f:
+                candidates = json.load(f)
+            logger.info(f"Loaded {len(candidates)} candidate repositories from {candidates_file}.")
+        else:
+            candidates = collector.discover_repositories(min_stars=2000, min_prs=300, limit=5)
+
+        for repo in candidates:
+            logger.info(f"Collecting PRs for {repo['full_name']}...")
+            collector.collect_repository_prs(owner=repo['owner'], name=repo['name'], target_pr_count=300)
+    else:
+        logger.info(f"Database already populated with {db_pr_count} PR records. Skipping GraphQL re-collection.")
     
     logger.info("=== Running Phase 1 Exploratory Data Analysis & Plot Generation ===")
     analyzer = DataAnalyzer()
@@ -61,19 +72,10 @@ def run_phase_2():
     logger.info("=== Executing Phase 2: Feature Extraction & ML Model Training ===")
     import sqlite3
     import pandas as pd
-    from src.features.extraction import build_feature_dataframe, save_feature_dataset
+    from src.features.extraction import extract_features_from_db, save_feature_dataset
     from src.phase2_ml.trainer import MLTrainer
 
-    conn = sqlite3.connect("database/code_review.db")
-    df_prs = pd.read_sql_query("SELECT * FROM pull_requests", conn)
-    conn.close()
-
-    if len(df_prs) == 0:
-        logger.warning("No PR records found in database. Run Phase 1 first.")
-        return
-
-    pr_records = df_prs.to_dict(orient="records")
-    df_features = build_feature_dataframe(pr_records)
+    df_features = extract_features_from_db("database/code_review.db")
     save_feature_dataset(df_features, "data/features/ml_dataset.parquet")
     logger.info(f"Generated {len(df_features)} feature records in data/features/ml_dataset.parquet.")
 

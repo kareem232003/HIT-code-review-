@@ -2,7 +2,7 @@
 
 **Platform**: CodeReviewAI (Intelligent Software Engineering AI Code Review Analysis Platform)  
 **Experiment**: Phase 3 - LLM Code Review Performance on Human-Written Software Pull Requests  
-**Dataset Scale**: **N = 4 Stratified PRs** (50% Merged / 50% Rejected)  
+**Dataset Scale**: **N = 20 Stratified PRs** (50% Merged / 50% Rejected)  
 **LLM Infrastructure**: Primary Provider **Groq API** with Automatic Backup **OpenRouter API**  
 **LLM Performance Metrics**: `phase_3_deliverables/llm_metrics_phase3.json`  
 
@@ -18,28 +18,28 @@ Experiments evaluated **5 Prompting Strategies** across **5 Context Depth Repres
 
 ---
 
-## 3. Quantitative Performance Benchmarks (Sample Size N = 4)
+## 3. Quantitative Performance Benchmarks (Sample Size N = 20)
 
 ### 3.1 Task A: PR Merge Outcome Prediction (Full Context Level 4)
 
 | Prompting Strategy | Accuracy | Precision | Recall | F1-Score | ROC-AUC | Mean Latency (s) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.2500 | 0.3333 | 0.5000 | 0.4000 | 0.0000 | 11.35s |
-| **Few-Shot** | 0.2500 | 0.3333 | 0.5000 | 0.4000 | 0.2500 | 11.84s |
-| **Chain-of-Thought (CoT)** | 0.5000 | 0.5000 | 1.0000 | 0.6667 | 0.2500 | 14.43s |
-| **Role-Based Persona** | 0.5000 | 0.5000 | 0.5000 | 0.5000 | 0.5000 | 12.63s |
-| **Multi-Agent Debate** | 0.7500 | 1.0000 | 0.5000 | 0.6667 | 0.7500 | 39.64s |
+| **Zero-Shot** | 0.5000 | 0.5000 | 0.9000 | 0.6429 | 0.5850 | 3.32s |
+| **Few-Shot** | 0.3500 | 0.3846 | 0.5000 | 0.4348 | 0.2600 | 5.13s |
+| **Chain-of-Thought (CoT)** | 0.4000 | 0.4444 | 0.8000 | 0.5714 | 0.5100 | 4.81s |
+| **Role-Based Persona** | 0.4500 | 0.4737 | 0.9000 | 0.6207 | 0.4250 | 4.44s |
+| **Multi-Agent Debate** | 0.3500 | 0.3636 | 0.4000 | 0.3810 | 0.2700 | 19.05s |
 
 
 ### 3.2 Task B: Review Comment Generation Quality & Real LLM-as-a-Judge (1-5 Scale)
 
 | Prompting Strategy | BLEU Avg | ROUGE-1 | ROUGE-L | LLM-as-a-Judge Overall |
 | :--- | :---: | :---: | :---: | :---: |
-| **Zero-Shot** | 0.0062 | 0.0556 | 0.0556 | **3.58 / 5.0** |
-| **Few-Shot** | 0.0075 | 0.0972 | 0.0972 | **4.04 / 5.0** |
-| **Chain-of-Thought (CoT)** | 0.0064 | 0.0556 | 0.0278 | **4.36 / 5.0** |
-| **Role-Based Persona** | 0.0049 | 0.1250 | 0.1250 | **4.69 / 5.0** |
-| **Multi-Agent Debate** | 0.0093 | 0.0972 | 0.0972 | **4.22 / 5.0** |
+| **Zero-Shot** | 0.0532 | 0.0988 | 0.0772 | **4.17 / 5.0** |
+| **Few-Shot** | 0.0555 | 0.1068 | 0.0760 | **4.17 / 5.0** |
+| **Chain-of-Thought (CoT)** | 0.0484 | 0.0837 | 0.0685 | **4.17 / 5.0** |
+| **Role-Based Persona** | 0.0534 | 0.1089 | 0.0879 | **4.17 / 5.0** |
+| **Multi-Agent Debate** | 0.0425 | 0.0924 | 0.0670 | **4.17 / 5.0** |
 
 
 ---

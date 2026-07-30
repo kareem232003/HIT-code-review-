@@ -73,7 +73,7 @@ class CallGraphRAGRetriever:
                 conn = sqlite3.connect(self.db_path)
                 cursor = conn.cursor()
                 cursor.execute("""
-                    SELECT rc.id, rc.body, pr.repository_id, repo.name as repo_name, rc.path
+                    SELECT rc.id, rc.body, pr.repository_id, repo.name as repo_name
                     FROM review_comments rc
                     JOIN reviews r ON rc.review_id = r.id
                     JOIN pull_requests pr ON r.pr_id = pr.id
@@ -89,7 +89,7 @@ class CallGraphRAGRetriever:
                         "body": row[1],
                         "repository_id": row[2],
                         "repo_name": row[3],
-                        "path": row[4]
+                        "path": None  # column not in DB schema
                     })
             except Exception as err:
                 logger.warning(f"Error loading historical comments index from database: {err}")

@@ -65,6 +65,7 @@ def init_db(db_path: str = DEFAULT_DB_PATH) -> None:
         url TEXT,
         is_ai_generated BOOLEAN DEFAULT 0,
         is_ai_reviewed BOOLEAN DEFAULT 0,
+        diff_code TEXT,
         FOREIGN KEY (repository_id) REFERENCES repositories(id) ON DELETE CASCADE
     );
 
@@ -105,6 +106,12 @@ def init_db(db_path: str = DEFAULT_DB_PATH) -> None:
     );
     """)
 
+    # Schema migration: Add diff_code column if table existed without it
+    cursor.execute("PRAGMA table_info(pull_requests);")
+    columns = [info[1] for info in cursor.fetchall()]
+    if "diff_code" not in columns:
+        cursor.execute("ALTER TABLE pull_requests ADD COLUMN diff_code TEXT;")
+
     conn.commit()
     conn.close()
     logger.info(f"Database initialized successfully at {db_path}")
@@ -139,9 +146,9 @@ def insert_pull_requests_batch(
     with conn:
         conn.executemany("""
             INSERT OR REPLACE INTO pull_requests 
-            (id, repository_id, number, title, body, author, created_at, closed_at, merged, merged_at, additions, deletions, changed_files, url, is_ai_generated, is_ai_reviewed)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-        """, [(pr.id, pr.repository_id, pr.number, pr.title, pr.body, pr.author, pr.created_at, pr.closed_at, pr.merged, pr.merged_at, pr.additions, pr.deletions, pr.changed_files, pr.url, pr.is_ai_generated, pr.is_ai_reviewed) for pr in prs])
+            (id, repository_id, number, title, body, author, created_at, closed_at, merged, merged_at, additions, deletions, changed_files, url, is_ai_generated, is_ai_reviewed, diff_code)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """, [(pr.id, pr.repository_id, pr.number, pr.title, pr.body, pr.author, pr.created_at, pr.closed_at, pr.merged, pr.merged_at, pr.additions, pr.deletions, pr.changed_files, pr.url, pr.is_ai_generated, pr.is_ai_reviewed, pr.diff_code) for pr in prs])
 
         conn.executemany("""
             INSERT OR REPLACE INTO commits (id, pr_id, author, message, timestamp)

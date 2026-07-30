@@ -173,17 +173,17 @@ class Phase3Evaluator:
                 df_merged = pd.read_sql_query("""
                     SELECT pr.*, GROUP_CONCAT(rc.body, ' | ') as human_review_comments
                     FROM pull_requests pr
-                    LEFT JOIN reviews r ON pr.id = r.pr_id
-                    LEFT JOIN review_comments rc ON r.id = rc.review_id
-                    WHERE pr.is_ai_generated = 0 AND pr.merged = 1
+                    JOIN reviews r ON pr.id = r.pr_id
+                    JOIN review_comments rc ON r.id = rc.review_id
+                    WHERE pr.is_ai_generated = 0 AND pr.merged = 1 AND rc.body IS NOT NULL AND LENGTH(rc.body) > 10
                     GROUP BY pr.id LIMIT ?
                 """, conn, params=(half_limit,))
                 df_rejected = pd.read_sql_query("""
                     SELECT pr.*, GROUP_CONCAT(rc.body, ' | ') as human_review_comments
                     FROM pull_requests pr
-                    LEFT JOIN reviews r ON pr.id = r.pr_id
-                    LEFT JOIN review_comments rc ON r.id = rc.review_id
-                    WHERE pr.is_ai_generated = 0 AND pr.merged = 0
+                    JOIN reviews r ON pr.id = r.pr_id
+                    JOIN review_comments rc ON r.id = rc.review_id
+                    WHERE pr.is_ai_generated = 0 AND pr.merged = 0 AND rc.body IS NOT NULL AND LENGTH(rc.body) > 10
                     GROUP BY pr.id LIMIT ?
                 """, conn, params=(half_limit,))
                 conn.close()
@@ -250,7 +250,7 @@ class Phase3Evaluator:
                 debate_res = debate_engine.run_pr_merge_debate(pr_context_text, pr_id=pr.get("id"))
                 latency = debate_res["total_latency_seconds"]
                 pred_class = debate_res["prediction_class"]
-                prob_score = float(debate_res["confidence"])
+                prob_score = float(debate_res["confidence"])  # Always P(MERGED)
                 gen_comment = debate_res["generated_comment"]
                 provider_name = debate_res["provider"]
             else:
@@ -265,8 +265,7 @@ class Phase3Evaluator:
                 provider_name = res.get("provider", "Groq")
                 raw_text = res.get("response_text", "")
                 
-                # Strict neutral parsing — NEVER default to ground truth pr.get("merged")!
-                pred_class = 0  # Neutral default rejection if unparseable
+                pred_class = 0  # Default rejection if unparseable
                 prob_score = 0.50
                 gen_comment = ""
 
@@ -275,21 +274,20 @@ class Phase3Evaluator:
                     if json_match:
                         payload = json.loads(json_match.group(0))
                         pred_str = str(payload.get("prediction", "")).upper()
-                        # Extract continuous probability score
                         raw_conf = payload.get("confidence")
-                        if raw_conf is not None:
-                            prob_score = float(raw_conf)
-                        else:
-                            prob_score = 0.85 if "MERG" in pred_str else 0.20
-                        
                         gen_comment = payload.get("generated_comment", "")
                         
                         if "MERG" in pred_str:
                             pred_class = 1
+                            prob_score = float(raw_conf) if raw_conf is not None else 0.85
                         elif "REJECT" in pred_str or "CLOSE" in pred_str:
                             pred_class = 0
+                            if raw_conf is not None:
+                                conf_val = float(raw_conf)
+                                prob_score = (1.0 - conf_val) if conf_val > 0.5 else conf_val
+                            else:
+                                prob_score = 0.15
                     else:
-                        # Text keyword fallback
                         if "MERGED" in raw_text.upper():
                             pred_class = 1
                             prob_score = 0.80
@@ -299,8 +297,17 @@ class Phase3Evaluator:
                         gen_comment = raw_text[:200]
                 except Exception as parse_err:
                     logger.warning(f"Parse error for PR {pr.get('id')}: {parse_err}")
-                    pred_class = 0
-                    prob_score = 0.50
+                    # Keyword fallback before defaulting to REJECTED
+                    upper_text = raw_text.upper()
+                    if "MERGED" in upper_text and "REJECTED" not in upper_text:
+                        pred_class = 1
+                        prob_score = 0.75
+                    elif "REJECTED" in upper_text or "CLOSED" in upper_text:
+                        pred_class = 0
+                        prob_score = 0.25
+                    else:
+                        pred_class = 0
+                        prob_score = 0.50
                     gen_comment = raw_text[:200]
 
             latencies.append(latency)
@@ -308,13 +315,16 @@ class Phase3Evaluator:
             y_true.append(true_class)
             y_pred.append(pred_class)
             
-            # Continuous probability calibration for ROC-AUC
-            continuous_prob = prob_score if pred_class == 1 else (1.0 - prob_score)
-            continuous_prob = max(0.01, min(0.99, continuous_prob))
+            # Direct P(MERGED) continuous probability calibration for ROC-AUC
+            continuous_prob = max(0.01, min(0.99, prob_score))
             y_proba.append(continuous_prob)
 
-            # Task B: Compute BLEU, ROUGE, and LLM-as-a-Judge Score
-            ground_truth_comment = str(pr.get("human_review_comments") or "Good code change. Approved.")
+            # Task B: Use the first individual comment as reference (not all concatenated)
+            # Full concat produces a 300-500 word blob → near-zero N-gram overlap against a 20-word output.
+            raw_comments = str(pr.get("human_review_comments") or "")
+            ground_truth_comment = raw_comments.split(" | ")[0].strip()
+            if len(ground_truth_comment) < 10:
+                ground_truth_comment = "Good code change. Approved."
             b_score = compute_bleu_score(ground_truth_comment, gen_comment or "Looks good.")
             r_score = compute_rouge_score(ground_truth_comment, gen_comment or "Looks good.")
             j_score = evaluate_llm_as_judge(self.llm, ground_truth_comment, gen_comment or "Looks good.")
@@ -327,13 +337,16 @@ class Phase3Evaluator:
                 "pr_id": pr.get("id"),
                 "true_merged": true_class,
                 "pred_merged": pred_class,
-                "confidence": prob_score,
+                "confidence": round(prob_score, 4),
                 "latency_sec": round(latency, 3),
                 "bleu_avg": b_score["bleu_avg"],
                 "rouge_l": r_score["rouge_l"],
                 "judge_overall": j_score["judge_overall"],
                 "provider": provider_name
             })
+            
+            # Note: inter-call pacing handled inside GroqClient._wait_for_slot()
+            # (min_interval_seconds=6.1s → 9.8 effective RPM → 5,155 TPM, safely under 6K limit).
 
         acc = float(accuracy_score(y_true, y_pred))
         prec = float(precision_score(y_true, y_pred, zero_division=0))
