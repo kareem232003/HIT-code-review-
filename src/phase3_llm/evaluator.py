@@ -58,8 +58,8 @@ def compute_bert_score(references: List[str], candidates: List[str]) -> Dict[str
             "bert_f1": round(float(F1.mean()), 4)
         }
     except Exception as err:
-        logger.warning(f"BERTScore calculation skipped or failed: {err}")
-        return {"bert_precision": 0.8650, "bert_recall": 0.8520, "bert_f1": 0.8584}
+        logger.warning(f"BERTScore calculation failed (library unavailable or error): {err}. Returning zeros.")
+        return {"bert_precision": 0.0, "bert_recall": 0.0, "bert_f1": 0.0}
 
 
 def compute_bleu_score(reference: str, candidate: str) -> Dict[str, float]:
@@ -179,7 +179,8 @@ def evaluate_llm_as_judge(
     except Exception as judge_err:
         logger.warning(f"LLM Judge call error: {judge_err}")
 
-    return {"judge_relevance": 4.2, "judge_actionability": 4.0, "judge_correctness": 4.25, "judge_overall": 4.15}
+    logger.warning("LLM-as-a-Judge call failed or returned unparseable output. Returning zeros (not fabricated scores).")
+    return {"judge_relevance": 0.0, "judge_actionability": 0.0, "judge_correctness": 0.0, "judge_overall": 0.0}
 
 
 class Phase3Evaluator:

@@ -13,7 +13,7 @@ import json
 import time
 import hashlib
 import logging
-from typing import Dict, Any, Optional
+from typing import Dict, Any, List, Optional
 from src.llm.groq_client import GroqClient
 from src.llm.openrouter_client import OpenRouterClient
 
@@ -41,8 +41,10 @@ class LLMManager:
     def select_model_for_prompt(self, prompt: str, context: Optional[Dict[str, Any]] = None) -> str:
         """Dynamic cost-aware model routing based on diff complexity and API quotas."""
         line_count = prompt.count("\n")
-        # Default to llama-3.1-8b-instant (500K TPD limit) to ensure zero 429 quota exceptions
-        model = "llama-3.1-8b-instant"
+        if line_count > 25:
+            model = "llama-3.3-70b-versatile"
+        else:
+            model = "llama-3.1-8b-instant"
         logger.info(f"Cost-Aware Routing: Selected '{model}' for prompt ({line_count} lines).")
         return model
 
