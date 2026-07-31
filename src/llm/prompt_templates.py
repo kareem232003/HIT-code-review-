@@ -5,7 +5,7 @@ Constructs structured prompts for 4 Context Levels and 4 Prompting Strategies.
 
 import json
 import logging
-from typing import Dict, Any, List, Optional
+from typing import Dict, Any, List, Optional, Tuple
 
 logger = logging.getLogger(__name__)
 
@@ -100,7 +100,7 @@ class PromptBuilder:
         retrieved_examples: Optional[List[Dict[str, Any]]] = None,
         persona: Optional[str] = None,
         reflection: bool = False
-    ) -> Tuple_Prompt:
+    ) -> Tuple[str, str]:
         """Constructs prompt text and system role for specified context level, strategy, personas, and reflection."""
         context_text = PromptBuilder.build_context_payload(pr, context_level)
 
@@ -184,7 +184,7 @@ class PromptBuilder:
         return user_prompt, system_role
 
     @staticmethod
-    def build_reflection_prompt(initial_response: str, pr: Dict[str, Any], context_level: int = 4) -> Tuple_Prompt:
+    def build_reflection_prompt(initial_response: str, pr: Dict[str, Any], context_level: int = 4) -> Tuple[str, str]:
         """Constructs Stage 2 Reflection prompt feeding Stage 1 reasoning back to the model."""
         context_text = PromptBuilder.build_context_payload(pr, context_level)
         system_role = "You are a Senior Meta-Reviewer and Quality Refinement Engine."
@@ -211,5 +211,4 @@ class PromptBuilder:
         return user_prompt, system_role
 
 
-Tuple_Prompt = Any
 
