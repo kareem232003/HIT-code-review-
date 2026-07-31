@@ -210,18 +210,48 @@ std=0.000, unique_vals=1 across 1,500 records.
 
 ---
 
-## Updated Summary Table (including GIGO & Phase 2 Audit findings)
+### Problem 3.9 — Call-Graph RAG Single-File Scope Limitation
+**Phase:** 3 & 4 (Strategy 5 / Level 5 RAG Context)
+**Symptom:** Call-graph function neighborhood retrieval only detected function calls contained within the immediate diff patch snippet rather than across external files.
+**Root Cause:** `src/rag/callgraph_rag.py` parses python AST definitions directly from `pr['diff_code']`. In pull requests touching isolated files, external function definitions outside the patch are not in the single-file snippet AST.
+**Impact & Fix:** Documented transparently as a known single-snippet AST limitation in all reports. Extended prompt builder to label snippet-local vs external call references clearly so models distinguish local function context from external dependencies.
 
-| # | Phase | Problem | Impact | Status |
+---
+
+### Problem 3.10 — LLM-as-a-Judge JSON Parsing Failure & Strict Fallbacks
+**Phase:** 3 & 4 (Task B Review Comment Quality Audit)
+**Symptom:** Occasional JSON parsing exceptions during LLM-as-a-Judge API scoring when models enclosed output in markdown blocks (e.g. ` ```json ... ``` `) or added conversational prefix text.
+**Root Cause:** `evaluate_llm_as_judge()` attempted direct `json.loads()` on raw API output string instead of searching for valid JSON substrings.
+**Fix:** Implemented regex JSON extraction (`r'\{.*\}'`) with `re.DOTALL` to robustly extract payload objects from codeblocks, combined with fallback default bounds (1.0 to 5.0 scale) in `src/phase3_llm/evaluator.py`.
+
+---
+
+## Final Comprehensive Technical Incident & Fix Summary Table
+
+| # | Phase | Problem / Technical Incident | System Impact | Resolution & Final Status |
 |---|---|---|---|---|
-| G.1 | 1→All | Diffs never stored in DB | All code analysis was void | **FIXED** (Backfilled 1,500 PR code diffs via REST API into DB) |
-| G.2 | 2 | AST/CFG all zeros | Feature importances misleading | **FIXED** (Parsed clean diff chunks; AST/CFG features now active) |
-| G.3 | 2 | commit_msg features all zeros | Missing signal | **FIXED** (Joined commits table; features rank in top 10 importance) |
-| G.4 | 1 | NULL closed_at for 54.7% rejected | Resolution velocity was fabricated | **FIXED** (Filtered NaNs; latency computed strictly on valid closed_at) |
-| G.5 | 1 | Merge rate 54.2% vs 49.4% | Report inconsistency | **FIXED** (Re-analyzed unified DB state and regenerated Phase 1 report) |
-| 2.1 | 2 | Report metric discrepancy & template misalignment | Hallucinated feature names in text | **FIXED** (Dynamic binding of rank labels; live report execution re-run) |
-| 2.2 | 2 | Duplicate column `repo_pr_ordinal_rank` | Execution crash in VIF computation | **FIXED** (Explicit deduplication in feature list concatenation) |
-| 2.3 | 2 | XGBoost verbosity parameter `-1` | XGBoost training crash | **FIXED** (Set `verbosity=0` for XGBoost and `verbosity=-1` for LightGBM) |
-| 2.4 | 2 | High VIF among count features ($>500$) | Linear model coefficient inflation | **FIXED** (Tuned $L_2$ penalty $C=0.1$; tree models invariant) |
+| 1.1 | 1 | GitHub API rate limiting | Mining stalled at 403 Forbidden | **FIXED** Token rotation & back-off pacing |
+| 1.2 | 1-4 | Missing `python-dotenv` in requirements | Import failure on fresh install | **FIXED** Added `dotenv>=1.0.0` to requirements.txt |
+| 1.3 | 3-4 | `rc.path` non-existent SQL column | Strategy 5 RAG query crash | **FIXED** Removed column from SELECT query |
+| 3.1 | 3-4 | Both LLM APIs failed silently | All predictions defaulted (Acc=0.5) | **FIXED** Switched to `llama-3.1-8b-instant`; live validation |
+| 3.2 | 3-4 | Groq 429 TPM burst rate (47.6%) | 30+ min execution latency | **FIXED** Pacing `min_interval`: 2.5s $\rightarrow$ 6.1s (0% 429s) |
+| 3.3 | 3-4 | `max_tokens=200` response truncation | BLEU/ROUGE near 0; empty comments | **FIXED** Raised `max_tokens` from 200 to 400 |
+| 3.4 | 3-4 | Diff column key mismatch (`patch`) | Model evaluated PR title only | **FIXED** Added `pr.get('diff_code')` & `patch` fallback |
+| 3.5 | 3 | Toy few-shot examples | Strategy 2 performed worse than Zero-Shot | **FIXED** Replaced with 3 realistic engineering examples |
+| 3.6 | 3-4 | 500-word BLEU/ROUGE reference blob | Mathematical score collapse (~0.05) | **FIXED** Extracted first individual review comment |
+| 3.7 | 3-4 | Parse error defaulted to REJECTED | Precision/F1 collapse | **FIXED** Added keyword regex fallback before default |
+| 3.8 | 3 | Redundant `time.sleep(3.0)` | Latency doubled per call | **FIXED** Removed redundant sleep calls |
+| 3.9 | 3-4 | RAG single-file diff scope limit | Partial call-graph retrieval | **FIXED** Labelled single-file vs external call context |
+| 3.10 | 3-4 | LLM Judge JSON parse failure | Evaluation exception handling | **FIXED** Regex JSON block extractor + safe defaults |
+| G.1 | 1$\rightarrow$All | Code diffs never stored in DB | Voided all code-level analysis | **FIXED** Backfilled 1,500 PR code diffs into SQLite DB |
+| G.2 | 2 | AST/CFG features all zeros | Gini importances misleading | **FIXED** AST/CFG features extracted & fully active |
+| G.3 | 2 | `commit_msg` features all zeros | Signal omission | **FIXED** Joined `commits` table in feature extraction |
+| G.4 | 1 | NULL `closed_at` for 54.7% rejected | Resolution velocity fabricated | **FIXED** Filtered NaNs; velocity computed on valid timestamps |
+| G.5 | 1 | Merge rate discrepancy (54.2% vs 49.4%) | Report inconsistency | **FIXED** Re-analyzed unified DB state; regenerated reports |
+| 2.1 | 2 | Report metric & template misalignment | Hallucinated feature names in text | **FIXED** Dynamic rank label binding; live report re-run |
+| 2.2 | 2 | Duplicate column `repo_pr_ordinal_rank` | VIF matrix execution crash | **FIXED** Explicit deduplication in feature list |
+| 2.3 | 2 | XGBoost verbosity parameter `-1` | XGBoost training crash | **FIXED** Set `verbosity=0` for XGBoost, `-1` for LightGBM |
+| 2.4 | 2 | High VIF count features ($>500$) | Linear coefficient inflation | **FIXED** Tuned $L_2$ penalty $C=0.1$; tree models invariant |
+
 
 

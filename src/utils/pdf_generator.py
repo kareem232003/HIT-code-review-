@@ -131,48 +131,63 @@ h3 {
     letter-spacing: 0.5px;
 }
 
+/* Page Break Controls */
+h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.figure-container, .alert, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
 /* Tables */
 table {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 0;
-    margin: 18px 0;
-    font-size: 12px;
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid #e2e8f0;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 10px;
+    border: 1px solid #cbd5e1;
+    page-break-inside: auto;
+}
+
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
 }
 
 th {
     background-color: #f1f5f9;
-    color: #334155;
+    color: #1e293b;
     font-weight: 700;
     text-align: left;
-    padding: 10px 14px;
-    border-bottom: 2px solid #cbd5e1;
+    padding: 6px 7px;
+    border: 1px solid #cbd5e1;
+    font-size: 10px;
+    line-height: 1.35;
 }
 
 td {
-    padding: 9px 14px;
-    border-bottom: 1px solid #e2e8f0;
+    padding: 6px 7px;
+    border: 1px solid #e2e8f0;
     color: #334155;
+    font-size: 9.5px;
+    line-height: 1.35;
 }
 
 tr:nth-child(even) td {
     background-color: #f8fafc;
 }
 
-tr:last-child td {
-    border-bottom: none;
-}
-
 /* Callout Alerts */
 .alert {
-    padding: 14px 18px;
+    padding: 12px 16px;
     border-radius: 8px;
-    margin: 18px 0;
-    font-size: 12.5px;
+    margin: 16px 0;
+    font-size: 12px;
     line-height: 1.5;
+    page-break-inside: avoid;
 }
 
 .alert-note {
@@ -202,7 +217,7 @@ tr:last-child td {
 /* Figures & Images */
 .figure-container {
     text-align: center;
-    margin: 22px 0;
+    margin: 20px 0;
     page-break-inside: avoid;
 }
 
@@ -226,20 +241,21 @@ code {
     font-family: 'JetBrains Mono', monospace;
     background-color: #f1f5f9;
     color: #0f172a;
-    padding: 2px 6px;
+    padding: 2px 5px;
     border-radius: 4px;
-    font-size: 11.5px;
+    font-size: 11px;
 }
 
 pre {
     background-color: #0f172a;
     color: #f8fafc;
-    padding: 14px 18px;
+    padding: 12px 16px;
     border-radius: 8px;
     overflow-x: auto;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11.5px;
-    line-height: 1.5;
+    font-size: 11px;
+    line-height: 1.45;
+    page-break-inside: avoid;
 }
 
 pre code {
@@ -250,8 +266,8 @@ pre code {
 
 /* Footer */
 .report-footer {
-    margin-top: 40px;
-    padding-top: 14px;
+    margin-top: 30px;
+    padding-top: 12px;
     border-top: 1px solid #e2e8f0;
     font-size: 10px;
     color: #94a3b8;

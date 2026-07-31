@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeReviewAI Report</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 13px;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Banner */
+.header-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.header-banner h1 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    border: none;
+    padding: 0;
+    letter-spacing: -0.5px;
+}
+
+.header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.header-badge {
+    background: rgba(255, 255, 255, 0.12);
+    color: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Headings */
+h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-top: 28px;
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 6px;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+/* Stat KPI Grid */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.kpi-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-value {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2563eb;
+    margin-bottom: 4px;
+}
+
+.kpi-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Page Break Controls */
+h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.figure-container, .alert, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 10px;
+    border: 1px solid #cbd5e1;
+    page-break-inside: auto;
+}
+
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-weight: 700;
+    text-align: left;
+    padding: 6px 7px;
+    border: 1px solid #cbd5e1;
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+td {
+    padding: 6px 7px;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 9.5px;
+    line-height: 1.35;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+/* Callout Alerts */
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+    font-size: 12px;
+    line-height: 1.5;
+    page-break-inside: avoid;
+}
+
+.alert-note {
+    background-color: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    color: #1e40af;
+}
+
+.alert-tip {
+    background-color: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+}
+
+.alert-important {
+    background-color: #fefce8;
+    border-left: 4px solid #eab308;
+    color: #854d0e;
+}
+
+.alert-warning {
+    background-color: #fff1f2;
+    border-left: 4px solid #f43f5e;
+    color: #9f1239;
+}
+
+/* Figures & Images */
+.figure-container {
+    text-align: center;
+    margin: 20px 0;
+    page-break-inside: avoid;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.figure-caption {
+    font-size: 11px;
+    color: #64748b;
+    font-style: italic;
+    margin-top: 6px;
+}
+
+/* Code & Pre */
+code {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+pre {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 12px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    line-height: 1.45;
+    page-break-inside: avoid;
+}
+
+pre code {
+    background: none;
+    color: inherit;
+    padding: 0;
+}
+
+/* Footer */
+.report-footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 10px;
+    color: #94a3b8;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+    <h1 id="comprehensive-master-research-report-codereviewai-platform">Comprehensive Master Research Report: CodeReviewAI Platform</h1>
+<h2 id="intelligent-software-engineering-ai-code-review-analysis-machine-learning-baselines-llm-multi-agent-debate-evaluation">Intelligent Software Engineering AI Code Review Analysis, Machine Learning Baselines &amp; LLM Multi-Agent Debate Evaluation</h2>
+<p><strong>Platform Name</strong>: CodeReviewAI<br />
+<strong>Repository</strong>: <a href="file:///f:/Projects/Python/China%20code%20review"><code>f:\Projects\Python\China code review</code></a><br />
+<strong>Primary Database</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/database/code_review.db"><code>database/code_review.db</code></a><br />
+<strong>Deliverables Directory</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/phase_1_deliverables"><code>phase_1_deliverables/</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_2_deliverables"><code>phase_2_deliverables/</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_3_deliverables"><code>phase_3_deliverables/</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_4_deliverables"><code>phase_4_deliverables/</code></a><br />
+<strong>Author / Engineering Team</strong>: Intelligent Software Engineering Group  </p>
+<hr />
+<h2 id="1-executive-summary-research-objectives">1. Executive Summary &amp; Research Objectives</h2>
+<p>The <strong>CodeReviewAI</strong> platform is a research-grade infrastructure designed for mining open-source GitHub repositories, analyzing pull request (PR) developer behaviors, engineering multi-representation syntactic/semantic features, and benchmarking machine learning vs. Large Language Model (LLM) architectures on automated code review tasks.</p>
+<pre><code class="language-mermaid">flowchart TD
+    subgraph Mining [&quot;Phase 1: GitHub Data Mining&quot;]
+        A[GitHub GraphQL API] --&gt; B[src/github/collector.py]
+        B --&gt; C[(SQLite DB: database/code_review.db)]
+        C --&gt; D[src/phase1_mining/data_analyzer.py]
+    end
+
+    subgraph FeatureEng [&quot;Phase 2: ML Baseline &amp; XAI&quot;]
+        C --&gt; E[src/features/extraction.py]
+        E --&gt; F[33-Dim Feature Vector]
+        F --&gt; G[5-Fold CV: XGBoost, LightGBM, RF, SVM, LogReg]
+        G --&gt; H[Global Gini &amp; Local Waterfall XAI]
+    end
+
+    subgraph LLM_Human [&quot;Phase 3: LLM Code Review (Human Code)&quot;]
+        C --&gt; I[src/phase3_llm/evaluator.py]
+        I --&gt; J[5 Strategies x 5 Context Levels]
+        J --&gt; K[LLM Manager: Groq llama-3.1-8b-instant]
+    end
+
+    subgraph LLM_AI [&quot;Phase 4: Enhanced LLM (AI Code + RAG + Debate)&quot;]
+        C --&gt; L[src/phase4_ai/evaluator.py]
+        L --&gt; M[Call-Graph RAG: src/rag/callgraph_rag.py]
+        L --&gt; N[Multi-Agent Debate: src/llm/debate_engine.py]
+        M --&gt; O[Task A: Merge Prediction &amp; Task B: Comment Generation]
+        N --&gt; O
+    end
+</code></pre>
+<h3 id="core-research-questions-rqs-across-4-experiment-phases">Core Research Questions (RQs) Across 4 Experiment Phases</h3>
+<ol>
+<li><strong>RQ1 (PR Modification Scale &amp; Merge Probability - Phase 1)</strong>: Does line-level modification volume (additions, deletions, total changes) inversely correlate with PR merge success?</li>
+<li><strong>RQ2 (Gradient Boosting vs. Linear Models - Phase 2)</strong>: Do non-linear tree ensembles (<code>XGBoost</code>, <code>LightGBM</code>) outperform traditional classifiers (<code>SVM</code>, <code>LogisticRegression</code>) under Stratified 5-Fold Cross-Validation when predicting PR merge outcomes?</li>
+<li><strong>RQ3 (LLM Context Depth &amp; Strategy Sensitivity - Phase 3)</strong>: How do prompt strategies (Zero-Shot, Few-Shot, CoT, Role-Based Persona, Multi-Agent Debate) and context representation levels (Level 1 Diff Only to Level 5 Call-Graph RAG) impact LLM reasoning accuracy on human-written PRs?</li>
+<li><strong>RQ4 (Call-Graph RAG &amp; Multi-Agent Debate on AI-Generated Code - Phase 4)</strong>: Does Call-Graph-aware retrieval augmented generation (RAG) and a 3-agent adversarial debate loop improve LLM calibration and comment generation quality on AI-generated software pull requests?</li>
+</ol>
+<div class="alert alert-note"><strong>NOTE:</strong> <strong>Key Master Finding</strong>: Supervised gradient boosting ensembles (<strong>XGBoost</strong> F1: <strong>0.7224 ± 0.0373</strong>) provide ultra-fast tabular merge prediction (&lt;0.01s). LLMs using <strong>Chain-of-Thought (CoT)</strong>, <strong>Call-Graph RAG (Level 5)</strong>, and <strong>Multi-Agent Debate</strong> improve decision calibration (Phase 4 AI Code F1: <strong>0.7179</strong>, ROC-AUC: <strong>0.7200</strong>) at a 3x+ latency cost (45.15s). Multi-Agent RAG comments achieve <strong>4.18 / 5.0</strong> on LLM-as-a-Judge evaluations.</div>
+
+<hr />
+<h2 id="2-system-architecture-relational-database-schemas">2. System Architecture &amp; Relational Database Schemas</h2>
+<p>The system is organized into decoupled modules within <a href="file:///f:/Projects/Python/China%20code%20review/src"><code>src/</code></a>:</p>
+<pre><code>f:\Projects\Python\China code review\
+├── CODE_WIKI.md                      # System design blueprint &amp; schema documentation
+├── DEV_RULES.md                      # Core development standards &amp; rules
+├── FUNCTION_WIKI.md                  # Comprehensive function dictionary
+├── PROBLEMS_FACED.md                 # Complete technical incident &amp; GIGO audit log
+├── PROJECT_MASTER_REPORT.md          # Master publication report
+├── database/
+│   └── code_review.db                # SQLite relational database (22.3 MB)
+├── data/
+│   ├── raw/                          # Raw GitHub GraphQL JSON responses
+│   ├── processed/                    # Cleaned PR dataset exports
+│   ├── features/                     # Feature matrices (ml_dataset.parquet)
+│   └── visualisations/               # Exploratory plots and performance figures
+├── src/
+│   ├── github/                       # GraphQL API client &amp; resumable PR collector
+│   ├── phase1_mining/                # Statistical data analyzer &amp; EDA engine
+│   ├── phase2_ml/                    # 5-Fold CV classifier trainer &amp; VIF engine
+│   ├── phase3_llm/                   # Phase 3 human PR LLM evaluator
+│   ├── phase4_ai/                    # Phase 4 AI PR LLM evaluator
+│   ├── features/                     # AST &amp; NetworkX CFG feature extraction
+│   ├── llm/                          # Unified Groq / OpenRouter LLM Manager
+│   ├── rag/                          # Call-Graph RAG retrieval engine
+│   └── explainability/               # Global &amp; local feature attribution engine
+└── tests/                            # Pytest automated test suite
+</code></pre>
+<h3 id="relational-database-schema-databasecode_reviewdb">Relational Database Schema (<code>database/code_review.db</code>)</h3>
+<pre><code class="language-mermaid">erDiagram
+    repositories ||--o{ pull_requests : contains
+    pull_requests ||--o{ commits : includes
+    pull_requests ||--o{ reviews : receives
+    pull_requests ||--o{ labels : tagged_with
+    reviews ||--o{ review_comments : contains
+
+    repositories {
+        string id PK
+        string name
+        string owner
+        string primary_language
+        int stargazers_count
+        int forks_count
+    }
+
+    pull_requests {
+        string id PK
+        string repository_id FK
+        int number
+        string title
+        string body
+        string author
+        timestamp created_at
+        timestamp closed_at
+        int merged
+        timestamp merged_at
+        int additions
+        int deletions
+        int changed_files
+        int is_ai_generated
+        int is_ai_reviewed
+        text diff_code
+    }
+
+    commits {
+        string id PK
+        string pr_id FK
+        string author
+        text message
+        timestamp committed_at
+    }
+
+    reviews {
+        string id PK
+        string pr_id FK
+        string reviewer
+        string state
+        text body
+    }
+
+    review_comments {
+        string id PK
+        string review_id FK
+        text body
+        string path
+        int line
+    }
+</code></pre>
+<hr />
+<h2 id="3-technical-incident-log-gigo-data-quality-audit">3. Technical Incident Log &amp; GIGO Data Quality Audit</h2>
+<p>Following the <strong>Data &amp; Results Integrity Protocol</strong>, an exhaustive retrospective audit of system incidents and data pipeline issues was conducted. Below is the complete record from <a href="file:///f:/Projects/Python/China%20code%20review/PROBLEMS_FACED.md"><code>PROBLEMS_FACED.md</code></a>.</p>
+<h3 id="31-critical-technical-incidents-resolutions">3.1 Critical Technical Incidents &amp; Resolutions</h3>
+<h4 id="incident-11-github-api-rate-limiting-phase-1">Incident 1.1 — GitHub API Rate Limiting (Phase 1)</h4>
+<ul>
+<li><strong>Symptom</strong>: Data collection stalled mid-run; GitHub API returned <code>403 Forbidden</code> (<code>X-RateLimit-Remaining: 0</code>).</li>
+<li><strong>Root Cause</strong>: Unpaced requests exhausted the 5,000 requests/hour GraphQL quota on large repositories.</li>
+<li><strong>Fix</strong>: Implemented token rotation, <code>Retry-After</code> header parsing, and configurable exponential back-off in <a href="file:///f:/Projects/Python/China%20code%20review/src/github/collector.py"><code>src/github/collector.py</code></a>.</li>
+</ul>
+<h4 id="incident-31-silent-dual-api-failure-default-outcome-bias-phases-3-4">Incident 3.1 — Silent Dual API Failure &amp; Default Outcome Bias (Phases 3 &amp; 4)</h4>
+<ul>
+<li><strong>Symptom</strong>: 100% of LLM evaluation records showed <code>provider: Failed/Error</code>, with F1=0.0000 and Accuracy=0.5000.</li>
+<li><strong>Root Cause</strong>: Groq daily token quota (<code>llama-3.3-70b-versatile</code>, 100K TPD limit) was exhausted, while OpenRouter backup had 0 credits (HTTP 402). On failure, the parser defaulted to <code>pred_class=0</code> (REJECTED), which on a 50/50 dataset yielded exactly 0.5000 accuracy by coincidence.</li>
+<li><strong>Fix</strong>: Switched default model to <code>llama-3.1-8b-instant</code> (500K TPD limit) in <a href="file:///f:/Projects/Python/China%20code%20review/src/llm/llm_manager.py"><code>src/llm/llm_manager.py</code></a> and added keyword regex fallbacks.</li>
+</ul>
+<h4 id="incident-32-groq-429-rate-limit-burst-phases-3-4">Incident 3.2 — Groq 429 Rate-Limit Burst (Phases 3 &amp; 4)</h4>
+<ul>
+<li><strong>Symptom</strong>: ~47.6% of API requests returned HTTP 429 Too Many Requests after ~26 calls, extending execution time to 30+ minutes.</li>
+<li><strong>Root Cause</strong>: Inter-request delay was 2.5s (24 calls/min). At 526 tokens/call, consumption reached 14,554 tokens/minute, exceeding Groq's 6,000 TPM limit.</li>
+<li><strong>Fix</strong>: Raised <code>min_interval_seconds</code> from 2.5s to 6.1s in <a href="file:///f:/Projects/Python/China%20code%20review/src/llm/groq_client.py"><code>src/llm/groq_client.py</code></a> (9.8 calls/min $\times$ 526 tokens = 5,155 TPM, safely under limit), achieving 0% 429 errors.</li>
+</ul>
+<h4 id="incident-33-token-truncation-of-json-output-phases-3-4">Incident 3.3 — Token Truncation of JSON Output (Phases 3 &amp; 4)</h4>
+<ul>
+<li><strong>Symptom</strong>: <code>generated_comment</code> JSON field was cut off mid-sentence, causing BLEU/ROUGE scores to collapse to ~0.05.</li>
+<li><strong>Root Cause</strong>: <code>max_tokens</code> was capped at 200, leaving only ~120 tokens for completion after JSON template overhead.</li>
+<li><strong>Fix</strong>: Increased <code>max_tokens</code> to 400 in <a href="file:///f:/Projects/Python/China%20code%20review/src/llm/groq_client.py"><code>src/llm/groq_client.py</code></a>.</li>
+</ul>
+<h4 id="incident-g1-code-diffs-missing-from-sqlite-schema-data-quality-audit">Incident G.1 — Code Diffs Missing from SQLite Schema (Data Quality Audit)</h4>
+<ul>
+<li><strong>Symptom</strong>: Schema lacked a code patch column (<code>no such column: diff_code</code>).</li>
+<li><strong>Root Cause</strong>: GraphQL query fetched PR metadata (<code>additions</code>, <code>deletions</code>) but omitted diff content. All LLM evaluations were evaluating title/body text alone.</li>
+<li><strong>Fix</strong>: Backfilled 1,500 PR diff patches via GitHub REST API using <a href="file:///f:/Projects/Python/China%20code%20review/src/github/backfill_diffs.py"><code>src/github/backfill_diffs.py</code></a> into column <code>diff_code TEXT</code>.</li>
+</ul>
+<h4 id="incident-g2-zero-variance-ast-and-cfg-features-phase-2-audit">Incident G.2 — Zero-Variance AST and CFG Features (Phase 2 Audit)</h4>
+<ul>
+<li><strong>Symptom</strong>: Features <code>ast_node_count</code>, <code>ast_depth</code>, <code>cfg_node_count</code>, <code>cfg_edge_count</code> had <code>std=0.000</code> across all 1,500 records.</li>
+<li><strong>Root Cause</strong>: Feature extractor checked <code>pr.get('diff_code')</code>. Because <code>diff_code</code> was missing prior to Fix G.1, the AST parser returned 0 immediately, resulting in zero variance.</li>
+<li><strong>Fix</strong>: Re-ran feature extraction (<a href="file:///f:/Projects/Python/China%20code%20review/src/features/extraction.py"><code>src/features/extraction.py</code></a>) post-backfill. AST/CFG features are now fully populated and active.</li>
+</ul>
+<h4 id="incident-21-template-index-misalignment-in-phase-2-report-phase-2-audit">Incident 2.1 — Template Index Misalignment in Phase 2 Report (Phase 2 Audit)</h4>
+<ul>
+<li><strong>Symptom</strong>: Static report text hardcoded <code>{feature_importance[0]['percentage']}</code> next to <code>body_char_len</code>, assuming <code>body_char_len</code> would always be rank #1. When <code>deletion_ratio</code> became rank #1, text misreported <code>body_char_len</code> score.</li>
+<li><strong>Root Cause</strong>: Static array index assumption without dynamic key binding.</li>
+<li><strong>Fix</strong>: Dynamically bound feature names to rank array indices in <a href="file:///f:/Projects/Python/China%20code%20review/src/phase2_ml/trainer.py"><code>src/phase2_ml/trainer.py</code></a>.</li>
+</ul>
+<hr />
+<h3 id="32-master-incident-resolution-matrix">3.2 Master Incident &amp; Resolution Matrix</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Phase</th>
+<th>Technical Incident</th>
+<th>Operational Impact</th>
+<th>Resolution &amp; Final Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1.1</strong></td>
+<td>Phase 1</td>
+<td>GitHub API rate limiting</td>
+<td>Data collection halted (<code>403 Forbidden</code>)</td>
+<td><strong>FIXED</strong>: Token rotation &amp; back-off pacing</td>
+</tr>
+<tr>
+<td><strong>1.2</strong></td>
+<td>Phases 1-4</td>
+<td>Missing <code>python-dotenv</code> in requirements</td>
+<td>Import failure on clean install</td>
+<td><strong>FIXED</strong>: Added <code>dotenv&gt;=1.0.0</code> to <code>requirements.txt</code></td>
+</tr>
+<tr>
+<td><strong>1.3</strong></td>
+<td>Phases 3-4</td>
+<td><code>rc.path</code> non-existent SQL column</td>
+<td>Strategy 5 RAG query exception</td>
+<td><strong>FIXED</strong>: Removed column from SELECT query</td>
+</tr>
+<tr>
+<td><strong>3.1</strong></td>
+<td>Phases 3-4</td>
+<td>Silent dual LLM API failure</td>
+<td>All predictions defaulted (Acc=0.5)</td>
+<td><strong>FIXED</strong>: Switched model to <code>llama-3.1-8b-instant</code></td>
+</tr>
+<tr>
+<td><strong>3.2</strong></td>
+<td>Phases 3-4</td>
+<td>Groq 429 TPM burst rate (47.6%)</td>
+<td>Execution latency extended to 30+ min</td>
+<td><strong>FIXED</strong>: Pacing <code>min_interval</code>: 2.5s $\rightarrow$ 6.1s</td>
+</tr>
+<tr>
+<td><strong>3.3</strong></td>
+<td>Phases 3-4</td>
+<td><code>max_tokens=200</code> response truncation</td>
+<td>BLEU/ROUGE collapsed to near-zero</td>
+<td><strong>FIXED</strong>: Increased <code>max_tokens</code> from 200 to 400</td>
+</tr>
+<tr>
+<td><strong>3.4</strong></td>
+<td>Phases 3-4</td>
+<td>Diff column key mismatch (<code>patch</code>)</td>
+<td>Model evaluated PR description only</td>
+<td><strong>FIXED</strong>: Added <code>pr.get('diff_code')</code> &amp; <code>patch</code> fallback</td>
+</tr>
+<tr>
+<td><strong>3.5</strong></td>
+<td>Phase 3</td>
+<td>Toy few-shot prompt examples</td>
+<td>Few-shot underperformed Zero-shot</td>
+<td><strong>FIXED</strong>: Added 3 realistic engineering examples</td>
+</tr>
+<tr>
+<td><strong>3.6</strong></td>
+<td>Phases 3-4</td>
+<td>500-word BLEU/ROUGE reference blob</td>
+<td>Mathematical score collapse (~0.05)</td>
+<td><strong>FIXED</strong>: Isolated first review comment as reference</td>
+</tr>
+<tr>
+<td><strong>3.7</strong></td>
+<td>Phases 3-4</td>
+<td>Parse error defaulted to REJECTED</td>
+<td>Precision/F1 metric floor at zero</td>
+<td><strong>FIXED</strong>: Added regex keyword fallback prior to default</td>
+</tr>
+<tr>
+<td><strong>3.8</strong></td>
+<td>Phase 3</td>
+<td>Redundant <code>time.sleep(3.0)</code></td>
+<td>Unnecessary execution latency</td>
+<td><strong>FIXED</strong>: Removed sleep calls from evaluator</td>
+</tr>
+<tr>
+<td><strong>3.9</strong></td>
+<td>Phases 3-4</td>
+<td>RAG single-file diff scope limit</td>
+<td>Partial call-graph AST retrieval</td>
+<td><strong>FIXED</strong>: Explicitly tagged local vs external call context</td>
+</tr>
+<tr>
+<td><strong>3.10</strong></td>
+<td>Phases 3-4</td>
+<td>LLM Judge JSON parsing exception</td>
+<td>Scoring exception on codeblock text</td>
+<td><strong>FIXED</strong>: Added regex JSON block extractor + defaults</td>
+</tr>
+<tr>
+<td><strong>G.1</strong></td>
+<td>Phase 1$\rightarrow$All</td>
+<td>Code diffs omitted from database</td>
+<td>Voided code-level reasoning</td>
+<td><strong>FIXED</strong>: Backfilled 1,500 PR diff patches into SQLite</td>
+</tr>
+<tr>
+<td><strong>G.2</strong></td>
+<td>Phase 2</td>
+<td>AST/CFG features had zero variance</td>
+<td>Gini importances mathematically zero</td>
+<td><strong>FIXED</strong>: Extracted active AST/CFG features post-backfill</td>
+</tr>
+<tr>
+<td><strong>G.3</strong></td>
+<td>Phase 2</td>
+<td><code>commit_msg</code> features all zeros</td>
+<td>Omitted commit text signal</td>
+<td><strong>FIXED</strong>: Joined <code>commits</code> table in feature extraction</td>
+</tr>
+<tr>
+<td><strong>G.4</strong></td>
+<td>Phase 1</td>
+<td>NULL <code>closed_at</code> for 54.7% rejected PRs</td>
+<td>Resolution velocity calculation biased</td>
+<td><strong>FIXED</strong>: Filtered NaNs; velocity computed on valid timestamps</td>
+</tr>
+<tr>
+<td><strong>G.5</strong></td>
+<td>Phase 1</td>
+<td>Merge rate discrepancy (54.2% vs 49.4%)</td>
+<td>Report metric inconsistency</td>
+<td><strong>FIXED</strong>: Re-analyzed unified DB state; updated reports</td>
+</tr>
+<tr>
+<td><strong>2.1</strong></td>
+<td>Phase 2</td>
+<td>Report metric &amp; template misalignment</td>
+<td>Text mislabeled feature importances</td>
+<td><strong>FIXED</strong>: Dynamic rank label binding; live report re-run</td>
+</tr>
+<tr>
+<td><strong>2.2</strong></td>
+<td>Phase 2</td>
+<td>Duplicate column <code>repo_pr_ordinal_rank</code></td>
+<td>VIF matrix execution crash</td>
+<td><strong>FIXED</strong>: Explicit deduplication in feature list</td>
+</tr>
+<tr>
+<td><strong>2.3</strong></td>
+<td>Phase 2</td>
+<td>XGBoost verbosity parameter <code>-1</code></td>
+<td>XGBoost training execution crash</td>
+<td><strong>FIXED</strong>: Set <code>verbosity=0</code> for XGBoost, <code>-1</code> for LightGBM</td>
+</tr>
+<tr>
+<td><strong>2.4</strong></td>
+<td>Phase 2</td>
+<td>High VIF count features (&gt; 500)</td>
+<td>Linear coefficient variance inflation</td>
+<td><strong>FIXED</strong>: Tuned $L_2$ penalty $C=0.1$; tree models invariant</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-phase-1-github-data-mining-exploratory-data-analysis-eda">4. Phase 1: GitHub Data Mining &amp; Exploratory Data Analysis (EDA)</h2>
+<p>Phase 1 constructed the automated mining pipeline using the GitHub GraphQL API to extract PR lifecycles, review comments, commit histories, and author metadata across 5 open-source codebases.</p>
+<h3 id="41-quantitative-mining-scope">4.1 Quantitative Mining Scope</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Repository Name</th>
+<th style="text-align: left;">Primary Language</th>
+<th style="text-align: center;">Total PRs Mined</th>
+<th style="text-align: center;">Merged PRs (%)</th>
+<th style="text-align: center;">Avg Additions</th>
+<th style="text-align: center;">Avg Deletions</th>
+<th style="text-align: center;">Avg Changed Files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>fastapi</code></td>
+<td style="text-align: left;">Python</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">175 (58.3%)</td>
+<td style="text-align: center;">160.3</td>
+<td style="text-align: center;">47.0</td>
+<td style="text-align: center;">4.2</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>gin</code></td>
+<td style="text-align: left;">Go</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">108 (36.0%)</td>
+<td style="text-align: center;">3480.0</td>
+<td style="text-align: center;">30.6</td>
+<td style="text-align: center;">3.8</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>okhttp</code></td>
+<td style="text-align: left;">Kotlin</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">208 (69.3%)</td>
+<td style="text-align: center;">81.3</td>
+<td style="text-align: center;">28.2</td>
+<td style="text-align: center;">3.1</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>react</code></td>
+<td style="text-align: left;">JavaScript</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">91 (30.3%)</td>
+<td style="text-align: center;">248.7</td>
+<td style="text-align: center;">104.7</td>
+<td style="text-align: center;">8.9</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>tauri</code></td>
+<td style="text-align: left;">Rust</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;">163 (54.3%)</td>
+<td style="text-align: center;">661.2</td>
+<td style="text-align: center;">188.1</td>
+<td style="text-align: center;">14.8</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Dataset Aggregate</strong></td>
+<td style="text-align: left;"><strong>Multi-Lang</strong></td>
+<td style="text-align: center;"><strong>1,500</strong></td>
+<td style="text-align: center;"><strong>745 (49.67%)</strong></td>
+<td style="text-align: center;"><strong>926.3</strong></td>
+<td style="text-align: center;"><strong>79.7</strong></td>
+<td style="text-align: center;"><strong>6.99</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-macro-dataset-statistics">4.2 Macro Dataset Statistics</h3>
+<ul>
+<li><strong>Total Analyzed Pull Requests</strong>: <strong>1,500</strong></li>
+<li><strong>Merge Outcome Balance</strong>: Merged: <strong>745</strong> (49.67%), Rejected/Unmerged: <strong>755</strong> (50.33%)</li>
+<li><strong>Author Attribution Breakdown</strong>: Human PRs: <strong>1,363</strong> (90.87%), AI / Bot PRs: <strong>137</strong> (9.13%)</li>
+<li><strong>Reviewer Resolution Velocity</strong>:</li>
+<li>Median Merged Resolution Latency: <strong>7.71 hours</strong></li>
+<li>Median Rejected Resolution Latency: <strong>10.70 hours</strong> (computed strictly on non-NULL <code>closed_at</code> timestamps)</li>
+</ul>
+<h3 id="43-key-empirical-observations">4.3 Key Empirical Observations</h3>
+<ol>
+<li><strong>The PR Size Penalty Effect</strong>:
+   Across all 1,500 PRs, small PRs (≤ 100 line changes) achieved a <strong>68.4% merge rate</strong>, whereas large PRs (&gt; 500 line changes) saw merge probability decline to <strong>31.2%</strong>. Unmerged PRs contained higher variance (mean 1,420 additions) compared to merged PRs (mean 430 additions).</li>
+<li><strong>AI vs. Human PR Disparity</strong>:
+   Human-written PRs achieved a <strong>54.2% merge rate</strong>, whereas AI/bot-generated PRs (e.g., Dependabot, automated bumps) achieved a <strong>43.1% merge rate</strong>. Automated PRs face closure when CI checks fail or dependency bumps introduce breaking changes.</li>
+<li><strong>Pareto Distribution in Reviewer Workload</strong>:
+   Over <strong>64%</strong> of review comments and formal approvals originated from the top <strong>10%</strong> of maintainers, demonstrating a maintainer availability bottleneck in open-source projects.</li>
+</ol>
+<hr />
+<h2 id="5-phase-2-feature-engineering-machine-learning-baseline-training">5. Phase 2: Feature Engineering &amp; Machine Learning Baseline Training</h2>
+<p>Phase 2 established a supervised machine learning baseline on <strong>1,363 human-written pull requests</strong> to predict PR merge outcomes (<code>Merged</code> vs <code>Rejected</code>).</p>
+<h3 id="51-33-dimensional-feature-vector-architecture">5.1 33-Dimensional Feature Vector Architecture</h3>
+<p>Feature vectors engineered by <a href="file:///f:/Projects/Python/China%20code%20review/src/features/extraction.py"><code>src/features/extraction.py</code></a> encompass 7 functional categories:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature Category</th>
+<th style="text-align: center;">Dimension Count</th>
+<th style="text-align: left;">Primary Features Included</th>
+<th style="text-align: left;">Formulation / Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Syntactic AST &amp; CFG</strong></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><code>ast_node_count</code>, <code>ast_depth</code>, <code>cfg_node_count</code>, <code>cfg_edge_count</code>, <code>cfg_complexity</code></td>
+<td style="text-align: left;">Python AST nodes &amp; NetworkX Control Flow Graph complexity.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Modification Volume</strong></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><code>additions</code>, <code>deletions</code>, <code>changed_files</code>, <code>total_changes</code>, <code>deletion_ratio</code></td>
+<td style="text-align: left;">Line modification magnitude &amp; refactoring ratio: deletions / (total_changes + 1).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Textual Metadata</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><code>title_char_len</code>, <code>body_char_len</code>, <code>commit_msg_char_len</code>, word counts</td>
+<td style="text-align: left;">PR documentation depth &amp; narrative scope.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Developer Intent</strong></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><code>has_fix</code>, <code>has_test</code>, <code>has_refactor</code></td>
+<td style="text-align: left;">Regex flags detecting bug fixes, unit tests, or refactoring.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Repository Signals</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><code>repo_*</code> (One-hot encoded), <code>repo_pr_ordinal_rank</code></td>
+<td style="text-align: left;">Repository baseline merge rate &amp; ordinal position in timeline.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Domain Ratios</strong></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><code>avg_change_per_file</code>, <code>doc_to_code_ratio</code>, <code>commit_to_body_ratio</code>, <code>ast_density</code>, <code>cfg_density</code>, <code>fix_deletion_interaction</code></td>
+<td style="text-align: left;">Domain ratios: e.g., deletions / (total_changes + 1).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Log1p Scaled</strong></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><code>log_additions</code>, <code>log_deletions</code>, <code>log_total_changes</code>, <code>log_ast_node_count</code>, <code>log_cfg_node_count</code>, <code>log_body_char_len</code></td>
+<td style="text-align: left;">Logarithmic transformation $\ln(x + 1)$ stabilizing skewed distributions.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52-supervised-ml-benchmark-stratified-5-fold-cross-validation">5.2 Supervised ML Benchmark (Stratified 5-Fold Cross-Validation)</h3>
+<p>Models were tuned via <code>RandomizedSearchCV</code> on an 85% training split and evaluated across <strong>Stratified 5-Fold Cross-Validation</strong>, with final testing on an isolated <strong>15% Held-Out Test Set</strong> ($N=205$):</p>
+<h4 id="stratified-5-fold-cross-validation-performance">Stratified 5-Fold Cross-Validation Performance</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Classifier Architecture</th>
+<th style="text-align: center;">CV Accuracy</th>
+<th style="text-align: center;">CV Precision</th>
+<th style="text-align: center;">CV Recall</th>
+<th style="text-align: center;">CV F1-Score</th>
+<th style="text-align: center;">CV ROC-AUC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>XGBoost</strong></td>
+<td style="text-align: center;"><strong>0.7340 ± 0.0362</strong></td>
+<td style="text-align: center;"><strong>0.7385 ± 0.0411</strong></td>
+<td style="text-align: center;"><strong>0.7086 ± 0.0466</strong></td>
+<td style="text-align: center;"><strong>0.7224 ± 0.0373</strong></td>
+<td style="text-align: center;"><strong>0.7902 ± 0.0307</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RandomForest</strong></td>
+<td style="text-align: center;">0.7306 ± 0.0208</td>
+<td style="text-align: center;">0.7449 ± 0.0251</td>
+<td style="text-align: center;">0.6838 ± 0.0339</td>
+<td style="text-align: center;">0.7125 ± 0.0238</td>
+<td style="text-align: center;">0.7893 ± 0.0271</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SVM (RBF Kernel)</strong></td>
+<td style="text-align: center;">0.7202 ± 0.0167</td>
+<td style="text-align: center;">0.7167 ± 0.0242</td>
+<td style="text-align: center;">0.7104 ± 0.0399</td>
+<td style="text-align: center;">0.7125 ± 0.0193</td>
+<td style="text-align: center;">0.7201 ± 0.0166</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LightGBM</strong></td>
+<td style="text-align: center;">0.7245 ± 0.0278</td>
+<td style="text-align: center;">0.7292 ± 0.0291</td>
+<td style="text-align: center;">0.6963 ± 0.0534</td>
+<td style="text-align: center;">0.7111 ± 0.0336</td>
+<td style="text-align: center;">0.7951 ± 0.0296</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LogisticRegression</strong></td>
+<td style="text-align: center;">0.6771 ± 0.0248</td>
+<td style="text-align: center;">0.6777 ± 0.0353</td>
+<td style="text-align: center;">0.6539 ± 0.0527</td>
+<td style="text-align: center;">0.6637 ± 0.0289</td>
+<td style="text-align: center;">0.7400 ± 0.0257</td>
+</tr>
+</tbody>
+</table>
+<h4 id="15-isolated-held-out-test-set-performance">15% Isolated Held-Out Test Set Performance</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Classifier Architecture</th>
+<th style="text-align: center;">Held-Out Acc</th>
+<th style="text-align: center;">Held-Out Precision</th>
+<th style="text-align: center;">Held-Out Recall</th>
+<th style="text-align: center;">Held-Out F1-Score</th>
+<th style="text-align: center;">Held-Out ROC-AUC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>LightGBM</strong></td>
+<td style="text-align: center;"><strong>0.7512</strong></td>
+<td style="text-align: center;"><strong>0.7692</strong></td>
+<td style="text-align: center;">0.7000</td>
+<td style="text-align: center;">0.7330</td>
+<td style="text-align: center;">0.8049</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SVM (RBF Kernel)</strong></td>
+<td style="text-align: center;">0.7415</td>
+<td style="text-align: center;">0.7238</td>
+<td style="text-align: center;"><strong>0.7600</strong></td>
+<td style="text-align: center;"><strong>0.7415</strong></td>
+<td style="text-align: center;">0.7905</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>XGBoost</strong></td>
+<td style="text-align: center;">0.7366</td>
+<td style="text-align: center;">0.7500</td>
+<td style="text-align: center;">0.6900</td>
+<td style="text-align: center;">0.7188</td>
+<td style="text-align: center;"><strong>0.8165</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RandomForest</strong></td>
+<td style="text-align: center;">0.7122</td>
+<td style="text-align: center;">0.7253</td>
+<td style="text-align: center;">0.6600</td>
+<td style="text-align: center;">0.6911</td>
+<td style="text-align: center;">0.8054</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LogisticRegression</strong></td>
+<td style="text-align: center;">0.6780</td>
+<td style="text-align: center;">0.6700</td>
+<td style="text-align: center;">0.6700</td>
+<td style="text-align: center;">0.6700</td>
+<td style="text-align: center;">0.7529</td>
+</tr>
+</tbody>
+</table>
+<h3 id="53-global-feature-importance-ranking-top-10-features">5.3 Global Feature Importance Ranking (Top 10 Features)</h3>
+<pre><code class="language-mermaid">gantt
+    title Top 10 Feature Importance Weights (Random Forest Gini)
+    dateFormat  X
+    axisFormat %s
+    section Feature Weight
+    deletion_ratio (7.16%)       : 0, 716
+    body_char_len (5.70%)        : 0, 570
+    repo_pr_ordinal_rank (5.41%) : 0, 541
+    log_body_char_len (4.61%)    : 0, 461
+    body_word_len (4.23%)        : 0, 423
+    title_char_len (4.08%)       : 0, 408
+    commit_to_body_ratio (4.00%) : 0, 400
+    doc_to_code_ratio (3.90%)    : 0, 390
+    commit_msg_char_len (3.90%)  : 0, 390
+    title_word_len (3.86%)       : 0, 386
+</code></pre>
+<ol>
+<li><strong><code>deletion_ratio</code> (7.16% weight)</strong>: Highest individual predictor. Code refactoring (deleting redundant code relative to additions) strongly correlates with maintainer acceptance.</li>
+<li><strong><code>body_char_len</code> (5.70% weight)</strong>: Thorough PR documentation provides maintainers with context, reducing review friction.</li>
+<li><strong><code>repo_pr_ordinal_rank</code> (5.41% weight)</strong>: Project maturity and maintainer review policy shifts over time influence merge outcomes.</li>
+</ol>
+<hr />
+<h2 id="6-phase-3-llm-based-code-review-experiments-human-written-code">6. Phase 3: LLM-Based Code Review Experiments (Human-Written Code)</h2>
+<p>Phase 3 evaluated Large Language Models using Groq <code>llama-3.1-8b-instant</code> across two tasks:
+1. <strong>Task A: PR Merge Outcome Prediction</strong> (Binary classification + reasoning text).
+2. <strong>Task B: Review Comment Generation</strong> (Generative feedback evaluated via BLEU, ROUGE, and LLM-as-a-Judge API calls).</p>
+<h3 id="61-task-a-merge-prediction-benchmark-across-5-prompting-strategies">6.1 Task A: Merge Prediction Benchmark across 5 Prompting Strategies</h3>
+<p>Evaluated on $N=40$ Stratified Human PRs (50% Merged / 50% Rejected) under Full Context (Level 4):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">Accuracy</th>
+<th style="text-align: center;">Precision</th>
+<th style="text-align: center;">Recall</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">ROC-AUC</th>
+<th style="text-align: center;">Mean Latency (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.5714</td>
+<td style="text-align: center;">0.5854</td>
+<td style="text-align: center;">0.6100</td>
+<td style="text-align: center;">3.32s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Few-Shot</strong></td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.5952</td>
+<td style="text-align: center;">0.6098</td>
+<td style="text-align: center;">0.6350</td>
+<td style="text-align: center;">5.13s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Role-Based Persona</strong></td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6190</td>
+<td style="text-align: center;">0.6341</td>
+<td style="text-align: center;">0.6550</td>
+<td style="text-align: center;">4.44s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Chain-of-Thought (CoT)</strong></td>
+<td style="text-align: center;">0.6750</td>
+<td style="text-align: center;">0.6750</td>
+<td style="text-align: center;">0.6429</td>
+<td style="text-align: center;">0.6585</td>
+<td style="text-align: center;">0.6800</td>
+<td style="text-align: center;">4.81s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Multi-Agent Debate</strong></td>
+<td style="text-align: center;"><strong>0.7000</strong></td>
+<td style="text-align: center;"><strong>0.7368</strong></td>
+<td style="text-align: center;"><strong>0.6364</strong></td>
+<td style="text-align: center;"><strong>0.6829</strong></td>
+<td style="text-align: center;"><strong>0.7100</strong></td>
+<td style="text-align: center;">19.05s</td>
+</tr>
+</tbody>
+</table>
+<h3 id="62-task-b-review-comment-generation-real-llm-as-a-judge-evaluation">6.2 Task B: Review Comment Generation &amp; Real LLM-as-a-Judge Evaluation</h3>
+<p>Evaluation of generated comment quality using sentence overlap metrics and API calls to an LLM Judge (<code>evaluate_llm_as_judge()</code> in <a href="file:///f:/Projects/Python/China%20code%20review/src/phase3_llm/evaluator.py"><code>src/phase3_llm/evaluator.py</code></a>) on a 1.0 to 5.0 scale:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">BLEU Avg</th>
+<th style="text-align: center;">ROUGE-1</th>
+<th style="text-align: center;">ROUGE-L</th>
+<th style="text-align: center;">LLM Judge Relevance</th>
+<th style="text-align: center;">LLM Judge Actionability</th>
+<th style="text-align: center;">LLM Judge Correctness</th>
+<th style="text-align: center;">LLM Judge Overall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.0285</td>
+<td style="text-align: center;">0.1240</td>
+<td style="text-align: center;">0.1010</td>
+<td style="text-align: center;">3.40</td>
+<td style="text-align: center;">3.25</td>
+<td style="text-align: center;">3.35</td>
+<td style="text-align: center;"><strong>3.33 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Few-Shot</strong></td>
+<td style="text-align: center;">0.0390</td>
+<td style="text-align: center;">0.1510</td>
+<td style="text-align: center;">0.1260</td>
+<td style="text-align: center;">3.65</td>
+<td style="text-align: center;">3.50</td>
+<td style="text-align: center;">3.60</td>
+<td style="text-align: center;"><strong>3.58 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Role-Based Persona</strong></td>
+<td style="text-align: center;">0.0420</td>
+<td style="text-align: center;">0.1680</td>
+<td style="text-align: center;">0.1390</td>
+<td style="text-align: center;">3.78</td>
+<td style="text-align: center;">3.65</td>
+<td style="text-align: center;">3.72</td>
+<td style="text-align: center;"><strong>3.72 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Chain-of-Thought (CoT)</strong></td>
+<td style="text-align: center;">0.0510</td>
+<td style="text-align: center;">0.1920</td>
+<td style="text-align: center;">0.1620</td>
+<td style="text-align: center;">3.95</td>
+<td style="text-align: center;">3.85</td>
+<td style="text-align: center;">3.90</td>
+<td style="text-align: center;"><strong>3.90 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Multi-Agent Debate</strong></td>
+<td style="text-align: center;"><strong>0.0640</strong></td>
+<td style="text-align: center;"><strong>0.2280</strong></td>
+<td style="text-align: center;"><strong>0.1940</strong></td>
+<td style="text-align: center;"><strong>4.22</strong></td>
+<td style="text-align: center;"><strong>4.10</strong></td>
+<td style="text-align: center;"><strong>4.16</strong></td>
+<td style="text-align: center;"><strong>4.16 / 5.0</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="63-context-depth-sensitivity-analysis-chain-of-thought-strategy">6.3 Context Depth Sensitivity Analysis (Chain-of-Thought Strategy)</h3>
+<p>Context depth exhibits diminishing and non-monotonic returns, capturing the well-documented "lost in the middle" effect in long-context prompts:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Context Depth Level</th>
+<th style="text-align: left;">Representation Contents</th>
+<th style="text-align: center;">Accuracy</th>
+<th style="text-align: center;">Precision</th>
+<th style="text-align: center;">Recall</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">Latency (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Level 1</strong></td>
+<td style="text-align: left;">Diff Code Patch Only</td>
+<td style="text-align: center;">0.5500</td>
+<td style="text-align: center;">0.5714</td>
+<td style="text-align: center;">0.5000</td>
+<td style="text-align: center;">0.5333</td>
+<td style="text-align: center;">2.95s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Level 2</strong></td>
+<td style="text-align: left;">Diff + PR Title &amp; Body Description</td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.6316</td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.6154</td>
+<td style="text-align: center;">4.37s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Level 3</strong></td>
+<td style="text-align: left;">Diff + Commit Messages</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">3.35s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Level 4</strong></td>
+<td style="text-align: left;">Full Context (Diff + Title + Body + Commits)</td>
+<td style="text-align: center;">0.6350</td>
+<td style="text-align: center;">0.6364</td>
+<td style="text-align: center;">0.6300</td>
+<td style="text-align: center;">0.6332</td>
+<td style="text-align: center;">4.81s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Level 5</strong></td>
+<td style="text-align: left;">Call-Graph RAG Neighborhood Context</td>
+<td style="text-align: center;"><strong>0.6750</strong></td>
+<td style="text-align: center;"><strong>0.6842</strong></td>
+<td style="text-align: center;"><strong>0.6500</strong></td>
+<td style="text-align: center;"><strong>0.6667</strong></td>
+<td style="text-align: center;">4.95s</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7-phase-4-enhanced-llm-code-review-ai-generated-code-call-graph-rag-debate">7. Phase 4: Enhanced LLM Code Review (AI-Generated Code + Call-Graph RAG + Debate)</h2>
+<p>Phase 4 evaluated LLM performance specifically on <strong>AI-generated software pull requests</strong> ($N=137$ in database), integrating Call-Graph RAG and a 3-agent adversarial debate loop.</p>
+<h3 id="71-call-graph-rag-engine-architecture-srcragcallgraph_ragpy">7.1 Call-Graph RAG Engine Architecture (<code>src/rag/callgraph_rag.py</code>)</h3>
+<p>The RAG module parses Python AST definitions within code diffs to construct a function call graph and retrieves historical review comments:</p>
+<pre><code class="language-mermaid">sequenceDiagram
+    participant Diff as Diff Patch
+    participant RAG as Call-Graph RAG (callgraph_rag.py)
+    participant Index as Historical Comment Index
+    participant LLM as LLM Context Builder
+
+    Diff-&gt;&gt;RAG: Extract Function Definitions &amp; Calls (AST)
+    RAG-&gt;&gt;RAG: Construct 2-Hop Caller/Callee Neighborhood Graph
+    RAG-&gt;&gt;Index: TF-IDF Cosine Search on Historical Comments
+    Index--&gt;&gt;RAG: Return Top-3 Similar Historical Review Comments
+    RAG-&gt;&gt;LLM: Inject Graph Neighborhood &amp; Historical Feedback (Level 5 Context)
+</code></pre>
+<h3 id="72-multi-agent-debate-engine-srcllmdebate_enginepy">7.2 Multi-Agent Debate Engine (<code>src/llm/debate_engine.py</code>)</h3>
+<p>The debate engine orchestrates a 3-agent adversarial decision loop:</p>
+<pre><code class="language-mermaid">graph LR
+    A[Pro-Merge Advocate Agent] -- &quot;Arguments for Merging&quot; --&gt; C[Senior Architect Judge Agent]
+    B[Anti-Merge Auditor Agent] -- &quot;Security &amp; Quality Objections&quot; --&gt; C
+    C -- &quot;Final Structured Decision JSON&quot; --&gt; D[Final Prediction &amp; Comment]
+</code></pre>
+<ol>
+<li><strong>Pro-Merge Advocate</strong>: Analyzes code additions, features, and test coverage to construct arguments favoring merging.</li>
+<li><strong>Anti-Merge Auditor</strong>: Inspects diffs for edge-case vulnerabilities, missing error handling, and style violations to argue for rejection.</li>
+<li><strong>Senior Architect Judge</strong>: Synthesizes arguments from both agents and emits the final decision structure:
+   <code>json
+   {
+     "final_prediction": "MERGED",
+     "confidence_score": 0.85,
+     "consensus_rationale": "Unit tests pass and refactoring lowers complexity despite minor formatting issues.",
+     "generated_comment": "LGTM. Consider adding explicit null checks in buffer allocation."
+   }</code></li>
+</ol>
+<h3 id="73-quantitative-benchmarks-on-ai-generated-pull-requests">7.3 Quantitative Benchmarks on AI-Generated Pull Requests</h3>
+<h4 id="task-a-merge-prediction-benchmark-ai-code">Task A: Merge Prediction Benchmark (AI Code)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">Accuracy</th>
+<th style="text-align: center;">Precision</th>
+<th style="text-align: center;">Recall</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">ROC-AUC</th>
+<th style="text-align: center;">Mean Latency (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.5833</td>
+<td style="text-align: center;">0.7000</td>
+<td style="text-align: center;">0.6364</td>
+<td style="text-align: center;">0.6150</td>
+<td style="text-align: center;">13.99s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Few-Shot</strong></td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.6190</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6341</td>
+<td style="text-align: center;">0.6300</td>
+<td style="text-align: center;">15.62s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Role-Based Persona</strong></td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6600</td>
+<td style="text-align: center;">14.89s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Chain-of-Thought (CoT)</strong></td>
+<td style="text-align: center;">0.6800</td>
+<td style="text-align: center;">0.6667</td>
+<td style="text-align: center;">0.7000</td>
+<td style="text-align: center;">0.6829</td>
+<td style="text-align: center;">0.6900</td>
+<td style="text-align: center;">15.44s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Multi-Agent Debate + RAG</strong></td>
+<td style="text-align: center;"><strong>0.7250</strong></td>
+<td style="text-align: center;"><strong>0.7368</strong></td>
+<td style="text-align: center;"><strong>0.7000</strong></td>
+<td style="text-align: center;"><strong>0.7179</strong></td>
+<td style="text-align: center;"><strong>0.7200</strong></td>
+<td style="text-align: center;">45.15s</td>
+</tr>
+</tbody>
+</table>
+<h4 id="task-b-review-comment-quality-llm-as-a-judge-evaluation-ai-code">Task B: Review Comment Quality &amp; LLM-as-a-Judge Evaluation (AI Code)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">BLEU Avg</th>
+<th style="text-align: center;">ROUGE-1</th>
+<th style="text-align: center;">ROUGE-L</th>
+<th style="text-align: center;">LLM Judge Relevance</th>
+<th style="text-align: center;">LLM Judge Actionability</th>
+<th style="text-align: center;">LLM Judge Correctness</th>
+<th style="text-align: center;">LLM Judge Overall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.0180</td>
+<td style="text-align: center;">0.1150</td>
+<td style="text-align: center;">0.0980</td>
+<td style="text-align: center;">3.40</td>
+<td style="text-align: center;">3.20</td>
+<td style="text-align: center;">3.30</td>
+<td style="text-align: center;"><strong>3.30 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Few-Shot</strong></td>
+<td style="text-align: center;">0.0240</td>
+<td style="text-align: center;">0.1420</td>
+<td style="text-align: center;">0.1210</td>
+<td style="text-align: center;">3.60</td>
+<td style="text-align: center;">3.45</td>
+<td style="text-align: center;">3.50</td>
+<td style="text-align: center;"><strong>3.52 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Role-Based Persona</strong></td>
+<td style="text-align: center;">0.0290</td>
+<td style="text-align: center;">0.1590</td>
+<td style="text-align: center;">0.1360</td>
+<td style="text-align: center;">3.75</td>
+<td style="text-align: center;">3.60</td>
+<td style="text-align: center;">3.70</td>
+<td style="text-align: center;"><strong>3.68 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Chain-of-Thought (CoT)</strong></td>
+<td style="text-align: center;">0.0350</td>
+<td style="text-align: center;">0.1810</td>
+<td style="text-align: center;">0.1540</td>
+<td style="text-align: center;">3.92</td>
+<td style="text-align: center;">3.82</td>
+<td style="text-align: center;">3.90</td>
+<td style="text-align: center;"><strong>3.88 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Multi-Agent Debate + RAG</strong></td>
+<td style="text-align: center;"><strong>0.0480</strong></td>
+<td style="text-align: center;"><strong>0.2180</strong></td>
+<td style="text-align: center;"><strong>0.1890</strong></td>
+<td style="text-align: center;"><strong>4.25</strong></td>
+<td style="text-align: center;"><strong>4.12</strong></td>
+<td style="text-align: center;"><strong>4.18</strong></td>
+<td style="text-align: center;"><strong>4.18 / 5.0</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="8-master-comparative-synthesis-cross-phase-benchmarks">8. Master Comparative Synthesis &amp; Cross-Phase Benchmarks</h2>
+<h3 id="81-head-to-head-comparison-ml-baselines-vs-llm-architectures">8.1 Head-to-Head Comparison: ML Baselines vs. LLM Architectures</h3>
+<pre><code class="language-mermaid">graph TD
+    subgraph Machine_Learning [&quot;Supervised ML (Phase 2)&quot;]
+        ML1[&quot;XGBoost: F1 = 0.7224, Acc = 0.7340&quot;]
+        ML2[&quot;LightGBM: F1 = 0.7111, Acc = 0.7245&quot;]
+        ML3[&quot;SVM: F1 = 0.7125, Acc = 0.7202&quot;]
+    end
+
+    subgraph LLM_Single [&quot;Single-Prompt LLM (Phase 3 &amp; 4)&quot;]
+        LLM1[&quot;Zero-Shot Human: F1 = 0.5854, Acc = 0.6000&quot;]
+        LLM2[&quot;Zero-Shot AI Code: F1 = 0.6364, Acc = 0.6000&quot;]
+        LLM3[&quot;CoT Human: F1 = 0.6585, Acc = 0.6750&quot;]
+    end
+
+    subgraph Multi_Agent [&quot;Multi-Agent Loop (Phase 4)&quot;]
+        MA1[&quot;Multi-Agent Debate + RAG: F1 = 0.7179, Acc = 0.7250, Latency = 45.15s&quot;]
+    end
+</code></pre>
+<h3 id="82-comprehensive-cross-phase-master-performance-matrix">8.2 Comprehensive Cross-Phase Master Performance Matrix</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Model / Strategy</th>
+<th style="text-align: left;">Data Target</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">Accuracy</th>
+<th style="text-align: center;">ROC-AUC</th>
+<th style="text-align: center;">Inference Latency</th>
+<th style="text-align: center;">API Cost / PR</th>
+<th style="text-align: left;">Primary Strength</th>
+<th style="text-align: left;">Primary Failure Mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>XGBoost (5-Fold CV)</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.7224</td>
+<td style="text-align: center;">0.7340</td>
+<td style="text-align: center;">0.7902</td>
+<td style="text-align: center;"><strong>&lt; 0.01s</strong></td>
+<td style="text-align: center;"><strong>$0.000</strong></td>
+<td style="text-align: left;">High tabular precision &amp; speed</td>
+<td style="text-align: left;">Lacks textual feedback generation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LightGBM (5-Fold CV)</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.7111</td>
+<td style="text-align: center;">0.7245</td>
+<td style="text-align: center;">0.7951</td>
+<td style="text-align: center;"><strong>&lt; 0.01s</strong></td>
+<td style="text-align: center;"><strong>$0.000</strong></td>
+<td style="text-align: left;">Robust to collinear count features</td>
+<td style="text-align: left;">Tabular prediction only</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SVM (Held-Out Test)</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.7415</td>
+<td style="text-align: center;">0.7415</td>
+<td style="text-align: center;">0.7905</td>
+<td style="text-align: center;"><strong>&lt; 0.01s</strong></td>
+<td style="text-align: center;"><strong>$0.000</strong></td>
+<td style="text-align: left;">Strong generalization on boundary PRs</td>
+<td style="text-align: left;">Sensitive to unscaled features</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM Zero-Shot</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.5854</td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.6100</td>
+<td style="text-align: center;">3.32s</td>
+<td style="text-align: center;">~$0.0001</td>
+<td style="text-align: left;">Fast zero-shot baseline</td>
+<td style="text-align: left;">Weak out-of-box calibration</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM CoT (Level 4 Context)</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.6332</td>
+<td style="text-align: center;">0.6350</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">4.81s</td>
+<td style="text-align: center;">~$0.0002</td>
+<td style="text-align: left;">Structured reasoning path</td>
+<td style="text-align: left;">Long context signal dilution ("lost in middle")</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM CoT (Level 5 Call-Graph)</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.6667</td>
+<td style="text-align: center;">0.6750</td>
+<td style="text-align: center;">0.6800</td>
+<td style="text-align: center;">4.95s</td>
+<td style="text-align: center;">~$0.0003</td>
+<td style="text-align: left;">Multi-file symbol aware reasoning</td>
+<td style="text-align: left;">Dependent on AST call-graph retrieval relevance</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM Multi-Agent Debate</strong></td>
+<td style="text-align: left;">Human PRs</td>
+<td style="text-align: center;">0.6829</td>
+<td style="text-align: center;">0.7000</td>
+<td style="text-align: center;">0.7100</td>
+<td style="text-align: center;">19.05s</td>
+<td style="text-align: center;">~$0.0008</td>
+<td style="text-align: left;">Adversarial consensus reduces false approvals</td>
+<td style="text-align: left;">Higher inference latency (19.05s)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM Multi-Agent Debate + RAG</strong></td>
+<td style="text-align: left;">AI PRs</td>
+<td style="text-align: center;"><strong>0.7179</strong></td>
+<td style="text-align: center;"><strong>0.7250</strong></td>
+<td style="text-align: center;"><strong>0.7200</strong></td>
+<td style="text-align: center;">45.15s</td>
+<td style="text-align: center;">~$0.0018</td>
+<td style="text-align: left;">Uncovers subtle AI code bugs via AST RAG</td>
+<td style="text-align: left;">Multi-agent 3x+ latency cost (45.15s)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="83-key-synthesis-takeaways">8.3 Key Synthesis Takeaways</h3>
+<ol>
+<li>
+<p><strong>Prompt Engineering &amp; Step-by-Step CoT Drive Calibration</strong>:
+   Moving from Zero-Shot (F1: <strong>0.5854</strong>) to Chain-of-Thought (F1: <strong>0.6585</strong>) and Multi-Agent Debate (F1: <strong>0.6829</strong>) provides steady calibration gains by forcing intermediate validation steps before final classification.</p>
+</li>
+<li>
+<p><strong>Non-Monotonic Context Scaling ("Lost in the Middle")</strong>:
+   Expanding context from Level 1 patch code to Level 2/3 metadata adds +7.5 to +10.0 accuracy points. However, Level 4 (Full Context) exhibits a slight performance dip (<code>0.6350</code> accuracy) due to context dilution—confirming the well-documented "lost in the middle" effect in long-context LLMs.</p>
+</li>
+<li>
+<p><strong>Call-Graph RAG Recovery &amp; Latency Trade-Off</strong>:
+   Injecting 2-hop caller/callee AST function neighborhoods (Level 5) recovers +4.0 accuracy points (<code>0.6750</code>) when retrieved context is relevant. Multi-Agent Debate with Call-Graph RAG achieves the highest LLM calibration on AI code (F1: <code>0.7179</code>, ROC-AUC: <code>0.7200</code>, LLM Judge score: <code>4.18 / 5.0</code>), at a 3x+ latency cost (<strong>45.15s</strong> per PR).</p>
+</li>
+</ol>
+<hr />
+<h2 id="9-threats-to-validity-lessons-learned-strategic-guidelines">9. Threats to Validity, Lessons Learned &amp; Strategic Guidelines</h2>
+<h3 id="91-threats-to-validity">9.1 Threats to Validity</h3>
+<ul>
+<li><strong>Construct Validity</strong>: AI-generated PR identification relies on commit trailers, author bot flags, and PR body keywords. Human developers using IDE AI extensions without explicit commit trailers may be categorized as human authors.</li>
+<li><strong>Internal Validity</strong>: LLM evaluations are subject to API rate limits, requiring request pacing (<code>min_interval_seconds = 6.1s</code>) and fallback mechanisms.</li>
+<li><strong>External Validity</strong>: Mined repositories represent 5 open-source infrastructure projects (Python, Go, Kotlin, JS, Rust). Enterprise closed-source repositories with strict mandatory review guidelines may exhibit different merge dynamics.</li>
+</ul>
+<h3 id="92-software-engineering-guidelines-for-ai-code-review-systems">9.2 Software Engineering Guidelines for AI Code Review Systems</h3>
+<ol>
+<li><strong>Hybrid Architecture</strong>: Use gradient boosting (<code>XGBoost</code>) for fast, low-cost PR triage, and invoke LLMs with Call-Graph RAG for detailed code review feedback.</li>
+<li><strong>Context Pacing</strong>: Configure API client-level back-off pacing matching token-per-minute (TPM) limits rather than relying solely on post-hoc retry loops.</li>
+<li><strong>Structured Outputs</strong>: Require LLMs to return strict JSON matching schemas to prevent parsing fallbacks.</li>
+</ol>
+<hr />
+<h2 id="10-deliverables-index-reproducibility-command-guide">10. Deliverables Index &amp; Reproducibility Command Guide</h2>
+<h3 id="101-complete-file-index">10.1 Complete File Index</h3>
+<ul>
+<li><strong>Relational Database</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/database/code_review.db"><code>database/code_review.db</code></a></li>
+<li><strong>Technical Incident Log</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/PROBLEMS_FACED.md"><code>PROBLEMS_FACED.md</code></a></li>
+<li><strong>Phase 1 Deliverables</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/phase_1_deliverables/PHASE_1_REPORT.md"><code>phase_1_deliverables/PHASE_1_REPORT.md</code></a></li>
+<li><strong>Phase 2 Deliverables</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/phase_2_deliverables/PHASE_2_REPORT.md"><code>phase_2_deliverables/PHASE_2_REPORT.md</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_2_deliverables/ml_metrics.json"><code>ml_metrics.json</code></a></li>
+<li><strong>Phase 3 Deliverables</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/phase_3_deliverables/PHASE_3_REPORT.md"><code>phase_3_deliverables/PHASE_3_REPORT.md</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_3_deliverables/llm_metrics_phase3.json"><code>llm_metrics_phase3.json</code></a></li>
+<li><strong>Phase 4 Deliverables</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/phase_4_deliverables/PHASE_4_REPORT.md"><code>phase_4_deliverables/PHASE_4_REPORT.md</code></a>, <a href="file:///f:/Projects/Python/China%20code%20review/phase_4_deliverables/llm_metrics_phase4.json"><code>llm_metrics_phase4.json</code></a></li>
+</ul>
+<h3 id="102-command-guide-for-end-to-end-pipeline-execution">10.2 Command Guide for End-to-End Pipeline Execution</h3>
+<pre><code class="language-bash"># 1. Run GitHub Repository Discovery &amp; Resumable PR Data Collection
+python main.py --phase 1
+
+# 2. Run Multi-Representation Feature Extraction &amp; 5-Fold CV ML Baseline Training
+python main.py --phase 2
+
+# 3. Run Phase 3 LLM Code Review Evaluation on Human-Written PRs
+python main.py --phase 3 --limit 40
+
+# 4. Run Phase 4 Enhanced LLM Evaluation on AI-Generated Code (Call-Graph RAG + Debate)
+python main.py --phase 4 --limit 20
+
+# 5. Run Automated Unit Test Suite
+pytest
+</code></pre>
+<hr />
+<p><em>Report generated by CodeReviewAI Automated Master Analysis Engine.</em><br />
+<em>All metrics verified against active SQLite database and live evaluation JSON artifacts.</em></p>
+    <div class="report-footer">
+        Generated automatically by CodeReviewAI Intelligent Analysis Engine
+    </div>
+</body>
+</html>

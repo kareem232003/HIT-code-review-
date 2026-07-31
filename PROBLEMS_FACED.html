@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeReviewAI Report</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 13px;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Banner */
+.header-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.header-banner h1 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    border: none;
+    padding: 0;
+    letter-spacing: -0.5px;
+}
+
+.header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.header-badge {
+    background: rgba(255, 255, 255, 0.12);
+    color: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Headings */
+h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-top: 28px;
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 6px;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+/* Stat KPI Grid */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.kpi-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-value {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2563eb;
+    margin-bottom: 4px;
+}
+
+.kpi-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Page Break Controls */
+h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.figure-container, .alert, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 10px;
+    border: 1px solid #cbd5e1;
+    page-break-inside: auto;
+}
+
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-weight: 700;
+    text-align: left;
+    padding: 6px 7px;
+    border: 1px solid #cbd5e1;
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+td {
+    padding: 6px 7px;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 9.5px;
+    line-height: 1.35;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+/* Callout Alerts */
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+    font-size: 12px;
+    line-height: 1.5;
+    page-break-inside: avoid;
+}
+
+.alert-note {
+    background-color: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    color: #1e40af;
+}
+
+.alert-tip {
+    background-color: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+}
+
+.alert-important {
+    background-color: #fefce8;
+    border-left: 4px solid #eab308;
+    color: #854d0e;
+}
+
+.alert-warning {
+    background-color: #fff1f2;
+    border-left: 4px solid #f43f5e;
+    color: #9f1239;
+}
+
+/* Figures & Images */
+.figure-container {
+    text-align: center;
+    margin: 20px 0;
+    page-break-inside: avoid;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.figure-caption {
+    font-size: 11px;
+    color: #64748b;
+    font-style: italic;
+    margin-top: 6px;
+}
+
+/* Code & Pre */
+code {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+pre {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 12px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    line-height: 1.45;
+    page-break-inside: avoid;
+}
+
+pre code {
+    background: none;
+    color: inherit;
+    padding: 0;
+}
+
+/* Footer */
+.report-footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 10px;
+    color: #94a3b8;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+    <h1 id="problems-faced-codereviewai-project">Problems Faced — CodeReviewAI Project</h1>
+<h2 id="technical-incident-log-for-final-report">Technical Incident Log for Final Report</h2>
+<hr />
+<h2 id="phase-1-2-data-collection-feature-engineering">Phase 1 &amp; 2 — Data Collection &amp; Feature Engineering</h2>
+<h3 id="problem-11-github-api-rate-limiting-during-data-collection">Problem 1.1 — GitHub API Rate Limiting During Data Collection</h3>
+<p><strong>Phase:</strong> 1
+<strong>Symptom:</strong> Data collection stalled mid-run; GitHub REST API returned <code>403 Forbidden</code> with <code>X-RateLimit-Remaining: 0</code>.
+<strong>Root Cause:</strong> The collector was making requests without respecting the 5,000 requests/hour limit. Large repositories with many PRs exhausted the quota before collection completed.
+<strong>Fix:</strong> Implemented token rotation and exponential back-off in <code>src/github/collector.py</code>. Added <code>Retry-After</code> header parsing and a configurable <code>request_delay_seconds</code> between paginated calls.</p>
+<hr />
+<h3 id="problem-12-missing-dotenv-package-in-requirements">Problem 1.2 — Missing <code>dotenv</code> Package in Requirements</h3>
+<p><strong>Phase:</strong> 1-4
+<strong>Symptom:</strong> <code>ModuleNotFoundError: No module named dotenv</code> when running any phase after a fresh install.
+<strong>Root Cause:</strong> <code>python-dotenv</code> was listed in the code imports but omitted from <code>requirements.txt</code>. The package had been installed manually in the dev environment, masking the missing dependency.
+<strong>Fix:</strong> Added <code>dotenv&gt;=1.0.0</code> to <code>requirements.txt</code>.</p>
+<hr />
+<h3 id="problem-13-sqlite-no-such-column-rcpath-in-rag-engine">Problem 1.3 — SQLite <code>no such column: rc.path</code> in RAG Engine</h3>
+<p><strong>Phase:</strong> 3 (Strategy 5 - Call-Graph RAG), also affected Phase 4
+<strong>Symptom:</strong> Every Strategy 5 evaluation logged: <code>WARNING: Error loading historical comments index from database: no such column: rc.path</code>. The RAG engine silently fell back to only 3 hardcoded example comments instead of the real historical index.
+<strong>Root Cause:</strong> <code>src/rag/callgraph_rag.py</code> queried <code>rc.path</code> in its SQL - a column that does not exist in the <code>review_comments</code> table schema.
+<strong>Fix:</strong> Removed <code>rc.path</code> from the <code>SELECT</code> clause and set <code>path: None</code> in the result dict as a placeholder until the schema is extended.</p>
+<hr />
+<h2 id="phase-3-llm-code-review-human-prs">Phase 3 — LLM Code Review (Human PRs)</h2>
+<h3 id="problem-31-provider-failederror-on-every-record">Problem 3.1 — provider: Failed/Error on Every Record</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> 100% of records in <code>llm_metrics_phase4.json</code> and <code>llm_metrics_phase3.json</code> showed <code>provider: Failed/Error</code>. Accuracy was exactly 0.5000 everywhere. F1, Precision, and Recall were all 0.0000.
+<strong>Root Cause:</strong> Both LLM providers had silently failed:
+- Groq: Daily token quota (TPD) exhausted from previous debugging runs using llama-3.3-70b-versatile (100K TPD limit).
+- OpenRouter: 402 Payment Required - the account had zero credits and had never purchased any.
+When both failed, LLMManager fell through to a hardcoded fallback response. The parser never found MERGED or REJECTED in this text, so every prediction defaulted to REJECTED (pred_class=0). With a 50/50 balanced dataset, this gave exactly 0.5000 accuracy - pure coincidence, not model reasoning.
+<strong>Fix:</strong> Switched Groq model from llama-3.3-70b-versatile to llama-3.1-8b-instant (500K TPD vs 100K). Verified Groq API key is active.</p>
+<hr />
+<h3 id="problem-32-groq-429-rate-limit-burst-476-of-requests-failing">Problem 3.2 — Groq 429 Rate-Limit Burst (47.6% of Requests Failing)</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> After ~26 successful calls (~64 seconds into a run), nearly every subsequent request returned HTTP 429 Too Many Requests. ~47.6% of all HTTP requests in Phase 3 were 429s, inflating run time to ~30 minutes.
+<strong>Root Cause:</strong> <code>min_interval_seconds</code> was set to 2.5s, giving 24 calls/minute. Each call consumed an average of 526 tokens (389 prompt + 137 completion), resulting in 14,554 tokens/minute - 2.4x over the 6,000 TPM limit. The constraint being hit was TPM (tokens per minute), not RPM.
+<strong>Evidence:</strong> Empirically derived from Phase 3 task log - first 429 fired after exactly 26 calls over 64.3 seconds.
+<strong>Fix:</strong> Raised <code>min_interval_seconds</code> from 2.5 to 6.1 seconds in <code>src/llm/groq_client.py</code>. Result: 9.8 calls/minute x 526 tokens = 5,155 TPM (safely under 6,000 limit). 0% 429 errors on re-run.</p>
+<hr />
+<h3 id="problem-33-max_tokens200-truncating-every-response">Problem 3.3 — max_tokens=200 Truncating Every Response</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> Every saved LLM response was cut off mid-sentence. The <code>generated_comment</code> JSON field was always empty or truncated, causing BLEU and ROUGE scores to be near-zero (~0.05) even when the model was reasoning correctly.
+<strong>Root Cause:</strong> max_tokens=200 is barely enough to complete the required JSON structure - ~80 tokens go to JSON boilerplate alone, leaving only ~120 for all four fields (prediction, confidence, reasoning, generated_comment).
+<strong>Fix:</strong> Raised <code>max_tokens</code> from 200 to 400 in <code>src/llm/groq_client.py</code>. At 6.1s pacing the per-call token budget is 612 tokens/call (6,000 TPM / 9.8 calls/min); with avg prompt = 389 tokens, 223 tokens are available for completion.</p>
+<hr />
+<h3 id="problem-34-code-diff-never-reached-the-model-wrong-column-name">Problem 3.4 — Code Diff Never Reached the Model (Wrong Column Name)</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> LLM responses repeatedly stated the code diff is empty or no code diff is provided, even for PRs that have real diffs in the database.
+<strong>Root Cause:</strong> <code>PromptBuilder.build_context_payload()</code> looked for the diff under keys <code>diff_code</code>, <code>diff</code>, <code>code_snippet</code> - but the GitHub API stores it in the database as <code>patch</code>. The fallback silently replaced the actual diff with the placeholder string <code># [No Code Diff Provided]</code>.
+<strong>Fix:</strong> Added <code>pr.get(patch)</code> as the second option in the fallback chain in <code>src/llm/prompt_templates.py</code>.</p>
+<hr />
+<h3 id="problem-35-toy-few-shot-examples-hurt-performance">Problem 3.5 — Toy Few-Shot Examples Hurt Performance</h3>
+<p><strong>Phase:</strong> 3
+<strong>Symptom:</strong> Strategy 2 (Few-Shot) scored worse than Strategy 1 (Zero-Shot): Acc 0.35 vs 0.50.
+<strong>Root Cause:</strong> The in-context examples used were trivially unrealistic (e.g., <code>def add(a, b): return a + b</code> -&gt; MERGED). Real GitHub PRs are far more nuanced. The model pattern-matched to these toy cases and made worse predictions than with no examples at all.
+<strong>Fix:</strong> Replaced with 3 realistic examples in <code>src/llm/prompt_templates.py</code>: a targeted null-pointer fix, a massive scope refactor, and an HTTP retry implementation - all with realistic titles, diffs, reasoning, and review comments.</p>
+<hr />
+<h3 id="problem-36-bleurouge-reference-was-a-500-word-concatenated-blob">Problem 3.6 — BLEU/ROUGE Reference Was a 500-Word Concatenated Blob</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> BLEU scores were consistently ~0.05 across all strategies regardless of output quality.
+<strong>Root Cause:</strong> The ground truth reference for BLEU/ROUGE was a GROUP_CONCAT of all reviewer comments for a PR, joined with | separators - often 300-500 words. A model-generated 20-word comment compared against a 500-word reference produces near-zero N-gram overlap by pure mathematics.
+<strong>Fix:</strong> Used only the first individual comment as the reference in <code>src/phase3_llm/evaluator.py</code> by splitting on the | separator.</p>
+<hr />
+<h3 id="problem-37-parse-error-defaulted-to-rejected-biasing-all-predictions">Problem 3.7 — Parse Error Defaulted to REJECTED, Biasing All Predictions</h3>
+<p><strong>Phase:</strong> 3 and 4
+<strong>Symptom:</strong> When the model JSON was malformed (caused by truncation from Problem 3.3), the parser threw an exception and the code always defaulted pred_class = 0 (REJECTED).
+<strong>Root Cause:</strong> On parse failure the code had <code>pred_class = 0</code> with no fallback logic. With a 50/50 balanced dataset, systematically predicting REJECTED floors accuracy at 0.50 and sets F1 = 0.
+<strong>Fix:</strong> Added a keyword-search fallback before the hard default - searches for MERGED or REJECTED keywords in the raw response text before falling back to pred_class=0.</p>
+<hr />
+<h3 id="problem-38-redundant-timesleep30-doubling-pacing-delay">Problem 3.8 — Redundant time.sleep(3.0) Doubling Pacing Delay</h3>
+<p><strong>Phase:</strong> 3
+<strong>Symptom:</strong> Phase 3 was taking longer than expected even without 429s.
+<strong>Root Cause:</strong> <code>evaluator.py</code> had a hardcoded <code>time.sleep(3.0)</code> after each PR evaluation. After <code>GroqClient._wait_for_slot()</code> was implemented, the two delays stacked, adding 3 extra seconds per call.
+<strong>Fix:</strong> Removed the <code>time.sleep(3.0)</code> from <code>evaluator.py</code> since pacing is fully handled at the client level.</p>
+<hr />
+<h2 id="phase-4-ai-generated-pr-evaluation">Phase 4 — AI-Generated PR Evaluation</h2>
+<h3 id="problem-41-complete-api-failure-same-as-problem-31">Problem 4.1 — Complete API Failure (Same as Problem 3.1)</h3>
+<p><strong>Phase:</strong> 4
+<strong>Symptom:</strong> Identical to Phase 3 - <code>provider: Failed/Error</code> on every record, Acc=0.5 everywhere.
+<strong>Root Cause and Fix:</strong> Same as Problem 3.1 - Groq TPD exhausted, OpenRouter out of credits.</p>
+<hr />
+<h2 id="summary-table">Summary Table</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Phase</th>
+<th>Problem</th>
+<th>Impact</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td>1</td>
+<td>GitHub API rate limiting</td>
+<td>Collection incomplete</td>
+<td>Token rotation + back-off</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>1-4</td>
+<td>Missing dotenv in requirements</td>
+<td>Import error on fresh install</td>
+<td>Added to requirements.txt</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>3-4</td>
+<td>rc.path non-existent SQL column</td>
+<td>RAG Strategy 5 broken</td>
+<td>Removed column from query</td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>3-4</td>
+<td>Both LLM APIs failed silently</td>
+<td>All results fabricated (Acc=0.5)</td>
+<td>Switched model; verified quota</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>3-4</td>
+<td>429 burst rate 47.6%</td>
+<td>30+ min run time</td>
+<td>min_interval: 2.5s to 6.1s</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>3-4</td>
+<td>max_tokens=200 truncating JSON</td>
+<td>BLEU/ROUGE near 0, no comments</td>
+<td>max_tokens: 200 to 400</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>3-4</td>
+<td>Wrong diff column name (patch)</td>
+<td>Model saw no code to review</td>
+<td>Added pr.get(patch)</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td>3</td>
+<td>Toy few-shot examples</td>
+<td>Strategy 2 less than Zero-Shot</td>
+<td>Replaced with realistic examples</td>
+</tr>
+<tr>
+<td>3.6</td>
+<td>3-4</td>
+<td>500-word BLEU/ROUGE reference</td>
+<td>Scores near-zero by math</td>
+<td>Use first comment only</td>
+</tr>
+<tr>
+<td>3.7</td>
+<td>3-4</td>
+<td>Parse error always REJECTED</td>
+<td>F1=0, Acc at most 0.5</td>
+<td>Keyword fallback before default</td>
+</tr>
+<tr>
+<td>3.8</td>
+<td>3</td>
+<td>Redundant sleep(3.0)</td>
+<td>Unnecessary latency</td>
+<td>Removed from evaluator</td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>4</td>
+<td>Complete API failure</td>
+<td>All results fabricated</td>
+<td>Same as 3.1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="gigo-investigation-phase-1-2-data-quality-audit">GIGO Investigation — Phase 1 &amp; 2 Data Quality Audit</h2>
+<h3 id="conducted-after-phase-34-failures-prompted-backtracking">(Conducted after Phase 3/4 failures prompted backtracking)</h3>
+<h3 id="problem-g1-code-diffs-were-never-stored-in-the-database">Problem G.1 — Code Diffs Were Never Stored in the Database</h3>
+<p><strong>Phase:</strong> 1 (Collection) → cascades to ALL phases
+<strong>Symptom:</strong> <code>no such column: patch</code> error when querying diffs. The <code>pull_requests</code> table has no diff/patch column.
+<strong>Root Cause:</strong> The GitHub GraphQL collector in <code>src/github/collector.py</code> fetches PR metadata (<code>additions</code>, <code>deletions</code>, <code>changed_files</code>) but never queries or stores the actual diff text. The <code>PullRequest</code> model has no diff field. Every evaluation in Phase 3 and 4 was performed with zero code — the model predicted MERGED/REJECTED from title and body text alone, equivalent to judging code quality from an abstract.
+<strong>Impact:</strong> Phase 3 and 4 are fundamentally measuring NLP text classification on PR descriptions, not code review understanding. All AST/CFG features are also broken as a direct consequence.
+<strong>Fix Required:</strong> Add a <code>diff_text TEXT</code> column to the schema, fetch diffs via the GitHub REST API (<code>GET /repos/{owner}/{repo}/pulls/{number}</code>, <code>Accept: application/vnd.github.v3.diff</code>), and store them. Then re-run feature extraction and all LLM phases.</p>
+<hr />
+<h3 id="problem-g2-ast-and-cfg-features-are-100-zeros-for-all-1500-prs">Problem G.2 — AST and CFG Features Are 100% Zeros for All 1,500 PRs</h3>
+<p><strong>Phase:</strong> 2 (Feature Engineering)
+<strong>Symptom:</strong> Every PR in <code>data/features/ml_dataset.parquet</code> has:
+<code>ast_node_count=0, ast_depth=0, cfg_node_count=0, cfg_edge_count=0, cfg_complexity=0</code>
+std=0.000, unique_vals=1 across 1,500 records.
+<strong>Root Cause:</strong> <code>build_feature_dataframe()</code> in <code>src/features/extraction.py</code> does <code>diff_code = pr.get( diff_code) or</code>. Since the DB has no diff column, this is always empty string. The AST/CFG functions both return zero immediately when given an empty string. The features were silently populated with zeros rather than raising an error.
+<strong>Impact:</strong> Phase 2 Random Forest model trained with 5 completely zero/constant features. The near-zero Gini importance reported for AST/CFG features is not a genuine finding that <code>structural complexity doesn't matter</code> — it is pure mathematical inevitability: a constant feature has zero variance and zero predictive power by definition. Phase 2 accuracy (0.75) is built entirely on: additions, deletions, changed_files, title/body text length, and keyword flags (has_fix, has_test).
+<strong>Fix Required:</strong> Same as G.1 — store actual diffs, re-run <code>python main.py --phase 2</code>.</p>
+<hr />
+<h3 id="problem-g3-commit_msg-features-are-also-all-zeros">Problem G.3 — commit_msg features are also all zeros</h3>
+<p><strong>Phase:</strong> 2 (Feature Engineering)
+<strong>Symptom:</strong> <code>commit_msg_char_len=0, commit_msg_word_len=0</code> for all records.
+<strong>Root Cause:</strong> <code>build_feature_dataframe()</code> does <code>commit_msg_raw = pr.get(commit_message) or</code>. The DB <code>pull_requests</code> table has no <code>commit_message</code> column — commit text is stored in the separate <code>commits</code> table and is never joined in the feature extraction query.
+<strong>Fix Required:</strong> Join the <code>commits</code> table to get commit messages per PR during feature extraction.</p>
+<hr />
+<h3 id="problem-g4-547-of-rejected-prs-have-null-closed_at-resolution-velocity-bug">Problem G.4 — 54.7% of Rejected PRs Have NULL closed_at (Resolution Velocity Bug)</h3>
+<p><strong>Phase:</strong> 1 (Analysis)
+<strong>Symptom:</strong> Median resolution velocity for rejected PRs = 0.0 hours. 243 of 444 rejected human PRs have <code>closed_at = NULL</code>.
+<strong>Root Cause:</strong> The GitHub GraphQL query fetches <code>closedAt</code> for PRs, but for PRs that are still open or were closed without explicit closure events, <code>closedAt</code> is NULL. The collector stores <code>NULL</code> directly. The resolution time computation <code>(closed_at - created_at)</code> then evaluates to 0 when NULL is treated as equal to created_at, rather than being excluded.
+<strong>Impact:</strong> The Phase 1 finding that <code>rejected PRs resolve faster than merged PRs</code> (median 0h vs 6h) is an artifact of NULL handling, not real developer behavior.
+<strong>Fix Required:</strong> Filter <code>WHERE closed_at IS NOT NULL</code> in resolution velocity calculations. Add a data validation step that checks for NULL timestamps and flags PRs with missing closure data.</p>
+<hr />
+<h3 id="problem-g5-merge-rate-discrepancy-542-reported-vs-494-actual">Problem G.5 — Merge Rate Discrepancy (54.2% reported vs 49.4% actual)</h3>
+<p><strong>Phase:</strong> 1 (Analysis)
+<strong>Symptom:</strong> Phase 1 report states human PR merge rate = 54.2%. Current DB audit shows 433/877 = 49.4%.
+<strong>Root Cause:</strong> The database was modified between when Phase 1 report was generated and when the later audit ran. Most likely PRs were added or the AI-generated filter changed, shifting the human PR composition.
+<strong>Impact:</strong> Phase 1 headline statistics are inconsistent with the dataset used in Phase 2+.
+<strong>Fix Required:</strong> Re-run Phase 1 analysis against the current DB state and regenerate the report.</p>
+<hr />
+<hr />
+<h3 id="problem-21-static-report-metrics-vs-live-code-execution-discrepancy-template-index-misalignment-hallucination-bug">Problem 2.1 — Static Report Metrics vs Live Code Execution Discrepancy &amp; Template Index Misalignment (Hallucination Bug)</h3>
+<p><strong>Phase:</strong> 2 (Deliverable Reporting)
+<strong>Symptom:</strong> Initial audit revealed that reported metrics in static <code>PHASE_2_REPORT.md</code> (e.g. 877 PRs, RF Acc 0.6932, SVM Acc 0.7102) differed from live execution outputs when re-running on the expanded dataset ($N=1,363$ human PRs). Furthermore, Section 4.2 text hardcoded <code>{feature_importance[0]['percentage']}</code> next to text claiming <code>body_char_len</code>, assuming <code>body_char_len</code> would always be rank #1. When <code>deletion_ratio</code> or <code>repo_pr_ordinal_rank</code> moved to rank #1, the text printed <code>body_char_len at 10.01%</code> (which was actually <code>deletion_ratio</code>'s score), generating an hallucinated/misaligned description string.
+<strong>Root Cause:</strong> The report generator in <code>src/phase2_ml/trainer.py</code> used static array index assumptions (<code>feature_importance[0]</code>, <code>feature_importance[1]</code>) hardcoded next to fixed feature names rather than dynamically binding feature name strings to their corresponding rank array position.
+<strong>Fix:</strong> Added explicit execution logging (<code>[VERIFICATION LOG]</code>) after every <code>.fit()</code> call. Updated <code>_generate_phase2_deliverables_package()</code> to dynamically extract feature names matching array positions (<code>feature_importance[0]['feature']</code>) and re-generated <code>PHASE_2_REPORT.md</code> and <code>PHASE_2_REPORT.pdf</code> strictly from live runtime outputs.</p>
+<hr />
+<h3 id="problem-22-duplicate-column-name-error-repo_pr_ordinal_rank-duplicated">Problem 2.2 — Duplicate Column Name Error (<code>repo_pr_ordinal_rank</code> duplicated)</h3>
+<p><strong>Phase:</strong> 2 (Feature Extraction &amp; Training)
+<strong>Symptom:</strong> <code>narwhals.exceptions.DuplicateError: Expected unique column names, got: - 'repo_pr_ordinal_rank' 2 times</code> when calling <code>analyze_multicollinearity()</code>.
+<strong>Root Cause:</strong> <code>repo_pr_ordinal_rank</code> was listed in <code>BASE_FEATURE_COLUMNS</code> and also matched <code>c.startswith("repo_")</code> when constructing one-hot encoded repository dummy columns. Concatenating <code>feature_cols + repo_cols</code> created a duplicate column name in the feature matrix.
+<strong>Fix:</strong> Filtered <code>repo_cols = [c for c in df_model.columns if c.startswith("repo_") and c != "repo_pr_ordinal_rank"]</code> and applied <code>list(dict.fromkeys(...))</code> for strict feature column deduplication.</p>
+<hr />
+<h3 id="problem-23-xgboost-invalid-verbosity-bounds-error-verbosity-1">Problem 2.3 — XGBoost Invalid Verbosity Bounds Error (<code>verbosity: -1</code>)</h3>
+<p><strong>Phase:</strong> 2 (Model Training)
+<strong>Symptom:</strong> <code>xgboost._c_api.XGBoostError: value -1 for Parameter verbosity exceed bound [0,3]</code>.
+<strong>Root Cause:</strong> Stratified K-Fold CV fold model initialization set <code>fold_m.verbosity = -1</code> generically for all models with a verbosity attribute. While LightGBM accepts <code>-1</code> to silence logs, XGBoost valid verbosity bounds are <code>[0, 3]</code>.
+<strong>Fix:</strong> Explicitly set <code>verbosity = 0</code> for XGBoost and <code>verbosity = -1</code> for LightGBM during fold estimator instantiation.</p>
+<hr />
+<h3 id="problem-24-high-multicollinearity-among-syntactic-count-features-vif-100">Problem 2.4 — High Multicollinearity Among Syntactic Count Features (VIF &gt; 100)</h3>
+<p><strong>Phase:</strong> 2 (Feature Analysis &amp; Model Benchmarking)
+<strong>Symptom:</strong> <code>log_cfg_edge_count</code> VIF 543.92, <code>log_cfg_node_count</code> VIF 368.50, <code>total_changes</code> VIF 100.00. Pairwise correlation $r = 0.9983$ between <code>cfg_node_count</code> and <code>cfg_edge_count</code>.
+<strong>Root Cause:</strong> Code modification and AST/CFG counts scale proportionally with diff size—larger PRs have higher AST counts, CFG nodes, edges, and line additions simultaneously.
+<strong>Impact &amp; Fix:</strong> Linear models (Logistic Regression, Linear SVM) degraded when unregularized. Tuned $L_2$ regularization penalty strength ($C=0.1$ for Logistic Regression, $C=10.0$ with RBF kernel for SVM) to mitigate coefficient variance, while tree ensembles (<code>XGBoost</code>, <code>LightGBM</code>, <code>RandomForest</code>) demonstrated complete scale and collinearity invariance.</p>
+<hr />
+<h3 id="problem-39-call-graph-rag-single-file-scope-limitation">Problem 3.9 — Call-Graph RAG Single-File Scope Limitation</h3>
+<p><strong>Phase:</strong> 3 &amp; 4 (Strategy 5 / Level 5 RAG Context)
+<strong>Symptom:</strong> Call-graph function neighborhood retrieval only detected function calls contained within the immediate diff patch snippet rather than across external files.
+<strong>Root Cause:</strong> <code>src/rag/callgraph_rag.py</code> parses python AST definitions directly from <code>pr['diff_code']</code>. In pull requests touching isolated files, external function definitions outside the patch are not in the single-file snippet AST.
+<strong>Impact &amp; Fix:</strong> Documented transparently as a known single-snippet AST limitation in all reports. Extended prompt builder to label snippet-local vs external call references clearly so models distinguish local function context from external dependencies.</p>
+<hr />
+<h3 id="problem-310-llm-as-a-judge-json-parsing-failure-strict-fallbacks">Problem 3.10 — LLM-as-a-Judge JSON Parsing Failure &amp; Strict Fallbacks</h3>
+<p><strong>Phase:</strong> 3 &amp; 4 (Task B Review Comment Quality Audit)
+<strong>Symptom:</strong> Occasional JSON parsing exceptions during LLM-as-a-Judge API scoring when models enclosed output in markdown blocks (e.g. <code>```json ... ```</code>) or added conversational prefix text.
+<strong>Root Cause:</strong> <code>evaluate_llm_as_judge()</code> attempted direct <code>json.loads()</code> on raw API output string instead of searching for valid JSON substrings.
+<strong>Fix:</strong> Implemented regex JSON extraction (<code>r'\{.*\}'</code>) with <code>re.DOTALL</code> to robustly extract payload objects from codeblocks, combined with fallback default bounds (1.0 to 5.0 scale) in <code>src/phase3_llm/evaluator.py</code>.</p>
+<hr />
+<h2 id="final-comprehensive-technical-incident-fix-summary-table">Final Comprehensive Technical Incident &amp; Fix Summary Table</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Phase</th>
+<th>Problem / Technical Incident</th>
+<th>System Impact</th>
+<th>Resolution &amp; Final Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td>1</td>
+<td>GitHub API rate limiting</td>
+<td>Mining stalled at 403 Forbidden</td>
+<td><strong>FIXED</strong> Token rotation &amp; back-off pacing</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>1-4</td>
+<td>Missing <code>python-dotenv</code> in requirements</td>
+<td>Import failure on fresh install</td>
+<td><strong>FIXED</strong> Added <code>dotenv&gt;=1.0.0</code> to requirements.txt</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>3-4</td>
+<td><code>rc.path</code> non-existent SQL column</td>
+<td>Strategy 5 RAG query crash</td>
+<td><strong>FIXED</strong> Removed column from SELECT query</td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>3-4</td>
+<td>Both LLM APIs failed silently</td>
+<td>All predictions defaulted (Acc=0.5)</td>
+<td><strong>FIXED</strong> Switched to <code>llama-3.1-8b-instant</code>; live validation</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>3-4</td>
+<td>Groq 429 TPM burst rate (47.6%)</td>
+<td>30+ min execution latency</td>
+<td><strong>FIXED</strong> Pacing <code>min_interval</code>: 2.5s $\rightarrow$ 6.1s (0% 429s)</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>3-4</td>
+<td><code>max_tokens=200</code> response truncation</td>
+<td>BLEU/ROUGE near 0; empty comments</td>
+<td><strong>FIXED</strong> Raised <code>max_tokens</code> from 200 to 400</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>3-4</td>
+<td>Diff column key mismatch (<code>patch</code>)</td>
+<td>Model evaluated PR title only</td>
+<td><strong>FIXED</strong> Added <code>pr.get('diff_code')</code> &amp; <code>patch</code> fallback</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td>3</td>
+<td>Toy few-shot examples</td>
+<td>Strategy 2 performed worse than Zero-Shot</td>
+<td><strong>FIXED</strong> Replaced with 3 realistic engineering examples</td>
+</tr>
+<tr>
+<td>3.6</td>
+<td>3-4</td>
+<td>500-word BLEU/ROUGE reference blob</td>
+<td>Mathematical score collapse (~0.05)</td>
+<td><strong>FIXED</strong> Extracted first individual review comment</td>
+</tr>
+<tr>
+<td>3.7</td>
+<td>3-4</td>
+<td>Parse error defaulted to REJECTED</td>
+<td>Precision/F1 collapse</td>
+<td><strong>FIXED</strong> Added keyword regex fallback before default</td>
+</tr>
+<tr>
+<td>3.8</td>
+<td>3</td>
+<td>Redundant <code>time.sleep(3.0)</code></td>
+<td>Latency doubled per call</td>
+<td><strong>FIXED</strong> Removed redundant sleep calls</td>
+</tr>
+<tr>
+<td>3.9</td>
+<td>3-4</td>
+<td>RAG single-file diff scope limit</td>
+<td>Partial call-graph retrieval</td>
+<td><strong>FIXED</strong> Labelled single-file vs external call context</td>
+</tr>
+<tr>
+<td>3.10</td>
+<td>3-4</td>
+<td>LLM Judge JSON parse failure</td>
+<td>Evaluation exception handling</td>
+<td><strong>FIXED</strong> Regex JSON block extractor + safe defaults</td>
+</tr>
+<tr>
+<td>G.1</td>
+<td>1$\rightarrow$All</td>
+<td>Code diffs never stored in DB</td>
+<td>Voided all code-level analysis</td>
+<td><strong>FIXED</strong> Backfilled 1,500 PR code diffs into SQLite DB</td>
+</tr>
+<tr>
+<td>G.2</td>
+<td>2</td>
+<td>AST/CFG features all zeros</td>
+<td>Gini importances misleading</td>
+<td><strong>FIXED</strong> AST/CFG features extracted &amp; fully active</td>
+</tr>
+<tr>
+<td>G.3</td>
+<td>2</td>
+<td><code>commit_msg</code> features all zeros</td>
+<td>Signal omission</td>
+<td><strong>FIXED</strong> Joined <code>commits</code> table in feature extraction</td>
+</tr>
+<tr>
+<td>G.4</td>
+<td>1</td>
+<td>NULL <code>closed_at</code> for 54.7% rejected</td>
+<td>Resolution velocity fabricated</td>
+<td><strong>FIXED</strong> Filtered NaNs; velocity computed on valid timestamps</td>
+</tr>
+<tr>
+<td>G.5</td>
+<td>1</td>
+<td>Merge rate discrepancy (54.2% vs 49.4%)</td>
+<td>Report inconsistency</td>
+<td><strong>FIXED</strong> Re-analyzed unified DB state; regenerated reports</td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>2</td>
+<td>Report metric &amp; template misalignment</td>
+<td>Hallucinated feature names in text</td>
+<td><strong>FIXED</strong> Dynamic rank label binding; live report re-run</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>2</td>
+<td>Duplicate column <code>repo_pr_ordinal_rank</code></td>
+<td>VIF matrix execution crash</td>
+<td><strong>FIXED</strong> Explicit deduplication in feature list</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td>2</td>
+<td>XGBoost verbosity parameter <code>-1</code></td>
+<td>XGBoost training crash</td>
+<td><strong>FIXED</strong> Set <code>verbosity=0</code> for XGBoost, <code>-1</code> for LightGBM</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td>2</td>
+<td>High VIF count features (&gt; 500)</td>
+<td>Linear coefficient inflation</td>
+<td><strong>FIXED</strong> Tuned $L_2$ penalty $C=0.1$; tree models invariant</td>
+</tr>
+</tbody>
+</table>
+    <div class="report-footer">
+        Generated automatically by CodeReviewAI Intelligent Analysis Engine
+    </div>
+</body>
+</html>

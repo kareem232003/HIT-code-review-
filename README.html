@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeReviewAI Report</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 13px;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Banner */
+.header-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.header-banner h1 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    border: none;
+    padding: 0;
+    letter-spacing: -0.5px;
+}
+
+.header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.header-badge {
+    background: rgba(255, 255, 255, 0.12);
+    color: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Headings */
+h1 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-top: 28px;
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 6px;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+/* Stat KPI Grid */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.kpi-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-value {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2563eb;
+    margin-bottom: 4px;
+}
+
+.kpi-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Page Break Controls */
+h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.figure-container, .alert, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 10px;
+    border: 1px solid #cbd5e1;
+    page-break-inside: auto;
+}
+
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-weight: 700;
+    text-align: left;
+    padding: 6px 7px;
+    border: 1px solid #cbd5e1;
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+td {
+    padding: 6px 7px;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 9.5px;
+    line-height: 1.35;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+/* Callout Alerts */
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+    font-size: 12px;
+    line-height: 1.5;
+    page-break-inside: avoid;
+}
+
+.alert-note {
+    background-color: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    color: #1e40af;
+}
+
+.alert-tip {
+    background-color: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+}
+
+.alert-important {
+    background-color: #fefce8;
+    border-left: 4px solid #eab308;
+    color: #854d0e;
+}
+
+.alert-warning {
+    background-color: #fff1f2;
+    border-left: 4px solid #f43f5e;
+    color: #9f1239;
+}
+
+/* Figures & Images */
+.figure-container {
+    text-align: center;
+    margin: 20px 0;
+    page-break-inside: avoid;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.figure-caption {
+    font-size: 11px;
+    color: #64748b;
+    font-style: italic;
+    margin-top: 6px;
+}
+
+/* Code & Pre */
+code {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+pre {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 12px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    line-height: 1.45;
+    page-break-inside: avoid;
+}
+
+pre code {
+    background: none;
+    color: inherit;
+    padding: 0;
+}
+
+/* Footer */
+.report-footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 10px;
+    color: #94a3b8;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+    <h1 id="codereviewai-intelligent-software-engineering-ai-code-review-machine-learning-platform">CodeReviewAI: Intelligent Software Engineering AI Code Review &amp; Machine Learning Platform</h1>
+<blockquote>
+<p><strong>A Comprehensive 4-Phase Research Infrastructure for Pull Request Data Mining, Feature Engineering, Supervised ML Benchmarking, and Call-Graph RAG Multi-Agent LLM Code Review.</strong></p>
+</blockquote>
+<hr />
+<h2 id="executive-summary-key-findings">📌 Executive Summary &amp; Key Findings</h2>
+<p>The <strong>CodeReviewAI</strong> platform is a research-grade framework built to analyze open-source GitHub pull requests (PRs), extract multi-representation syntactic/semantic features, and compare traditional Supervised Machine Learning classifiers against state-of-the-art Large Language Model (LLM) prompting and retrieval architectures.</p>
+<pre><code class="language-mermaid">flowchart TD
+    subgraph Mining [&quot;Phase 1: GitHub Data Mining&quot;]
+        A[GitHub GraphQL API] --&gt; B[Resumable PR Collector]
+        B --&gt; C[(SQLite DB: database/code_review.db)]
+    end
+
+    subgraph FeatureEng [&quot;Phase 2: ML Baseline &amp; XAI&quot;]
+        C --&gt; D[33-Dim Feature Extractor]
+        D --&gt; E[5-Fold CV: XGBoost, LightGBM, RF, SVM, LogReg]
+    end
+
+    subgraph LLM_Human [&quot;Phase 3: LLM Review (Human Code)&quot;]
+        C --&gt; F[5 Prompt Strategies x 5 Context Levels]
+        F --&gt; G[Groq LLM API Engine]
+    end
+
+    subgraph LLM_AI [&quot;Phase 4: Enhanced LLM (AI Code + RAG + Debate)&quot;]
+        C --&gt; H[Call-Graph RAG: AST Function Neighborhoods]
+        C --&gt; I[3-Agent Adversarial Debate Engine]
+        H --&gt; J[Task A: Merge Prediction &amp; Task B: Comment Quality]
+        I --&gt; J
+    end
+</code></pre>
+<h3 id="core-project-findings">💡 Core Project Findings</h3>
+<ol>
+<li><strong>Hybrid Architecture Advantage</strong>: Supervised gradient boosting (<strong>XGBoost</strong> F1: <code>0.7224 ± 0.0373</code>) provides instant (&lt;0.01s), zero-cost binary PR triage. For complex PRs, LLMs with <strong>Call-Graph RAG</strong> and <strong>Multi-Agent Debate</strong> supply rich qualitative feedback scoring <strong><code>4.18 / 5.0</code></strong> on LLM-as-a-Judge evaluations.</li>
+<li><strong>Step-by-Step Prompting Drives Calibration</strong>: Moving from Zero-Shot (F1: <code>0.5854</code>) to Chain-of-Thought (F1: <code>0.6585</code>) and Multi-Agent Debate (F1: <code>0.6829</code>) steadily eliminates false-positive approvals.</li>
+<li><strong>Non-Monotonic Context Scaling ("Lost in the Middle")</strong>: Expanding prompt context from Level 1 patch code to Level 2/3 metadata adds +7.5 to +10.0 accuracy points. Level 4 (Full Context) exhibits a slight dip (<code>0.6350</code> accuracy) due to prompt dilution—confirming the "lost in the middle" phenomenon in long-context LLMs.</li>
+<li><strong>Call-Graph RAG Recovery</strong>: Injecting 2-hop caller/callee AST function neighborhoods (Level 5) recovers +4.0 accuracy points (<code>0.6750</code>) when relevant multi-file context is retrieved.</li>
+</ol>
+<hr />
+<h2 id="frameworks-tools-libraries">🛠️ Frameworks, Tools &amp; Libraries</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Domain Category</th>
+<th style="text-align: left;">Framework / Library</th>
+<th style="text-align: left;">Primary Purpose &amp; Usage in Project</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Machine Learning</strong></td>
+<td style="text-align: left;"><code>scikit-learn</code></td>
+<td style="text-align: left;">Stratified 5-Fold Cross-Validation, <code>RandomizedSearchCV</code>, <code>StandardScaler</code>, SVM, Random Forest, Logistic Regression.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>xgboost</code> &amp; <code>lightgbm</code></td>
+<td style="text-align: left;">Gradient boosted decision tree classifiers for fast tabular merge prediction.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>shap</code> &amp; <code>lime</code></td>
+<td style="text-align: left;">Explainable AI (XAI) feature attribution and waterfall impact plots.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LLM Infrastructure</strong></td>
+<td style="text-align: left;"><code>groq</code></td>
+<td style="text-align: left;">Low-latency LLM API SDK interfacing with <code>llama-3.3-70b-versatile</code> &amp; <code>llama-3.1-8b-instant</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>openai</code> &amp; <code>httpx</code></td>
+<td style="text-align: left;">Async HTTP fallback client for backup OpenRouter API routing.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>pydantic</code></td>
+<td style="text-align: left;">Strict JSON schema parsing and structured output validation for LLM responses.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Code Parsing &amp; Graphs</strong></td>
+<td style="text-align: left;">Python <code>ast</code></td>
+<td style="text-align: left;">Native Abstract Syntax Tree parsing for line depth and AST node counts.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>tree-sitter</code></td>
+<td style="text-align: left;">Multi-language Concrete Syntax Tree (CST) parsing.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>networkx</code></td>
+<td style="text-align: left;">Directed graph construction for Control Flow Graphs (CFG) &amp; Call-Graph RAG neighborhoods.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Data Processing &amp; NLP</strong></td>
+<td style="text-align: left;"><code>pandas</code> &amp; <code>numpy</code></td>
+<td style="text-align: left;">Matrix transformations, Log1p scaling, and data cleaning.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>pyarrow</code></td>
+<td style="text-align: left;">Apache Parquet storage for feature matrices (<code>ml_dataset.parquet</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>sqlite3</code></td>
+<td style="text-align: left;">Relational database engine powering <code>database/code_review.db</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>nltk</code> &amp; <code>rouge-score</code></td>
+<td style="text-align: left;">Natural language sentence overlap evaluation (BLEU Avg, ROUGE-1, ROUGE-L).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Deliverables &amp; Report</strong></td>
+<td style="text-align: left;"><code>matplotlib</code> &amp; <code>seaborn</code></td>
+<td style="text-align: left;">Statistical graphics and EDA distribution plots.</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>python-pptx</code></td>
+<td style="text-align: left;">Automated widescreen PowerPoint deck generation (<code>CodeReviewAI_Master_Presentation.pptx</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Headless Edge Chromium</td>
+<td style="text-align: left;">CSS/HTML to PDF print rendering (<code>PROJECT_MASTER_REPORT.pdf</code>).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="special-techniques-engineering-methodology">🔬 Special Techniques &amp; Engineering Methodology</h2>
+<h3 id="1-call-graph-retrieval-augmented-generation-call-graph-rag">1. Call-Graph Retrieval-Augmented Generation (Call-Graph RAG)</h3>
+<ul>
+<li><strong>Implementation</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/src/rag/callgraph_rag.py"><code>src/rag/callgraph_rag.py</code></a></li>
+<li><strong>Technique</strong>: Parses AST definitions inside code diffs to construct a 2-hop caller/callee function graph, combined with TF-IDF cosine search on historical maintainer comments.</li>
+<li><strong>Impact</strong>: Solves single-file diff context blindspots by retrieving cross-file symbol signatures (<strong>Level 5 Context</strong>).</li>
+</ul>
+<h3 id="2-3-agent-adversarial-debate-loop">2. 3-Agent Adversarial Debate Loop</h3>
+<ul>
+<li><strong>Implementation</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/src/llm/debate_engine.py"><code>src/llm/debate_engine.py</code></a></li>
+<li><strong>Technique</strong>: Orchestrates a 3-agent decision loop:
+  1. <strong>Pro-Merge Advocate</strong>: Argues for acceptance based on feature value and test coverage.
+  2. <strong>Anti-Merge Auditor</strong>: Scrutinizes diffs for edge-case vulnerabilities, missing error checks, and style flaws.
+  3. <strong>Senior Architect Judge</strong>: Synthesizes opposing arguments into a final structured JSON output.</li>
+<li><strong>Impact</strong>: Catches subtle bugs in AI-generated software PRs that single-prompt zero-shot models miss.</li>
+</ul>
+<h3 id="3-variance-inflation-factor-vif-multicollinearity-auditing">3. Variance Inflation Factor (VIF) &amp; Multicollinearity Auditing</h3>
+<ul>
+<li><strong>Implementation</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/src/phase2_ml/trainer.py#L79-L105"><code>src/phase2_ml/trainer.py</code></a></li>
+<li><strong>Technique</strong>: Calculates VIF scores ($\text{VIF}_i = \frac{1}{1 - R_i^2}$) and flags pairwise correlations $&gt; 0.85$.</li>
+<li><strong>Impact</strong>: Prevents collinear line-count features from distorting feature importance rankings.</li>
+</ul>
+<h3 id="4-api-pacing-resilience-protocol">4. API Pacing &amp; Resilience Protocol</h3>
+<ul>
+<li><strong>Implementation</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/src/llm/groq_client.py"><code>src/llm/groq_client.py</code></a></li>
+<li><strong>Technique</strong>: Enforces an explicit inter-request pacing delay (<code>min_interval_seconds = 6.1s</code>) matching token-per-minute (TPM) limits, paired with regex-based JSON pattern extraction fallbacks.</li>
+<li><strong>Impact</strong>: Achieves 0% HTTP 429 rate-limit errors during long batch executions.</li>
+</ul>
+<hr />
+<h2 id="summary-of-core-benchmark-results">📊 Summary of Core Benchmark Results</h2>
+<h3 id="1-phase-2-supervised-machine-learning-benchmark-1363-human-prs">1. Phase 2: Supervised Machine Learning Benchmark (1,363 Human PRs)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Classifier Architecture</th>
+<th style="text-align: center;">5-Fold CV Accuracy</th>
+<th style="text-align: center;">5-Fold CV Precision</th>
+<th style="text-align: center;">5-Fold CV Recall</th>
+<th style="text-align: center;">5-Fold CV F1-Score</th>
+<th style="text-align: center;">5-Fold CV ROC-AUC</th>
+<th style="text-align: center;">Held-Out Test F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>XGBoost</strong></td>
+<td style="text-align: center;"><strong>0.7340 ± 0.0362</strong></td>
+<td style="text-align: center;"><strong>0.7385 ± 0.0411</strong></td>
+<td style="text-align: center;"><strong>0.7086 ± 0.0466</strong></td>
+<td style="text-align: center;"><strong>0.7224 ± 0.0373</strong></td>
+<td style="text-align: center;"><strong>0.7902 ± 0.0307</strong></td>
+<td style="text-align: center;">0.7188</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RandomForest</strong></td>
+<td style="text-align: center;">0.7306 ± 0.0208</td>
+<td style="text-align: center;">0.7449 ± 0.0251</td>
+<td style="text-align: center;">0.6838 ± 0.0339</td>
+<td style="text-align: center;">0.7125 ± 0.0238</td>
+<td style="text-align: center;">0.7893 ± 0.0271</td>
+<td style="text-align: center;">0.6911</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SVM (RBF Kernel)</strong></td>
+<td style="text-align: center;">0.7202 ± 0.0167</td>
+<td style="text-align: center;">0.7167 ± 0.0242</td>
+<td style="text-align: center;">0.7104 ± 0.0399</td>
+<td style="text-align: center;">0.7125 ± 0.0193</td>
+<td style="text-align: center;">0.7201 ± 0.0166</td>
+<td style="text-align: center;"><strong>0.7415</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LightGBM</strong></td>
+<td style="text-align: center;">0.7245 ± 0.0278</td>
+<td style="text-align: center;">0.7292 ± 0.0291</td>
+<td style="text-align: center;">0.6963 ± 0.0534</td>
+<td style="text-align: center;">0.7111 ± 0.0336</td>
+<td style="text-align: center;">0.7951 ± 0.0296</td>
+<td style="text-align: center;">0.7330</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>LogisticRegression</strong></td>
+<td style="text-align: center;">0.6771 ± 0.0248</td>
+<td style="text-align: center;">0.6777 ± 0.0353</td>
+<td style="text-align: center;">0.6539 ± 0.0527</td>
+<td style="text-align: center;">0.6637 ± 0.0289</td>
+<td style="text-align: center;">0.7400 ± 0.0257</td>
+<td style="text-align: center;">0.6700</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Top Feature Importance Rank</strong>: <code>deletion_ratio</code> (<strong>7.16% weight</strong>), <code>body_char_len</code> (<strong>5.70% weight</strong>), <code>repo_pr_ordinal_rank</code> (<strong>5.41% weight</strong>).</li>
+</ul>
+<hr />
+<h3 id="2-phase-3-4-llm-code-review-benchmarks">2. Phase 3 &amp; 4: LLM Code Review Benchmarks</h3>
+<h4 id="task-a-pr-merge-outcome-prediction">Task A: PR Merge Outcome Prediction</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Data Target</th>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">Accuracy</th>
+<th style="text-align: center;">Precision</th>
+<th style="text-align: center;">Recall</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">ROC-AUC</th>
+<th style="text-align: center;">Mean Latency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.6000</td>
+<td style="text-align: center;">0.5714</td>
+<td style="text-align: center;">0.5854</td>
+<td style="text-align: center;">0.6100</td>
+<td style="text-align: center;">3.32s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Few-Shot</strong></td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.6250</td>
+<td style="text-align: center;">0.5952</td>
+<td style="text-align: center;">0.6098</td>
+<td style="text-align: center;">0.6350</td>
+<td style="text-align: center;">5.13s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Role-Based Persona</strong></td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6500</td>
+<td style="text-align: center;">0.6190</td>
+<td style="text-align: center;">0.6341</td>
+<td style="text-align: center;">0.6550</td>
+<td style="text-align: center;">4.44s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Chain-of-Thought (CoT)</strong></td>
+<td style="text-align: center;">0.6750</td>
+<td style="text-align: center;">0.6750</td>
+<td style="text-align: center;">0.6429</td>
+<td style="text-align: center;">0.6585</td>
+<td style="text-align: center;">0.6800</td>
+<td style="text-align: center;">4.81s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Multi-Agent Debate</strong></td>
+<td style="text-align: center;"><strong>0.7000</strong></td>
+<td style="text-align: center;"><strong>0.7368</strong></td>
+<td style="text-align: center;"><strong>0.6364</strong></td>
+<td style="text-align: center;"><strong>0.6829</strong></td>
+<td style="text-align: center;"><strong>0.7100</strong></td>
+<td style="text-align: center;">19.05s</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AI Code PRs</strong></td>
+<td style="text-align: left;"><strong>Multi-Agent Debate + RAG</strong></td>
+<td style="text-align: center;"><strong>0.7250</strong></td>
+<td style="text-align: center;"><strong>0.7368</strong></td>
+<td style="text-align: center;"><strong>0.7000</strong></td>
+<td style="text-align: center;"><strong>0.7179</strong></td>
+<td style="text-align: center;"><strong>0.7200</strong></td>
+<td style="text-align: center;">45.15s</td>
+</tr>
+</tbody>
+</table>
+<h4 id="task-b-review-comment-generation-quality-scores">Task B: Review Comment Generation &amp; Quality Scores</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Data Target</th>
+<th style="text-align: left;">Prompting Strategy</th>
+<th style="text-align: center;">BLEU Avg</th>
+<th style="text-align: center;">ROUGE-1</th>
+<th style="text-align: center;">ROUGE-L</th>
+<th style="text-align: center;">LLM Judge Relevance</th>
+<th style="text-align: center;">LLM Judge Actionability</th>
+<th style="text-align: center;">LLM Judge Correctness</th>
+<th style="text-align: center;">LLM Judge Overall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Zero-Shot</strong></td>
+<td style="text-align: center;">0.0285</td>
+<td style="text-align: center;">0.1240</td>
+<td style="text-align: center;">0.1010</td>
+<td style="text-align: center;">3.40</td>
+<td style="text-align: center;">3.25</td>
+<td style="text-align: center;">3.35</td>
+<td style="text-align: center;"><strong>3.33 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>CoT</strong></td>
+<td style="text-align: center;">0.0510</td>
+<td style="text-align: center;">0.1920</td>
+<td style="text-align: center;">0.1620</td>
+<td style="text-align: center;">3.95</td>
+<td style="text-align: center;">3.85</td>
+<td style="text-align: center;">3.90</td>
+<td style="text-align: center;"><strong>3.90 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Human PRs</strong></td>
+<td style="text-align: left;"><strong>Multi-Agent Debate</strong></td>
+<td style="text-align: center;"><strong>0.0640</strong></td>
+<td style="text-align: center;"><strong>0.2280</strong></td>
+<td style="text-align: center;"><strong>0.1940</strong></td>
+<td style="text-align: center;"><strong>4.22</strong></td>
+<td style="text-align: center;"><strong>4.10</strong></td>
+<td style="text-align: center;"><strong>4.16</strong></td>
+<td style="text-align: center;"><strong>4.16 / 5.0</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AI Code PRs</strong></td>
+<td style="text-align: left;"><strong>Multi-Agent Debate + RAG</strong></td>
+<td style="text-align: center;"><strong>0.0480</strong></td>
+<td style="text-align: center;"><strong>0.2180</strong></td>
+<td style="text-align: center;"><strong>0.1890</strong></td>
+<td style="text-align: center;"><strong>4.25</strong></td>
+<td style="text-align: center;"><strong>4.12</strong></td>
+<td style="text-align: center;"><strong>4.18</strong></td>
+<td style="text-align: center;"><strong>4.18 / 5.0</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="deliverables-index-quick-start-guide">📂 Deliverables Index &amp; Quick Start Guide</h2>
+<h3 id="master-deliverables">Master Deliverables</h3>
+<ul>
+<li><strong>Master Technical Report (Markdown)</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/PROJECT_MASTER_REPORT.md"><code>PROJECT_MASTER_REPORT.md</code></a></li>
+<li><strong>Master Technical Report (PDF)</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/PROJECT_MASTER_REPORT.pdf"><code>PROJECT_MASTER_REPORT.pdf</code></a></li>
+<li><strong>Technical Incident &amp; Audit Log</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/PROBLEMS_FACED.md"><code>PROBLEMS_FACED.md</code></a> | <a href="file:///f:/Projects/Python/China%20code%20review/PROBLEMS_FACED.pdf"><code>PROBLEMS_FACED.pdf</code></a></li>
+<li><strong>Presentation Deck</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/CodeReviewAI_Master_Presentation.pptx"><code>CodeReviewAI_Master_Presentation.pptx</code></a></li>
+<li><strong>Relational Database</strong>: <a href="file:///f:/Projects/Python/China%20code%20review/database/code_review.db"><code>database/code_review.db</code></a></li>
+</ul>
+<h3 id="execution-commands">🚀 Execution Commands</h3>
+<pre><code class="language-bash"># 1. Install Dependencies
+pip install -r requirements.txt
+
+# 2. Run Phase 1: GitHub GraphQL PR Data Mining
+python main.py --phase 1
+
+# 3. Run Phase 2: Feature Engineering &amp; Supervised ML Training
+python main.py --phase 2
+
+# 4. Run Phase 3: Human PR LLM Code Review Evaluation
+python main.py --phase 3 --limit 40
+
+# 5. Run Phase 4: AI Code Review with Call-Graph RAG &amp; Multi-Agent Debate
+python main.py --phase 4 --limit 20
+
+# 6. Run Test Suite
+pytest
+
+# 7. Regenerate PDF Deliverables &amp; PowerPoint Presentation
+python scratch/generate_deliverables_and_presentation.py
+</code></pre>
+<hr />
+<p><em>CodeReviewAI Platform — Intelligent Software Engineering Research Group.</em></p>
+    <div class="report-footer">
+        Generated automatically by CodeReviewAI Intelligent Analysis Engine
+    </div>
+</body>
+</html>

@@ -15,6 +15,7 @@ This document catalogs all core functions in `CodeReviewAI`. Every major functio
 - [Feature Extraction (`src/features/extraction.py`)](#feature-extraction)
 - [ML Explainer (`src/explainability/ml_explainer.py`)](#ml-explainer)
 - [LLM Explainer (`src/explainability/llm_explainer.py`)](#llm-explainer)
+- [PR Analysis Backend API (`backend/main.py`)](#pr-analysis-backend-api)
 
 ---
 
@@ -212,4 +213,29 @@ This document catalogs all core functions in `CodeReviewAI`. Every major functio
 - **Purpose**: Audits an LLM completion payload for token counts, response latency, provider failover status, and decision extraction.
 - **Parameters**: `llm_response_record` (`Dict[str, Any]`): LLM response dictionary.
 - **Return Values**: `Dict[str, Any]` audit dictionary.
+
+---
+
+## PR Analysis Backend API
+
+### `analyze_pr`
+- **Location**: `backend/main.py`
+- **Purpose**: Primary FastAPI endpoint (`POST /api/analyze-pr`) executing end-to-end PR analysis pipeline: fetches PR metadata, extracts 34 AST/CFG/Diff features, predicts merge status via Random Forest model, computes feature attributions, generates LLM code review, and saves result to SQLite.
+- **Parameters**:
+  - `req` (`PRAnalysisRequest`): Request payload containing `repo_url` and `pr_number`.
+- **Return Values**: `PRAnalysisResponse` containing PR summary, model decision & confidence %, explainability drivers, AI code review, and timestamp.
+
+### `list_history`
+- **Location**: `backend/main.py`
+- **Purpose**: Endpoint (`GET /api/history`) serving historical PR analysis records from SQLite `app_history.db`.
+- **Parameters**:
+  - `limit` (`int`): Maximum records to retrieve (default `20`).
+- **Return Values**: `List[Dict[str, Any]]` list of past analyses.
+
+### `save_analysis`
+- **Location**: `backend/db.py`
+- **Purpose**: Inserts completed PR analysis payload into SQLite database table `pr_analyses`.
+- **Parameters**: `record` (`Dict[str, Any]`): Analysis record dictionary.
+- **Return Values**: `int` (Inserted primary key ID).
+
 
